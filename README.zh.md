@@ -1,10 +1,46 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[英文版](./README.md) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.4](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.4)
+[English](./README.md) · [安装图解](#安装) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [下载 v0.5.4](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.4)
 
 **从全网精选的 AI 作品里，找到下一次创作的灵感。**
 
 点开封面体验作品，或在 **DeepSeek Harness** 的对话里告诉 DSH Explore 你想做什么。
+
+## 安装
+
+打开 **DeepSeek Harness**（[官网下载桌面端](https://www.deepseek.com/harness/)）。直接在应用里安装插件，无需手动下载压缩包。
+
+点右侧的复制按钮，**复制下面一整行**，包括开头的 `git+` 和结尾的 `#v0.5.4`。
+
+```text
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4
+```
+
+1. 在 DeepSeek Harness 左侧栏点 **插件**。
+2. 点右上角的 **＋ 添加插件**。
+
+![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-zh.png)
+
+3. 在 **包名或地址** 里粘贴整行地址，点 **安装**。
+4. 看到「已安装」后，点底部的 **立即启用**。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png" width="48%" alt="第 3 步，在「添加插件」窗口粘贴完整地址，点下方的「安装」。"></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png" width="48%" alt="第 4 步，在「已安装」窗口点「立即启用」。"></a>
+</p>
+
+5. 点左侧栏新增的 **DSH Explore**。看到「推荐作品」就装好了，点任意封面即可体验。
+
+![第 5 步，从左侧栏打开 DSH Explore，右侧显示推荐作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-zh.png)
+
+<details>
+<summary>安装失败、找不到插件或看不到作品？</summary>
+
+- **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
+- **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点 DSH Explore 重新打开。
+- **安装失败？** 确认能打开[插件仓库](https://github.com/beacon-ai-labs/dsh-apps)，再检查上面的地址是否复制完整。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-apps/issues)。
+
+</details>
 
 ## 3D 精选
 
@@ -95,13 +131,7 @@
 
 有些作品还支持 **「做个同款」**。写下你的改法，DSH Explore 会根据原作的公开介绍，在新对话里生成一份可编辑的创作草稿。草稿会保留作者署名和原作链接，由你确认后发送。
 
-## 安装
-
-在 DeepSeek Harness 中打开 **插件 → 添加插件**，粘贴下面的地址，安装并启用 **DSH Explore**。
-
-```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4
-```
+## 其他安装方式
 
 <details>
 <summary>命令行安装与本地安装</summary>

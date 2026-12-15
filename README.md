@@ -1,10 +1,39 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[Read in Chinese](./README.zh.md) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Download v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[Read in Chinese](./README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Download v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
 
 **Discover standout AI projects from across the web in DeepSeek Harness.**
 
 Pick a cover to try a project, or tell DSH Explore what you want to build and find inspiration in chat.
+
+## Explore in 3D
+
+Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Mexico City or turn scattered fragments until their shadows form a swallow.
+
+<p align="center">
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f" title="Galaxy Dive · Fly along a spiral arm toward the galactic core · Marko Vineli"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="Galaxy Dive · Fly along a spiral arm toward the galactic core"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584" title="Biblioteca Vasconcelos · Look up at a whale skeleton suspended between the stacks in Mexico City · Cristian Correa"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="Biblioteca Vasconcelos · Look up at a whale skeleton suspended between the stacks in Mexico City"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-94bf-5e80-a8a6-4087d2de9668" title="Changfeng · Glide past mountain gates above a sea of clouds · Guizang"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-232a-5fb6-a61b-f5367cc2e96b.webp" width="48.2%" alt="Changfeng · Glide past mountain gates above a sea of clouds"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22" title="Shadow · Turn scattered fragments until their shadows form a swallow · tingfeng347"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="Shadow · Turn scattered fragments until their shadows form a swallow"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85" title="Micro Atlas · Explore eight structures inside a living cell · VB Srivastav, OpenAI"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="Micro Atlas · Explore eight structures inside a living cell"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-2b28-5665-aabb-a8590811d8b7" title="Toyland · Use a jetpack to collect 24 stars on a toy island · MM"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="Toyland · Use a jetpack to collect 24 stars on a toy island"></a>
+</p>
+
+<details>
+<summary>Explore 6 more 3D projects, from a lunar robot to a flight through the treetops</summary>
+
+<p align="center">
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-495e-56f5-a6e0-b304c6e1789c" title="HX-6 Hexapod · Compare a six-legged robot’s gait on Mars and the Moon · Acorama"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-160d-593d-acff-97b71d8fa749.webp" width="31.9%" alt="HX-6 Hexapod · Compare a six-legged robot’s gait on Mars and the Moon"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-19fa-5053-aa35-d6e593ab6e89" title="Island Pavilion · Circle a tiny island and line up the pavilion with its reflection · Guizang"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-47c9-52dc-a93c-efccc4752dea.webp" width="31.9%" alt="Island Pavilion · Circle a tiny island and line up the pavilion with its reflection"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-e452-588c-a3d3-db0eb311e617" title="Afterburn · Race across the coastal bridge on the Azure Coast circuit · Aksh"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-9163-5ea3-afea-4eb77d316836.webp" width="31.9%" alt="Afterburn · Race across the coastal bridge on the Azure Coast circuit"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-cd38-5ec4-a429-18f89012347b" title="Aerie · Swoop through the canopy past a forest footbridge · gokaygokay"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-f74d-52c0-aab1-14f16443f321.webp" width="31.9%" alt="Aerie · Swoop through the canopy past a forest footbridge"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-8dfe-59cc-a2b0-4a442738999a" title="TreeGen Studio · Shape a tree by changing how its branches grow · SamG"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-828c-5665-a4e4-65bf3666d3e0.webp" width="31.9%" alt="TreeGen Studio · Shape a tree by changing how its branches grow"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-b010-5797-a658-f5d14a8d9f70" title="Ares · Race a dirt bike across the Martian landscape · @DeaglePc"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-74a9-5052-a333-bc0e7ef07706.webp" width="31.9%" alt="Ares · Race a dirt bike across the Martian landscape"></a>
+</p>
+
+</details>
+
+## More creative inspiration
 
 <p align="center">
   <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-f356-5397-a98d-958bb0db49cf" title="Under the City · Follow a raindrop from a rooftop to the sea · Sulat"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-3290-5493-ae30-b47de2e5d046.webp" width="48.2%" alt="Under the City · Follow a raindrop from a rooftop to the sea"></a>
@@ -41,7 +70,16 @@ Pick a cover to try a project, or tell DSH Explore what you want to build and fi
 
 A search for cities in **DSH Explore** turns up six ways to explore one idea. See Chongqing from above in 3D, lay tracks across a tiny island or follow a raindrop through the streets.
 
-![DSH Explore v0.5.3 in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg)
+![DSH Explore v0.5.3 in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg?v=2)
+
+What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** and **Biblioteca Vasconcelos** together in a DeepSeek Harness chat.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/galaxy-en.jpg" width="48.2%" alt="Flying into a spiral galaxy in DSH Explore">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/library-en.jpg" width="48.2%" alt="The whale skeleton in the grand hall of Biblioteca Vasconcelos in DSH Explore">
+</p>
+
+> Build a 3D library I can walk through. When I pull a book from the shelf, let its pages swirl into a galaxy. Let me click a star to read a page and close the book to send the stars back to the shelf.
 
 ## What if you could play a window like a piano?
 

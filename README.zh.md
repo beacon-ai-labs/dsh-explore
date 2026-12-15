@@ -1,10 +1,39 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[英文版](./README.md) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[英文版](./README.md) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
 
 **从全网精选的 AI 作品里，找到下一次创作的灵感。**
 
 点开封面体验作品，或在 **DeepSeek Harness** 的对话里告诉 DSH Explore 你想做什么。
+
+## 3D 精选
+
+沿着旋臂飞向星系中心，在墨西哥城的图书馆里仰望悬空的书架，或转动一堆碎片，让墙上的影子拼成一只燕子。
+
+<p align="center">
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f" title="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心 · Marko Vineli"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584" title="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨 · Cristian Correa"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-94bf-5e80-a8a6-4087d2de9668" title="长风 · 云海飞行 · 展开双翼，飞越云海中的山门 · Guizang"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-232a-5fb6-a61b-f5367cc2e96b.webp" width="48.2%" alt="长风 · 云海飞行 · 展开双翼，飞越云海中的山门"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22" title="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子 · tingfeng347"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85" title="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构 · VB Srivastav, OpenAI"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-2b28-5665-aabb-a8590811d8b7" title="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星 · MM"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星"></a>
+</p>
+
+<details>
+<summary>展开另外 6 件 3D 作品，试试月球上的六足机器人、树冠飞行和火星越野</summary>
+
+<p align="center">
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-495e-56f5-a6e0-b304c6e1789c" title="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态 · Acorama"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-160d-593d-acff-97b71d8fa749.webp" width="31.9%" alt="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-19fa-5053-aa35-d6e593ab6e89" title="浮生一隅 · 绕着湖心小岛，找一个亭台和倒影相接的角度 · Guizang"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-47c9-52dc-a93c-efccc4752dea.webp" width="31.9%" alt="浮生一隅 · 绕着湖心小岛，找一个亭台和倒影相接的角度"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-e452-588c-a3d3-db0eb311e617" title="火箭竞速 · 驾驶赛车冲过海湾大桥 · Aksh"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-9163-5ea3-afea-4eb77d316836.webp" width="31.9%" alt="火箭竞速 · 驾驶赛车冲过海湾大桥"></a><br>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-cd38-5ec4-a429-18f89012347b" title="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥 · gokaygokay"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-f74d-52c0-aab1-14f16443f321.webp" width="31.9%" alt="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-8dfe-59cc-a2b0-4a442738999a" title="树木生成工坊 · 调整枝干的生长方式，生成一棵树 · SamG"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-828c-5665-a4e4-65bf3666d3e0.webp" width="31.9%" alt="树木生成工坊 · 调整枝干的生长方式，生成一棵树"></a>
+  <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-b010-5797-a658-f5d14a8d9f70" title="火星骑行 · 骑上越野摩托，穿越火星赛道 · @DeaglePc"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-74a9-5052-a333-bc0e7ef07706.webp" width="31.9%" alt="火星骑行 · 骑上越野摩托，穿越火星赛道"></a>
+</p>
+
+</details>
+
+## 更多创作灵感
 
 <p align="center">
   <a href="https://dshapp-prod-api-1010859795953.asia-east1.run.app/w/5eed1215-f356-5397-a98d-958bb0db49cf" title="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海 · Sulat"><img src="https://dshapp-prod-api-dn65bn7dna-de.a.run.app/covers/5eed1215-3290-5493-ae30-b47de2e5d046.webp" width="48.2%" alt="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海"></a>
@@ -41,7 +70,16 @@
 
 在 **DeepSeek Harness** 里打开 DSH Explore，搜一个「城」字。你可以俯瞰重庆的立体街巷，在海岛上铺一条铁路，或是跟着一滴雨穿过整座城市。
 
-![DeepSeek Harness 网页版中的 DSH Explore v0.5.3 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg)
+![DeepSeek Harness 网页版中的 DSH Explore v0.5.3 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg?v=2)
+
+把《穿越螺旋星系》和《悬浮书架之间》放在一起，会是什么样？在 **DeepSeek Harness** 里试试这个想法。
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/galaxy-zh.jpg" width="48.2%" alt="在 DSH Explore 中飞向螺旋星系中心">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/library-zh.jpg" width="48.2%" alt="在 DSH Explore 中仰望悬浮书架间的鲸骨">
+</p>
+
+> 帮我做一座可以漫游的 3D 图书馆。抽出一本书，书页就散成一片旋转的星系。点一颗星读一页，合上书，星光就落回书架。
 
 ## 从一把玻璃琴，想到一扇会唱歌的雨窗
 

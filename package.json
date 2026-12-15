@@ -1,25 +1,25 @@
 {
   "name": "dsh-apps",
   "version": "0.5.3",
-  "description": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
+  "description": "Discover standout AI projects from across the web in DeepSeek Harness. Ask DSH Explore for ideas in chat, try the originals, and start a new draft with Remix.",
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
     "dsh-explore",
     "dshapp",
     "vibe-coding",
-    "app-gallery",
-    "interactive-html",
+    "creative-ai",
+    "ai-projects",
     "creative-coding",
-    "mini-games",
-    "3d",
+    "inspiration",
+    "interactive-html",
     "data-visualization",
     "remix",
     "AI创作",
-    "作品广场",
+    "灵感库",
+    "作品精选",
     "互动作品",
-    "小游戏",
-    "数据可视化",
+    "创意编程",
     "做同款"
   ],
   "type": "module",
@@ -42,8 +42,8 @@
     "catalog": {
       "category": "ui",
       "summary": {
-        "en": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
-        "zh": "在 DSH Explore 里试玩小游戏、转动 3D 模型、探索交互式看板。按频道逛作品，也能在对话里找灵感。遇到带「做个同款」的作品，写下想改的地方就能生成创作草稿。"
+        "en": "Discover standout AI projects from across the web in DeepSeek Harness. Ask DSH Explore for ideas in chat, try the originals, and start a new draft with Remix.",
+        "zh": "DSH Explore 是 DeepSeek Harness 里的创作灵感库，精选全网优秀 AI 作品。在对话里说说你想做什么，找到值得借鉴的作品，亲自体验，再和 AI 一起做出自己的版本。"
       },
       "capabilities": [
         "tools",

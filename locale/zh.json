@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "DSH Explore",
-    "description": "在 DSH Explore 里试玩小游戏、转动 3D 模型、探索交互式看板。按频道逛作品，也能在对话里找灵感。遇到带「做个同款」的作品，写下想改的地方就能生成创作草稿。",
+    "description": "DSH Explore 是 DeepSeek Harness 里的创作灵感库，精选全网优秀 AI 作品。在对话里说说你想做什么，找到值得借鉴的作品，亲自体验，再和 AI 一起做出自己的版本。",
     "detail": "README.zh.md"
   },
   "panel": {

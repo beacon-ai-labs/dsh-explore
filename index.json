@@ -81,12 +81,12 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1797327903,
+          "version": "0.5.3",
+          "publishTimestamp": 1797329102,
           "source": {
             "type": "git",
             "url": "https://github.com/beacon-ai-labs/dsh-apps",
-            "commit": "fefb4b0e21d8adbe4d4dc3cb3e04b647c1a82c79"
+            "commit": "6f8c401ca0c253bd719607f09126c7beb6a40c06"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"

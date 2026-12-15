@@ -14,7 +14,7 @@ In **Plugins → Add plugin**, paste the following address, review the package a
 git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2
 ```
 
-Or quit Harness and run this command for the desktop profile, then reopen the app. For DSH Web, replace `desktop` with `web`.
+For command-line installation, open the desktop app once to initialize its profile, then quit it completely. Run the command below and reopen the app. For DSH Web, replace `desktop` with `web`.
 
 ```sh
 dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2"

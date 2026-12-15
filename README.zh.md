@@ -12,7 +12,7 @@
 git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2
 ```
 
-也可以完全退出 Harness，执行以下命令后重新打开桌面客户端。使用 DSH Web 时，把 `desktop` 换成 `web`。
+如果使用命令行安装，先打开一次桌面客户端以初始化配置，再完全退出。执行以下命令后重新打开客户端。使用 DSH Web 时，把 `desktop` 换成 `web`。
 
 ```sh
 dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2"

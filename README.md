@@ -139,6 +139,17 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
 
 ## Other installation methods
 
+<details>
+<summary>Install from the Beacon AI Labs npm organization</summary>
+
+In step 3, you can also paste the [organization package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) into **Package name or address**. Both names install DSH Explore. **Choose only one.** If you already use `dsh-apps`, keep your current installation.
+
+```text
+@beacon-ai-labs/dsh-explore
+```
+
+</details>
+
 [Download v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
 
 <details>

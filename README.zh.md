@@ -139,6 +139,17 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
 
 ## 其他安装方式
 
+<details>
+<summary>从 Beacon AI Labs 的 npm 组织安装</summary>
+
+第 3 步也可以在 **包名或地址** 里粘贴下面的[组织包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)。两个包都是 DSH Explore，**选一个安装即可**。已经装过 `dsh-apps` 的用户可以继续使用，无需重装。
+
+```text
+@beacon-ai-labs/dsh-explore
+```
+
+</details>
+
 [下载 v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
 
 <details>

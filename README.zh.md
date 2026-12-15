@@ -1,6 +1,6 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[English](./README.md) · **简体中文** · [下载 v0.5.2](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.2)
+[English](./README.md) · **简体中文** · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
 
 在 **DeepSeek Harness** 侧栏里试玩小游戏、转动 3D 模型，或换个维度看一张数据看板。遇到感兴趣的作品，点 **做个同款**，写下你的改法，就能从一份带有原作者署名的草稿开始创作。
 
@@ -9,13 +9,13 @@
 在 **插件 → 添加插件** 中粘贴下面的地址，核对后安装并启用 **DSH Explore**。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3
 ```
 
 如果使用命令行安装，先打开一次桌面客户端以初始化配置，再完全退出。执行以下命令后重新打开客户端。使用 DSH Web 时，把 `desktop` 换成 `web`。
 
 ```sh
-dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.2"
+dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3"
 ```
 
 插件声明的运行环境为 Node.js 22+ 和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。[版本发布页](https://github.com/beacon-ai-labs/dsh-apps/releases)提供原始安装包、SHA-256 校验文件和本地安装命令。
@@ -43,3 +43,7 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
 如需卸载，完全退出 Harness，使用安装时的配置执行 `dsh plugin --profile desktop remove -w dsh-apps`。
 
 Beacon AI Labs 在这里分发已打包的 `dsh-apps` 插件。[反馈问题](https://github.com/beacon-ai-labs/dsh-apps/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
+
+## 使用许可
+
+允许安装和使用官方版本，允许插件市场收录并链接到官方下载地址。重新打包、镜像托管和再分发需另行授权。其他权利保留，详见[插件使用许可](./LICENSE)。

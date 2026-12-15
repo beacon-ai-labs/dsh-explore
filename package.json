@@ -1,6 +1,6 @@
 {
   "name": "dsh-apps",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
   "keywords": [
     "dsh-plugin",
@@ -23,7 +23,7 @@
     "做同款"
   ],
   "type": "module",
-  "main": "./src/boot.js",
+  "main": "./dist/index.js",
   "engines": {
     "node": ">=22",
     "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"
@@ -61,20 +61,22 @@
     "qrcode": "1.5.4"
   },
   "exports": {
-    ".": "./src/boot.js",
+    ".": "./dist/index.js",
     "./client": "./client.js",
     "./package.json": "./package.json",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./locale/*.json": "./locale/*.json"
   },
   "files": [
-    "src",
+    "dist/index.js",
     "cordis.patch.yml",
+    "client.js",
+    "locale/en.json",
+    "locale/zh.json",
+    "services.json",
     "README.md",
     "README.zh.md",
-    "client.js",
-    "locale",
-    "services.json",
+    "LICENSE",
     "icon.svg"
   ],
   "author": "Beacon AI Labs",
@@ -86,5 +88,6 @@
   "bugs": {
     "url": "https://github.com/beacon-ai-labs/dsh-apps/issues"
   },
-  "icon": "./icon.svg"
+  "icon": "./icon.svg",
+  "license": "SEE LICENSE IN LICENSE"
 }

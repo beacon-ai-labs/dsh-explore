@@ -1,6 +1,6 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[英文版](./README.md) · [立即安装](#安装) · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[英文版](./README.md) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
 
 **从全网精选的 AI 作品里，找到下一次创作的灵感。**
 
@@ -37,11 +37,19 @@
 
 </details>
 
+## 插件实拍
+
+在 **DeepSeek Harness** 里打开 DSH Explore，搜一个「城」字。你可以俯瞰重庆的立体街巷，在海岛上铺一条铁路，或是跟着一滴雨穿过整座城市。
+
+![DeepSeek Harness 网页版中的 DSH Explore v0.5.3 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg)
+
 ## 从一把玻璃琴，想到一扇会唱歌的雨窗
 
 > 我想把网页变成一件乐器。帮我在 DSH Explore 里搜搜「琴」和「声音」，找几件能用手指演奏的作品。
 
-试试第一排的两件作品。在[《一滴雨穿过城市》](https://under-the-city.gpt-6-3-astra.demos.sulat.com/)里，跟着雨滴从屋顶滑向街道。再打开[《玻璃琴》](https://developers.openai.com/showcase/glass-armonica)，轻触旋转的玻璃碗，弹一段旋律。
+把两件作品的灵感放在一起试试。在[《一滴雨穿过城市》](https://under-the-city.gpt-6-3-astra.demos.sulat.com/)里，跟着雨滴从屋顶滑向街道。再打开[《玻璃琴》](https://developers.openai.com/showcase/glass-armonica)，轻触旋转的玻璃碗，弹一段旋律。
+
+![在 DSH Explore 内体验《玻璃琴》，右侧可查看创作者、原作和来源](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/glass-zh.jpg)
 
 如果落在窗上的每一滴雨，都能发出一个音呢？把这个想法带回 DeepSeek Harness。
 

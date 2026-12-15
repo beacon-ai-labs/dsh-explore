@@ -1,6 +1,6 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[Read in Chinese](./README.zh.md) · [Install](#install) · [Download v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[Read in Chinese](./README.zh.md) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Download v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
 
 **Discover standout AI projects from across the web in DeepSeek Harness.**
 
@@ -37,11 +37,19 @@ Pick a cover to try a project, or tell DSH Explore what you want to build and fi
 
 </details>
 
+## Inside DeepSeek Harness
+
+A search for cities in **DSH Explore** turns up six ways to explore one idea. See Chongqing from above in 3D, lay tracks across a tiny island or follow a raindrop through the streets.
+
+![DSH Explore v0.5.3 in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg)
+
 ## What if you could play a window like a piano?
 
 > I want to turn a web page into a musical instrument. Search DSH Explore for unusual ways to make sound with a touch.
 
-Try the first two projects above. Follow a raindrop off a rooftop in [Under the City](https://under-the-city.gpt-6-3-astra.demos.sulat.com/) by Sulat. Tap a spinning glass bowl to play a note in [Glass Armonica](https://developers.openai.com/showcase/glass-armonica) by Katia Gil Guzman of OpenAI.
+Follow a raindrop off a rooftop in [Under the City](https://under-the-city.gpt-6-3-astra.demos.sulat.com/) by Sulat. Tap a spinning glass bowl to play a note in [Glass Armonica](https://developers.openai.com/showcase/glass-armonica) by Katia Gil Guzman of OpenAI.
+
+![Glass Armonica open in DSH Explore, with playable keys, creator credit and links to the original project and its source](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/glass-en.jpg)
 
 Borrow the rain from one and the music from the other. Try this in DeepSeek Harness.
 

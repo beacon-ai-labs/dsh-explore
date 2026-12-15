@@ -1,6 +1,6 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[英文版](./README.md) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[英文版](./README.md) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [立即安装](#安装) · [下载 v0.5.4](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.4)
 
 **从全网精选的 AI 作品里，找到下一次创作的灵感。**
 
@@ -70,7 +70,7 @@
 
 在 **DeepSeek Harness** 里打开 DSH Explore，搜一个「城」字。你可以俯瞰重庆的立体街巷，在海岛上铺一条铁路，或是跟着一滴雨穿过整座城市。
 
-![DeepSeek Harness 网页版中的 DSH Explore v0.5.3 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg?v=2)
+![DeepSeek Harness 网页版中的 DSH Explore 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg?v=2)
 
 把《穿越螺旋星系》和《悬浮书架之间》放在一起，会是什么样？在 **DeepSeek Harness** 里试试这个想法。
 
@@ -100,7 +100,7 @@
 在 DeepSeek Harness 中打开 **插件 → 添加插件**，粘贴下面的地址，安装并启用 **DSH Explore**。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4
 ```
 
 <details>
@@ -109,13 +109,13 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3
 先打开一次桌面客户端以初始化配置，再完全退出。任选下面一种方式安装，完成后重新打开客户端。如果使用网页版，把命令中的 `desktop` 换成 `web`。
 
 ```sh
-dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3"
+dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4"
 ```
 
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-apps/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.3.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.3.tgz
+shasum -a 256 -c dsh-apps-0.5.4.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.4.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w dsh-apps`。

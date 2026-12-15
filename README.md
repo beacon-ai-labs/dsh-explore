@@ -1,6 +1,6 @@
 # <img src="./icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[Read in Chinese](./README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Download v0.5.3](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.3)
+[Read in Chinese](./README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Download v0.5.4](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.4)
 
 **Discover standout AI projects from across the web in DeepSeek Harness.**
 
@@ -70,7 +70,7 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 
 A search for cities in **DSH Explore** turns up six ways to explore one idea. See Chongqing from above in 3D, lay tracks across a tiny island or follow a raindrop through the streets.
 
-![DSH Explore v0.5.3 in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg?v=2)
+![DSH Explore in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg?v=2)
 
 What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** and **Biblioteca Vasconcelos** together in a DeepSeek Harness chat.
 
@@ -100,7 +100,7 @@ Some projects also offer **Remix**. Describe your twist and DSH Explore opens a 
 In DeepSeek Harness, open **Plugins → Add plugin**, paste this address and enable **DSH Explore**.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4
 ```
 
 <details>
@@ -109,13 +109,13 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3
 Open the desktop app once to initialize its profile, then quit it completely. Run one of the installation commands below and reopen the app. For DSH Web, replace `desktop` with `web`.
 
 ```sh
-dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.3"
+dsh plugin --profile desktop add -w "git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.4"
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-apps/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.3.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.3.tgz
+shasum -a 256 -c dsh-apps-0.5.4.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.4.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w dsh-apps` with the profile you used for installation.

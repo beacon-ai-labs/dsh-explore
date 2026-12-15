@@ -1,52 +1,10 @@
 # <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[English](https://github.com/beacon-ai-labs/dsh-apps#readme) · [安装图解](#安装) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [下载 v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
+[English](https://github.com/beacon-ai-labs/dsh-apps#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装)
 
-**从全网精选的 AI 作品里，找到下一次创作的灵感。**
+**DSH Explore 是 DeepSeek Harness 里的 AI 作品灵感库。**
 
-点开封面体验作品，或在 **DeepSeek Harness** 的对话里告诉 DSH Explore 你想做什么。
-
-## 安装
-
-打开 **DeepSeek Harness**（[官网下载桌面端](https://www.deepseek.com/harness/)）。直接在应用里安装插件，无需手动下载压缩包。
-
-复制下面的[插件包名](https://www.npmjs.com/package/dsh-apps)，安装后它会显示为 **DSH Explore**。
-
-```text
-dsh-apps
-```
-
-1. 在 DeepSeek Harness 左侧栏点 **插件**。
-2. 点右上角的 **＋ 添加插件**。
-
-![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-zh.png)
-
-3. 在 **包名或地址** 里输入 `dsh-apps`，点 **安装**。
-4. 看到「已安装」后，点底部的 **立即启用**。
-
-如果找不到包，把下面这行 GitHub 地址粘贴到同一个输入框。图中展示的是这种安装方式。
-
-```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
-```
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png" width="48%" alt="第 3 步，在「添加插件」窗口粘贴完整地址，点下方的「安装」。"></a>
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png" width="48%" alt="第 4 步，在「已安装」窗口点「立即启用」。"></a>
-</p>
-
-5. 点左侧栏新增的 **DSH Explore**。看到「推荐作品」就装好了，点任意封面即可体验。
-
-![第 5 步，从左侧栏打开 DSH Explore，右侧显示推荐作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-zh.png)
-
-<details>
-<summary>安装失败、找不到插件或看不到作品？</summary>
-
-- **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
-- **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点 DSH Explore 重新打开。
-- **安装失败？** 检查包名是否为 `dsh-apps`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-apps/issues)。
-
-</details>
+点开封面，就能在浏览器里体验原作。也可以在对话里问 DSH Explore，「我想做一座星空图书馆，能帮我找几个 3D 作品参考吗？」
 
 ## 3D 精选
 
@@ -137,7 +95,51 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
 
 有些作品还支持 **「做个同款」**。写下你的改法，DSH Explore 会根据原作的公开介绍，在新对话里生成一份可编辑的创作草稿。草稿会保留作者署名和原作链接，由你确认后发送。
 
+## 安装
+
+打开 **DeepSeek Harness**（[官网下载桌面端](https://www.deepseek.com/harness/)）。直接在应用里安装插件，无需手动下载压缩包。
+
+复制下面的[插件包名](https://www.npmjs.com/package/dsh-apps)，安装后它会显示为 **DSH Explore**。
+
+```text
+dsh-apps
+```
+
+1. 在 DeepSeek Harness 左侧栏点 **插件**。
+2. 点右上角的 **＋ 添加插件**。
+
+![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-zh.png)
+
+3. 在 **包名或地址** 里输入 `dsh-apps`，点 **安装**。
+4. 看到「已安装」后，点底部的 **立即启用**。
+
+如果找不到包，把下面这行 GitHub 地址粘贴到同一个输入框。图中展示的是这种安装方式。
+
+```text
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
+```
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png" width="48%" alt="第 3 步，在「添加插件」窗口粘贴完整地址，点下方的「安装」。"></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png" width="48%" alt="第 4 步，在「已安装」窗口点「立即启用」。"></a>
+</p>
+
+5. 点左侧栏新增的 **DSH Explore**。看到「推荐作品」就装好了，点任意封面即可体验。
+
+![第 5 步，从左侧栏打开 DSH Explore，右侧显示推荐作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-zh.png)
+
+<details>
+<summary>安装失败、找不到插件或看不到作品？</summary>
+
+- **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
+- **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点 DSH Explore 重新打开。
+- **安装失败？** 检查包名是否为 `dsh-apps`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-apps/issues)。
+
+</details>
+
 ## 其他安装方式
+
+[下载 v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
 
 <details>
 <summary>命令行安装与本地安装</summary>

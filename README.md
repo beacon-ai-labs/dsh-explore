@@ -1,52 +1,10 @@
 # <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[简体中文](https://github.com/beacon-ai-labs/dsh-apps/blob/main/README.zh.md) · [Install](#install) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Download v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
+[简体中文](https://github.com/beacon-ai-labs/dsh-apps/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install)
 
-**Discover standout AI projects from across the web in DeepSeek Harness.**
+**Discover interactive AI projects from across the web in DeepSeek Harness.**
 
-Pick a cover to try a project, or tell DSH Explore what you want to build and find inspiration in chat.
-
-## Install
-
-Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harness/)). You can install the plugin right in the app without downloading a separate file.
-
-Copy the [package name](https://www.npmjs.com/package/dsh-apps) below. The plugin appears as **DSH Explore** once installed.
-
-```text
-dsh-apps
-```
-
-1. Select **Plugins** in the left sidebar of DeepSeek Harness.
-2. Click **+ Add plugin** in the upper right.
-
-![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-en.png)
-
-3. Enter `dsh-apps` in **Package name or address** and click **Install**.
-4. When you see **Installed**, click **Enable now** at the bottom of the window.
-
-If the package is unavailable, paste this GitHub address into the same field. The screenshots below show this alternative.
-
-```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
-```
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png" width="46.5%" alt="Step 3. The full plugin address in the Add plugin window, with Install highlighted."></a>
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
-</p>
-
-5. Open **DSH Explore** in the left sidebar. When you see **Recommended works**, click any cover to try a project.
-
-![Step 5. DSH Explore in the sidebar opens the Recommended feed](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-en.png)
-
-<details>
-<summary>Trouble installing or opening DSH Explore?</summary>
-
-- **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
-- **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **DSH Explore** again.
-- **Install failed?** Check the spelling of `dsh-apps` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-apps/issues). Remove personal details and credentials before posting.
-
-</details>
+Click a cover to try a project in your browser. You can also ask DSH Explore in chat, “I want to build a library full of stars. Show me a few 3D projects for inspiration.”
 
 ## Explore in 3D
 
@@ -137,7 +95,51 @@ Borrow the rain from one and the music from the other. Try this in DeepSeek Harn
 
 Some projects also offer **Remix**. Describe your twist and DSH Explore opens a new chat with a draft based on the public description. It credits the creator and links to the original. Edit it before you send it.
 
+## Install
+
+Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harness/)). You can install the plugin right in the app without downloading a separate file.
+
+Copy the [package name](https://www.npmjs.com/package/dsh-apps) below. The plugin appears as **DSH Explore** once installed.
+
+```text
+dsh-apps
+```
+
+1. Select **Plugins** in the left sidebar of DeepSeek Harness.
+2. Click **+ Add plugin** in the upper right.
+
+![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-en.png)
+
+3. Enter `dsh-apps` in **Package name or address** and click **Install**.
+4. When you see **Installed**, click **Enable now** at the bottom of the window.
+
+If the package is unavailable, paste this GitHub address into the same field. The screenshots below show this alternative.
+
+```text
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
+```
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png" width="46.5%" alt="Step 3. The full plugin address in the Add plugin window, with Install highlighted."></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
+</p>
+
+5. Open **DSH Explore** in the left sidebar. When you see **Recommended works**, click any cover to try a project.
+
+![Step 5. DSH Explore in the sidebar opens the Recommended feed](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-en.png)
+
+<details>
+<summary>Trouble installing or opening DSH Explore?</summary>
+
+- **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
+- **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **DSH Explore** again.
+- **Install failed?** Check the spelling of `dsh-apps` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-apps/issues). Remove personal details and credentials before posting.
+
+</details>
+
 ## Other installation methods
+
+[Download v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
 
 <details>
 <summary>Command line and local installation</summary>

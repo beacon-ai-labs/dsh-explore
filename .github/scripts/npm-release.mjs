@@ -1,10 +1,15 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash, createPublicKey, verify } from 'node:crypto'
-import { appendFileSync, writeFileSync } from 'node:fs'
+import { appendFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { dirname, join } from 'node:path'
+import { setTimeout as wait } from 'node:timers/promises'
 
 const repo = 'https://github.com/beacon-ai-labs/dsh-apps'
-const registry = 'https://registry.npmjs.org/dsh-apps'
+const primaryName = 'dsh-apps'
+export const scopedName = '@beacon-ai-labs/dsh-explore'
+const registryURL = name => 'https://registry.npmjs.org/' + name.replace('/', '%2f')
 const feed = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/stable.json'
 const publicKey = createPublicKey({
   key: Buffer.from('MCowBQYDK2VwAyEAg4clMm8HoZKnRfw8ScfNIWnTgrGhD4/BKwv4JkbD/ds=', 'base64'),
@@ -47,15 +52,108 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
   return 'sha512-' + digest('sha512', archive, 'base64')
 }
 
+/** Reuse the verified release and its single DSH panel. Only the module loader and installer use the scoped name. */
+export function buildScopedArchive(readTag) {
+  const pkg = JSON.parse(readTag('package.json'))
+  assert.equal(pkg.name, primaryName)
+  assert.ok(!pkg.private && !pkg.scripts && !pkg.publishConfig)
+  assert.deepEqual(['package.json', ...pkg.files].sort(), [...files].sort())
+  const patch = readTag('cordis.patch.yml').toString()
+  assert.equal(patch, '- insert:\n    - id: dsh-apps\n      name: dsh-apps\n')
+  const loader = 'window.__ModuleLoader__.load({id:"dsh-apps",factory('
+  const client = readTag('client.js').toString()
+  assert.ok(client.startsWith(loader), 'Unknown DSH client registration')
+  const dir = mkdtempSync(join(tmpdir(), 'dsh-explore-'))
+  try {
+    const contents = new Map()
+    for (const file of files) {
+      let data = readTag(file)
+      if (file === 'package.json') data = JSON.stringify({ ...pkg, name: scopedName }, null, 2) + '\n'
+      if (file === 'cordis.patch.yml') data = patch.replace('name: dsh-apps', 'name: "' + scopedName + '"')
+      if (file === 'client.js') data = client.replace(loader, loader.replace(primaryName, scopedName))
+      if (file.startsWith('README')) data = scopedGuide(file, pkg.version, data.toString())
+      const path = join(dir, file)
+      mkdirSync(dirname(path), { recursive: true })
+      writeFileSync(path, data, { mode: 0o644 })
+      contents.set(file, Buffer.from(data))
+    }
+    const result = execFileSync('npm', ['pack', '--ignore-scripts', '--json'], { cwd: dir, encoding: 'utf8' })
+    const [info] = JSON.parse(result)
+    assert.equal(info.filename, 'beacon-ai-labs-dsh-explore-' + pkg.version + '.tgz')
+    const bytes = readFileSync(join(dir, info.filename))
+    const tar = (...args) => execFileSync('tar', args, { input: bytes })
+    const paths = tar('-tzf', '-').toString().trim().split('\n').sort()
+    assert.deepEqual(paths, files.map(file => 'package/' + file).sort())
+    for (const [file, expected] of contents) {
+      assert.ok(tar('-xOzf', '-', 'package/' + file).equals(expected), 'Packing changed ' + file)
+    }
+    return bytes
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+}
+
+/** The first scoped release includes the reviewed gallery-first documentation published after the original tag. */
+function scopedGuide(path, version, source) {
+  if (version === '0.5.5') {
+    source = execFileSync('git', ['show', '8ee270efb8bf515b4ec7dff567d1e816148d4d03:' + path], { encoding: 'utf8' })
+  }
+  const intro = path === 'README.md'
+    ? 'This is the same plugin as [`dsh-apps`](https://www.npmjs.com/package/dsh-apps). Install only one. If you already have DSH Explore, keep your current installation.'
+    : '这个包与 [`dsh-apps`](https://www.npmjs.com/package/dsh-apps) 是同一款插件，二选一即可。已经安装 DSH Explore 的用户无需重复安装。'
+  const heading = path === 'README.md' ? '## Install\n' : '## 安装\n'
+  assert.ok(source.includes(heading))
+  if (source.includes('\n' + scopedName + '\n')) return source
+  assert.ok(source.includes('\ndsh-apps\n'), 'Update the scoped installation instructions')
+  return source.replace('https://www.npmjs.com/package/dsh-apps', 'https://www.npmjs.com/package/' + scopedName)
+    .replaceAll('`dsh-apps`', '`' + scopedName + '`')
+    .replaceAll('\ndsh-apps\n', '\n' + scopedName + '\n')
+    .replaceAll(' -w dsh-apps', ' -w ' + scopedName)
+    .replace(heading, heading + '\n' + intro + '\n')
+}
+
+/** Wait for asynchronous npm publication without caching a missing tarball on the CDN. */
+export async function verifyDownload(name, version, archive, request = fetch, delay = 10000, attempts = 60) {
+  assert.ok([primaryName, scopedName].includes(name))
+  assert.match(version, /^\d+\.\d+\.\d+$/)
+  const metadata = registryURL(name) + '/' + version
+  const file = name.split('/').pop() + '-' + version + '.tgz'
+  const url = 'https://registry.npmjs.org/' + name + '/-/' + file
+  const integrity = 'sha512-' + digest('sha512', archive, 'base64')
+  const get = target => request(target, { cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(30000) })
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    if (attempt) await wait(delay)
+    const response = await get(metadata)
+    if (response.status === 404) continue
+    assert.ok(response.ok, 'npm metadata returned ' + response.status)
+    const pkg = await response.json()
+    assert.equal(pkg.name, name)
+    assert.equal(pkg.version, version)
+    assert.equal(pkg.dist.integrity, integrity)
+    const download = await get(url)
+    if (download.status === 404) continue
+    assert.ok(download.ok, 'npm download returned ' + download.status)
+    assert.ok(Buffer.from(await download.arrayBuffer()).equals(archive), 'Unexpected npm tarball')
+    console.log('Verified public npm download', name, version)
+    return
+  }
+  throw Error('npm is still processing ' + name + '@' + version + '. Check the registry before retrying.')
+}
+
 /** Treat an exact rerun as success and never overwrite a different build or move latest backwards. */
-export function checkRegistry(record, version, integrity) {
+export function checkRegistry(record, version, integrity, name = primaryName) {
   if (record === null) return false
+  if (record.name !== undefined) assert.equal(record.name, name)
   const latest = record['dist-tags'].latest
   const existing = record.versions[version]
   if (existing) {
     assert.equal(existing.dist.integrity, integrity, 'This version already exists with different bytes')
     assert.equal(latest, version, 'Review npm dist-tags before retrying')
     return true
+  }
+  if (name === scopedName && record.name === scopedName && latest === '0.0.0-stage') {
+    assert.deepEqual(Object.keys(record.versions), [latest])
+    return false
   }
   assert.match(latest, /^\d+\.\d+\.\d+$/)
   assert.ok(version.localeCompare(latest, 'en', { numeric: true }) > 0, 'npm latest is newer')
@@ -64,12 +162,14 @@ export function checkRegistry(record, version, integrity) {
 
 async function read(url, redirect = 'error') {
   const response = await fetch(url, { cache: 'no-store', redirect, signal: AbortSignal.timeout(30000) })
-  if (url === registry && response.status === 404) return null
+  if ([registryURL(primaryName), registryURL(scopedName)].includes(url) && response.status === 404) return null
   if (!response.ok) throw Error(url + ' HTTP ' + response.status)
   return Buffer.from(await response.arrayBuffer())
 }
 
-async function prepare() {
+async function prepare(name) {
+  assert.ok([primaryName, scopedName].includes(name))
+  const registry = registryURL(name)
   const latest = await fetch(repo + '/releases/latest', { redirect: 'manual', signal: AbortSignal.timeout(15000) })
   const tag = latest.headers.get('location')?.split('/').pop()
   assert.match(tag, /^v(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/)
@@ -86,13 +186,23 @@ async function prepare() {
   const remote = git('ls-remote', '--refs', repo + '.git', ref).toString().split('\t')[0]
   assert.equal(git('rev-parse', ref).toString().trim(), remote, 'Local release tag differs from GitHub')
   const readTag = path => git('show', ref + ':' + path)
-  const integrity = checkBundle({ version, archive, sum: sum.toString(), envelope, readTag })
-  const exists = checkRegistry(record && JSON.parse(record), version, integrity)
-  console.log('Verified', file, integrity, exists ? 'already published' : 'ready to publish')
+  checkBundle({ version, archive, sum: sum.toString(), envelope, readTag })
+  const bytes = name === primaryName ? archive : buildScopedArchive(readTag)
+  const filename = name === primaryName ? file : 'beacon-ai-labs-dsh-explore-' + version + '.tgz'
+  const integrity = 'sha512-' + digest('sha512', bytes, 'base64')
+  const exists = checkRegistry(record && JSON.parse(record), version, integrity, name)
+  console.log('Verified', filename, integrity, exists ? 'already published' : 'ready to publish')
   if (process.env.GITHUB_OUTPUT) {
-    writeFileSync(file, archive, { flag: 'wx' })
-    appendFileSync(process.env.GITHUB_OUTPUT, 'file=' + file + '\nversion=' + version + '\nexists=' + exists + '\n')
+    writeFileSync(filename, bytes, { flag: 'wx' })
+    appendFileSync(process.env.GITHUB_OUTPUT, 'file=' + filename + '\nversion=' + version + '\nexists=' + exists + '\n')
   }
 }
 
-if (import.meta.main) await prepare()
+if (import.meta.main) {
+  const name = process.env.PACKAGE_NAME || primaryName
+  if (process.argv[2] === 'verify') {
+    await verifyDownload(name, process.env.RELEASE_VERSION, readFileSync(process.env.ARCHIVE))
+  } else {
+    await prepare(name)
+  }
+}

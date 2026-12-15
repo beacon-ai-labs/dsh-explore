@@ -25,7 +25,14 @@ jobs:
       ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
        (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft))
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    name: Publish ${{ matrix.package }}
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [dsh-apps, '@beacon-ai-labs/dsh-explore']
+    env:
+      PACKAGE_NAME: ${{ matrix.package }}
+    timeout-minutes: 15
     permissions:
       contents: read
       id-token: write
@@ -38,12 +45,14 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
+      - name: Test package identity, staging and download checks
+        run: node --test .github/scripts/npm-release.test.mjs
       - name: Check the stable signature, release assets, tag and npm registry
         id: verify
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: node .github/scripts/npm-release.mjs
-      - name: Test the exact installer without repacking
+      - name: Dry-run the verified installer
         if: steps.verify.outputs.exists == 'false'
         env:
           ARCHIVE: ${{ steps.verify.outputs.file }}
@@ -57,7 +66,5 @@ jobs:
         if: steps.verify.outputs.exists == 'true' || github.event_name == 'release' || inputs.publish
         env:
           ARCHIVE: ${{ steps.verify.outputs.file }}
-        run: |
-          curl --fail --silent --show-error --retry 5 --retry-all-errors --max-time 25 \
-            "https://registry.npmjs.org/dsh-apps/-/$ARCHIVE" -o "$RUNNER_TEMP/npm.tgz"
-          cmp "$ARCHIVE" "$RUNNER_TEMP/npm.tgz"
+          RELEASE_VERSION: ${{ steps.verify.outputs.version }}
+        run: node .github/scripts/npm-release.mjs verify

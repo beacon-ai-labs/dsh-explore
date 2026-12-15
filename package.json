@@ -1,0 +1,90 @@
+{
+  "name": "dsh-apps",
+  "version": "0.5.2",
+  "description": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh-explore",
+    "dshapp",
+    "vibe-coding",
+    "app-gallery",
+    "interactive-html",
+    "creative-coding",
+    "mini-games",
+    "3d",
+    "data-visualization",
+    "remix",
+    "AI创作",
+    "作品广场",
+    "互动作品",
+    "小游戏",
+    "数据可视化",
+    "做同款"
+  ],
+  "type": "module",
+  "main": "./src/boot.js",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    },
+    "catalog": {
+      "category": "ui",
+      "summary": {
+        "en": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
+        "zh": "在 DSH Explore 里试玩小游戏、转动 3D 模型、探索交互式看板。按频道逛作品，也能在对话里找灵感。遇到带「做个同款」的作品，写下想改的地方就能生成创作草稿。"
+      },
+      "capabilities": [
+        "tools",
+        "webServer",
+        "uiWorkspace",
+        "slots",
+        "locale",
+        "fs",
+        "workingDirectory",
+        "approval"
+      ]
+    }
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "exports": {
+    ".": "./src/boot.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "client.js",
+    "locale",
+    "services.json",
+    "icon.svg"
+  ],
+  "author": "Beacon AI Labs",
+  "homepage": "https://github.com/beacon-ai-labs/dsh-apps#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beacon-ai-labs/dsh-apps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/beacon-ai-labs/dsh-apps/issues"
+  },
+  "icon": "./icon.svg"
+}

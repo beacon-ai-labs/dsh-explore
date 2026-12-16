@@ -116,7 +116,7 @@ dsh-apps
 If the package is unavailable, paste this GitHub address into the same field. The screenshots below show this alternative.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.6
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.7
 ```
 
 <p align="center">
@@ -150,7 +150,7 @@ In step 3, you can also paste the [organization package name](https://www.npmjs.
 
 </details>
 
-[Download v0.5.6](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.6)
+[Download v0.5.7](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.7)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w dsh-apps
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-apps/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.6.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.6.tgz
+shasum -a 256 -c dsh-apps-0.5.7.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.7.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w dsh-apps` with the profile you used for installation.
@@ -190,7 +190,7 @@ Explore the public collection without signing in. Browsing and search use the on
 
 ### Optional usage reporting
 
-Reporting is off by default. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.
+Reporting is off by default. Select **Usage data** or the shield in the lower-right corner to review your options. Dismissing the prompt keeps reporting off. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.
 
 [Report a problem](https://github.com/beacon-ai-labs/dsh-apps/issues) with your DSH version, operating system and steps to reproduce. Leave out credentials and private project data.
 

@@ -207,6 +207,10 @@ The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/
 
 Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to bookmark projects, save a new version of your work or publish it under your name. You can review each version before sharing it. Open the arrow next to **Explore** to see your version and check for updates. DSH installs the full package after Explore checks the signed version and npm integrity. Auto-update is on by default for new installations. You can check for updates manually even when it is off. Restart DSH if prompted.
 
+### Sign-in and account settings
+
+Sign in with your existing method first. Open your profile picture → **Account settings** → **Link** and confirm the new identity. Both methods share one DSH Explore ID, projects and favorites. Matching names and emails never merge accounts. Keep at least one sign-in method linked.
+
 ### Optional usage reporting
 
 Reporting is off by default. Select **Usage data** or the shield in the lower-right corner to review your options. Dismissing the prompt keeps reporting off. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.

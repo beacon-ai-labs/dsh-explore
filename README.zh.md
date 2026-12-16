@@ -144,7 +144,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
 <details>
 <summary>已安装旧版，如何更新？</summary>
 
-从 0.5 升级时，请安装完整的 `@beacon-ai-labs/dsh-explore@0.6.0`，然后重启 DSH。0.5 的自动更新会停留在最后一个兼容版本。如果原插件包名为 `dsh-apps`，请先移除旧插件，再安装带组织名的包。
+如果面板显示 0.5.9，点击 **DSH Explore** 标题旁的箭头，开启 **自动更新**，再点 **检查更新**。看到 0.6.0 后，完全退出并重新打开 DSH 即可。即使安装包名是 `dsh-apps`，也无需卸载或重复安装。请在 Explore 面板里查看运行版本，插件管理页可能仍显示原安装包版本。
 </details>
 
 [下载 v0.6.0](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.0)

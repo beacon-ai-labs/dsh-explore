@@ -144,7 +144,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
 <details>
 <summary>Updating an existing installation</summary>
 
-Upgrading from 0.5? Install the full `@beacon-ai-labs/dsh-explore@0.6.0` package and restart DeepSeek Harness. The 0.5 update channel stays on its last compatible release. If your old installation is named `dsh-apps`, remove that plugin before installing the scoped package.
+If you are running 0.5.9, open the arrow beside **DSH Explore**, enable **Auto-update** and select **Check for updates**. When 0.6.0 appears, fully quit and reopen DeepSeek Harness. Keep your existing installation, including one listed as `dsh-apps`. Check the running version in the Explore panel. The plugin manager may still show the original package version.
 </details>
 
 [Download v0.6.0](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.0)

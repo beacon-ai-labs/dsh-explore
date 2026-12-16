@@ -152,10 +152,16 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 <details>
 <summary>命令行安装与本地安装</summary>
 
-先打开一次桌面客户端以初始化配置，再完全退出。任选下面一种方式安装，完成后重新打开客户端。如果使用网页版，把命令中的 `desktop` 换成 `web`。
+使用 **DSH 桌面版**时，先打开一次客户端以初始化配置，再完全退出。运行以下命令后重新打开客户端。
 
 ```sh
 dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
+```
+
+使用 **DSH 网页版**时，运行以下命令，然后重启 Web 服务。
+
+```sh
+dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 ```
 
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
@@ -194,3 +200,5 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ## 使用许可
 
 灯塔 AI 分发本插件的官方版本。允许安装和使用，允许插件市场收录并链接到官方下载地址。重新打包、镜像托管和再分发需另行授权。其他权利保留，详见[插件使用许可](https://github.com/beacon-ai-labs/dsh-explore/blob/main/LICENSE)。
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。

@@ -152,10 +152,16 @@ For npm updates, use the full package name `@beacon-ai-labs/dsh-explore`. Restar
 <details>
 <summary>Command line and local installation</summary>
 
-Open the desktop app once to initialize its profile, then quit it completely. Run one of the installation commands below and reopen the app. For DSH Web, replace `desktop` with `web`.
+For **DSH Desktop**, open the app once to initialize its profile, quit it completely, then run this command and reopen the app.
 
 ```sh
 dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
+```
+
+For **DSH Web**, run this command and restart the Web profile.
+
+```sh
+dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
@@ -194,3 +200,5 @@ Reporting is off by default. Select **Usage data** or the shield in the lower-ri
 ## License
 
 Beacon AI Labs distributes the official build. You may install and use it. Plugin catalogs may list DSH Explore and link to official downloads. Repackaging, mirroring and redistribution require separate permission. All other rights are reserved. See the [plugin license](https://github.com/beacon-ai-labs/dsh-explore/blob/main/LICENSE).
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.

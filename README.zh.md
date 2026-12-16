@@ -118,7 +118,7 @@
 如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。截图展示的是早期版本，请以这里的地址为准。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.3
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.4
 ```
 
 <p align="center">
@@ -144,12 +144,12 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.3
 <details>
 <summary>已安装旧版，如何更新？</summary>
 
-如果已通过 npm 安装 0.6.2 并开启自动更新，DSH 将自动安装 0.6.3，无需再次确认切换。升级后请完全退出并重新打开 DSH，用原来的方式登录一次。支持安全存储的桌面端可选择「在这台设备上保持登录」。
+如果已通过 npm 安装并开启自动更新，DSH 会自动安装 0.6.4。升级后请完全退出并重新打开 DSH。如果之前用 Google 或 DSH 登录时看到 `forbidden` 或请求已过期，请关闭旧标签页，在「探索」里用原来的方式重新发起登录。
 
 已安装 0.5.9 或 0.6.0 的用户，点 **DSH Explore** 旁的箭头，开启 **自动更新** 并点 **检查更新**。按提示重启 DSH，回到同一菜单点一次 **确认切换到正式包**。DSH 会换用 `@beacon-ai-labs/dsh-explore` 并保留你的作品，无需手动卸载。
 </details>
 
-[下载 v0.6.3](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.3)
+[下载 v0.6.4](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.4)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -169,7 +169,7 @@ dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.3.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.3.tgz
+shasum -a 256 -c dsh-apps-0.6.4.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.4.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。

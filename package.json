@@ -1,6 +1,6 @@
 {
   "name": "@beacon-ai-labs/dsh-explore",
-  "version": "0.5.9",
+  "version": "0.6.0",
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
   "keywords": [
     "dsh-explore",
@@ -50,6 +50,7 @@
       },
       "capabilities": [
         "tools",
+        "llm",
         "webServer",
         "uiWorkspace",
         "slots",
@@ -61,6 +62,7 @@
     }
   },
   "dependencies": {
+    "fflate": "0.8.4",
     "qrcode": "1.5.4"
   },
   "exports": {

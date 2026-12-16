@@ -118,7 +118,7 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
 ```
 
 <p align="center">
@@ -144,10 +144,10 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 <details>
 <summary>Updating an existing installation</summary>
 
-For npm updates, use the full package name `@beacon-ai-labs/dsh-explore`. Restart DeepSeek Harness after updating the plugin package. A signed panel update alone may leave the previous sidebar label in place.
+Upgrading from 0.5? Install the full `@beacon-ai-labs/dsh-explore@0.6.0` package and restart DeepSeek Harness. The 0.5 update channel stays on its last compatible release. If your old installation is named `dsh-apps`, remove that plugin before installing the scoped package.
 </details>
 
-[Download v0.5.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.5.9)
+[Download v0.6.0](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.0)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -167,7 +167,7 @@ dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
+shasum -a 256 -c dsh-apps-0.6.0.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.0.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
@@ -183,13 +183,13 @@ In **Plugins → Discover**, add this URL as an index source. If Discover is hid
 https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ```
 
-The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to an exact release. For version 0.5.9, Discover installs `@beacon-ai-labs/dsh-explore@0.5.9` from npm. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-explore) directly. The bundle manifest is at the root.
+The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to an exact release. Discover installs the Git commit tagged for this release. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-explore) directly. The bundle manifest is at the root.
 
 </details>
 
 ## Access and updates
 
-Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to like projects, save private work and confirm what you want to publish. Open the arrow next to **DSH Explore** to see your version and check for updates. Restart DSH if prompted to finish the update. Automatic updates are off by default. If enabled, the plugin checks the signature of each update before loading it.
+Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to bookmark projects, save a new version of your work or publish it under your name. You can review each version before sharing it. Open the arrow next to **DSH Explore** to see your version and check for updates. Restart DSH if prompted to finish the update. Automatic updates are off by default. If enabled, the plugin checks the signature of each update before loading it.
 
 ### Optional usage reporting
 

@@ -10,7 +10,15 @@ const repo = 'https://github.com/beacon-ai-labs/dsh-explore'
 const pluginId = 'dsh-apps'
 export const scopedName = '@beacon-ai-labs/dsh-explore'
 const registryURL = name => 'https://registry.npmjs.org/' + name.replace('/', '%2f')
-const feed = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/stable.json'
+
+/** Select only a reviewed installer family before comparing the signed release. */
+export function releaseFeed(version) {
+  const base = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/'
+  if (/^0\.5\.[2-9]$/.test(version)) return base + 'stable.json'
+  if (/^0\.6\.\d+$/.test(version)) return base + '0.6/stable.json'
+  throw new Error('Review the update channel for this installer version')
+}
+
 const publicKey = createPublicKey({
   key: Buffer.from('MCowBQYDK2VwAyEAg4clMm8HoZKnRfw8ScfNIWnTgrGhD4/BKwv4JkbD/ds=', 'base64'),
   type: 'spki', format: 'der',
@@ -22,6 +30,12 @@ const digest = (algorithm, bytes, encoding = 'hex') => createHash(algorithm).upd
 /** Tags predating the repository rename retain their original package metadata. */
 export function tagRepository(version) {
   return /^0\.5\.[2-8]$/.test(version) ? 'https://github.com/beacon-ai-labs/dsh-apps' : repo
+}
+
+export function checkPanel(embedded, signed) {
+  const name = /^function ([a-zA-Z_$][\w$]*)\(/.exec(embedded)?.[1]
+  assert.ok(name && signed.trimEnd() === embedded + 'export{' + name + ' as default};',
+    'Unexpected bundled panel')
 }
 
 /** Verify the released tarball without unpacking or running any of its contents. */
@@ -55,8 +69,7 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
   const host = readTag('dist/index.js').toString()
   assert.ok(host.includes(stable.contract) && host.includes(hostHash), 'Unexpected bundled host')
   const ui = readTag('client.js').toString().split('/* dsh-apps:market */(')[1]?.split(')/* dsh-apps:end */')[0]
-  assert.ok(ui && stable.ui.startsWith(ui) && /^export\{\w+ as default\};\s*$/.test(stable.ui.slice(ui.length)),
-    'Unexpected bundled panel')
+  checkPanel(ui, stable.ui)
   return 'sha512-' + digest('sha512', archive, 'base64')
 }
 
@@ -192,7 +205,7 @@ async function prepare(name) {
   const file = 'dsh-apps-' + version + '.tgz'
   const url = repo + '/releases/download/' + tag + '/' + file
   const [archive, sum, envelope, record] = await Promise.all([
-    read(url, 'follow'), read(url + '.sha256', 'follow'), read(feed), read(registry),
+    read(url, 'follow'), read(url + '.sha256', 'follow'), read(releaseFeed(version)), read(registry),
   ])
   const ref = 'refs/tags/' + tag
   const git = (...args) => execFileSync('git', args)

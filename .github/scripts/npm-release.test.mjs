@@ -124,3 +124,25 @@ test('market previews use existing repository images outside the installer', () 
   }
   assert.ok(!pkg.files.includes('screenshots.json'))
 })
+
+test('signed update feeds are scoped to compatible full installers', async () => {
+  const { releaseFeed } = await import('./npm-release.mjs')
+  const base = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/'
+  assert.equal(releaseFeed('0.5.9'), base + 'stable.json')
+  assert.equal(releaseFeed('0.6.0'), base + '0.6/stable.json')
+  assert.equal(releaseFeed('0.6.12'), base + '0.6/stable.json')
+  assert.throws(() => releaseFeed('0.7.0'))
+})
+
+test('the installer must embed the exact default export, including dollar signs in minified names', async () => {
+  const { checkPanel } = await import('./npm-release.mjs')
+  for (const name of ['a', '$r', 'x$2']) {
+    const panel = 'function ' + name + '(){return 1}'
+    const signed = panel + 'export{' + name + ' as default};\n'
+    checkPanel(panel, signed)
+    assert.throws(() => checkPanel(panel, signed.replace('return 1', 'return 2')))
+    assert.throws(() => checkPanel(panel, signed.replace('{' + name + ' as', '{other as')))
+    assert.throws(() => checkPanel(panel, signed + 'extra()'))
+    assert.throws(() => checkPanel(undefined, signed))
+  }
+})

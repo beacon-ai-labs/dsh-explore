@@ -116,7 +116,7 @@ dsh-apps
 如果找不到包，把下面这行 GitHub 地址粘贴到同一个输入框。图中展示的是这种安装方式。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.7
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.8
 ```
 
 <p align="center">
@@ -150,7 +150,7 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.7
 
 </details>
 
-[下载 v0.5.7](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.7)
+[下载 v0.5.8](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.8)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w dsh-apps
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-apps/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.7.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.7.tgz
+shasum -a 256 -c dsh-apps-0.5.8.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.8.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w dsh-apps`。
@@ -186,7 +186,7 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
 
 ## 联网与更新
 
-浏览公开作品无需登录。浏览和搜索会访问在线服务，互动预览从独立的内容域名加载。登录后可点赞、保存私有作品，并在确认后发布作品。自动更新默认关闭，开启后会在加载更新前验证代码签名。
+浏览公开作品无需登录。浏览和搜索会访问在线服务，互动预览从独立的内容域名加载。登录后可点赞、保存私有作品，并在确认后发布作品。点击 **DSH Explore** 旁的下拉箭头可以查看版本、检查更新。如提示需要重启，请重启 DSH 完成更新。自动更新默认关闭，开启后会在加载更新前验证代码签名。
 
 ### 可选的使用统计
 

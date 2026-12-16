@@ -116,7 +116,7 @@ dsh-apps
 If the package is unavailable, paste this GitHub address into the same field. The screenshots below show this alternative.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.7
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.8
 ```
 
 <p align="center">
@@ -150,7 +150,7 @@ In step 3, you can also paste the [organization package name](https://www.npmjs.
 
 </details>
 
-[Download v0.5.7](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.7)
+[Download v0.5.8](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.8)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w dsh-apps
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-apps/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.7.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.7.tgz
+shasum -a 256 -c dsh-apps-0.5.8.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.8.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w dsh-apps` with the profile you used for installation.
@@ -186,7 +186,7 @@ The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/
 
 ## Access and updates
 
-Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to like projects, save private work and confirm what you want to publish. Automatic updates are off by default. If enabled, the plugin checks the signature of each update before loading it.
+Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to like projects, save private work and confirm what you want to publish. Open the arrow next to **DSH Explore** to see your version and check for updates. Restart DSH if prompted to finish the update. Automatic updates are off by default. If enabled, the plugin checks the signature of each update before loading it.
 
 ### Optional usage reporting
 

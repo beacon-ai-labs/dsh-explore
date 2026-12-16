@@ -6,8 +6,8 @@ import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { setTimeout as wait } from 'node:timers/promises'
 
-const repo = 'https://github.com/beacon-ai-labs/dsh-apps'
-const primaryName = 'dsh-apps'
+const repo = 'https://github.com/beacon-ai-labs/dsh-explore'
+const legacyName = 'dsh-apps'
 export const scopedName = '@beacon-ai-labs/dsh-explore'
 const registryURL = name => 'https://registry.npmjs.org/' + name.replace('/', '%2f')
 const feed = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/stable.json'
@@ -18,6 +18,11 @@ const publicKey = createPublicKey({
 const files = ['LICENSE', 'README.md', 'README.zh.md', 'client.js', 'cordis.patch.yml',
   'dist/index.js', 'icon.svg', 'locale/en.json', 'locale/zh.json', 'package.json', 'services.json']
 const digest = (algorithm, bytes, encoding = 'hex') => createHash(algorithm).update(bytes).digest(encoding)
+
+/** Tags predating the repository rename retain their original package metadata. */
+export function tagRepository(version) {
+  return /^0\.5\.[2-8]$/.test(version) ? 'https://github.com/beacon-ai-labs/dsh-apps' : repo
+}
 
 /** Verify the released tarball without unpacking or running any of its contents. */
 export function checkBundle({ version, archive, sum, envelope, readTag }) {
@@ -39,7 +44,9 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
   const pkg = JSON.parse(readTag('package.json'))
   assert.equal(pkg.name, 'dsh-apps')
   assert.equal(pkg.version, version)
-  assert.equal(pkg.repository.url, 'git+' + repo + '.git')
+  const source = tagRepository(version)
+  assert.equal(pkg.repository.url, 'git+' + source + '.git')
+  if (source === repo) assert.equal(pkg.homepage, 'https://dshapp.ai/')
   assert.ok(!pkg.private && !pkg.scripts && !pkg.publishConfig)
   const hostHash = digest('sha256', JSON.stringify(Object.keys(stable.host).sort().map(path => [
     path, path.startsWith('locale/') ? JSON.parse(stable.host[path]).messages : stable.host[path],
@@ -55,7 +62,7 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
 /** Reuse the verified release and its single DSH panel. Only the module loader and installer use the scoped name. */
 export function buildScopedArchive(readTag) {
   const pkg = JSON.parse(readTag('package.json'))
-  assert.equal(pkg.name, primaryName)
+  assert.equal(pkg.name, legacyName)
   assert.ok(!pkg.private && !pkg.scripts && !pkg.publishConfig)
   assert.deepEqual(['package.json', ...pkg.files].sort(), [...files].sort())
   const patch = readTag('cordis.patch.yml').toString()
@@ -70,7 +77,7 @@ export function buildScopedArchive(readTag) {
       let data = readTag(file)
       if (file === 'package.json') data = JSON.stringify({ ...pkg, name: scopedName }, null, 2) + '\n'
       if (file === 'cordis.patch.yml') data = patch.replace('name: dsh-apps', 'name: "' + scopedName + '"')
-      if (file === 'client.js') data = client.replace(loader, loader.replace(primaryName, scopedName))
+      if (file === 'client.js') data = client.replace(loader, loader.replace(legacyName, scopedName))
       if (file.startsWith('README')) data = scopedGuide(file, pkg.version, data.toString())
       const path = join(dir, file)
       mkdirSync(dirname(path), { recursive: true })
@@ -114,7 +121,7 @@ function scopedGuide(path, version, source) {
 
 /** Wait for asynchronous npm publication without caching a missing tarball on the CDN. */
 export async function verifyDownload(name, version, archive, request = fetch, delay = 10000, attempts = 60) {
-  assert.ok([primaryName, scopedName].includes(name))
+  assert.ok([legacyName, scopedName].includes(name))
   assert.match(version, /^\d+\.\d+\.\d+$/)
   const metadata = registryURL(name) + '/' + version
   const file = name.split('/').pop() + '-' + version + '.tgz'
@@ -141,7 +148,7 @@ export async function verifyDownload(name, version, archive, request = fetch, de
 }
 
 /** Treat an exact rerun as success and never overwrite a different build or move latest backwards. */
-export function checkRegistry(record, version, integrity, name = primaryName) {
+export function checkRegistry(record, version, integrity, name = legacyName) {
   if (record === null) return false
   if (record.name !== undefined) assert.equal(record.name, name)
   const latest = record['dist-tags'].latest
@@ -162,13 +169,13 @@ export function checkRegistry(record, version, integrity, name = primaryName) {
 
 async function read(url, redirect = 'error') {
   const response = await fetch(url, { cache: 'no-store', redirect, signal: AbortSignal.timeout(30000) })
-  if ([registryURL(primaryName), registryURL(scopedName)].includes(url) && response.status === 404) return null
+  if ([registryURL(legacyName), registryURL(scopedName)].includes(url) && response.status === 404) return null
   if (!response.ok) throw Error(url + ' HTTP ' + response.status)
   return Buffer.from(await response.arrayBuffer())
 }
 
 async function prepare(name) {
-  assert.ok([primaryName, scopedName].includes(name))
+  assert.ok([legacyName, scopedName].includes(name))
   const registry = registryURL(name)
   const latest = await fetch(repo + '/releases/latest', { redirect: 'manual', signal: AbortSignal.timeout(15000) })
   const tag = latest.headers.get('location')?.split('/').pop()
@@ -187,8 +194,8 @@ async function prepare(name) {
   assert.equal(git('rev-parse', ref).toString().trim(), remote, 'Local release tag differs from GitHub')
   const readTag = path => git('show', ref + ':' + path)
   checkBundle({ version, archive, sum: sum.toString(), envelope, readTag })
-  const bytes = name === primaryName ? archive : buildScopedArchive(readTag)
-  const filename = name === primaryName ? file : 'beacon-ai-labs-dsh-explore-' + version + '.tgz'
+  const bytes = name === legacyName ? archive : buildScopedArchive(readTag)
+  const filename = name === legacyName ? file : 'beacon-ai-labs-dsh-explore-' + version + '.tgz'
   const integrity = 'sha512-' + digest('sha512', bytes, 'base64')
   const exists = checkRegistry(record && JSON.parse(record), version, integrity, name)
   console.log('Verified', filename, integrity, exists ? 'already published' : 'ready to publish')
@@ -199,7 +206,7 @@ async function prepare(name) {
 }
 
 if (import.meta.main) {
-  const name = process.env.PACKAGE_NAME || primaryName
+  const name = process.env.PACKAGE_NAME || scopedName
   if (process.argv[2] === 'verify') {
     await verifyDownload(name, process.env.RELEASE_VERSION, readFileSync(process.env.ARCHIVE))
   } else {

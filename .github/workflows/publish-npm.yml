@@ -21,7 +21,7 @@ concurrency:
 jobs:
   publish:
     if: >-
-      github.repository == 'beacon-ai-labs/dsh-apps' &&
+      github.repository == 'beacon-ai-labs/dsh-explore' &&
       ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
        (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft))
     runs-on: ubuntu-latest
@@ -29,7 +29,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [dsh-apps, '@beacon-ai-labs/dsh-explore']
+        package: ['@beacon-ai-labs/dsh-explore', dsh-apps]
     env:
       PACKAGE_NAME: ${{ matrix.package }}
     timeout-minutes: 15

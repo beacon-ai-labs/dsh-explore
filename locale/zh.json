@@ -1,10 +1,16 @@
 {
   "meta": {
     "title": "DSH Explore",
-    "description": "在 DSH Explore 里试玩小游戏、转动 3D 模型、探索交互式看板。按频道逛作品，也能在对话里找灵感。遇到带「做个同款」的作品，写下想改的地方就能生成创作草稿。",
+    "description": "DSH Explore 是 DeepSeek Harness 里的创作灵感库，精选全网优秀 AI 作品。在对话里说说你想做什么，找到值得借鉴的作品，亲自体验，再和 AI 一起做出自己的版本。",
     "detail": "README.zh.md"
   },
   "panel": {
+    "sidebarLabel": "Explore",
+    "accountId": "DSH Explore ID",
+    "accountIdCopied": "已复制 DSH Explore ID",
+    "copyAccountId": "复制 DSH Explore ID",
+    "unlinkNotice": " 将无法登录此 DSH Explore 账号。你的作品、应用和点赞记录都会保留。",
+    "linkedElsewhere": " 已绑定到另一个 DSH Explore 账号。请换个账号，或先在原账号中解除绑定。",
     "usageTitle": "使用统计",
     "usageOn": "开",
     "usageOff": "关",
@@ -290,14 +296,14 @@
     "conflict": "提交冲突：该请求标识已用于不同的提交内容。",
     "validationFailed": "提交的作品信息或频道参数不合法。",
     "serviceUnavailable": "市场服务暂时不可用，请稍后重试。",
-    "approveRead": "允许读取 {path} 中的 {count} 个文件（共 {bytes} 字节）以准备 DshApp 提交？确认卡片提交前不会上传任何内容。",
+    "approveRead": "允许读取 {path} 中的 {count} 个文件（共 {bytes} 字节）以准备 DSH Explore 提交？确认卡片提交前不会上传任何内容。",
     "denied": "未获读取授权，没有读取文件或上传任何内容。",
     "idle": "本会话尚未确认任何提交。",
     "unconfirmed": "未能确认提交结果，请先查询近期提交回执再重试。",
     "processing": "已提交，服务端正在处理。",
     "notLive": "该作品当前未公开上线。",
     "draftLimit": "待确认作品过多，请先完成或取消已有卡片。",
-    "confirmCard": "作品已准备就绪，请在 DshApp 确认卡片中核对并选择收录或公开发布。目前尚未上传。",
+    "confirmCard": "作品已准备就绪，请在 DSH Explore 确认卡片中核对并选择收录或公开发布。目前尚未上传。",
     "savedPrivate": "已保存到云端「我的应用」（私有，仅自己可见）。",
     "choose": "请确认要提交的成品。如果没有候选，请在当前对话中指定成品路径。",
     "channelsLimit": "最多选择 5 个不重复的频道。"

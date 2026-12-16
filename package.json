@@ -1,11 +1,14 @@
 {
   "name": "dsh-apps",
-  "version": "0.5.8",
-  "description": "Discover standout AI projects from across the web in DeepSeek Harness. Ask DSH Explore for ideas in chat, try the originals, and start a new draft with Remix.",
+  "version": "0.5.9",
+  "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
   "keywords": [
+    "dsh-explore",
+    "dsh",
+    "explore",
+    "dsh-apps",
     "dsh-plugin",
     "deepseek-harness",
-    "dsh-explore",
     "dshapp",
     "vibe-coding",
     "creative-ai",
@@ -42,7 +45,7 @@
     "catalog": {
       "category": "ui",
       "summary": {
-        "en": "Discover standout AI projects from across the web in DeepSeek Harness. Ask DSH Explore for ideas in chat, try the originals, and start a new draft with Remix.",
+        "en": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
         "zh": "DSH Explore 是 DeepSeek Harness 里的创作灵感库，精选全网优秀 AI 作品。在对话里说说你想做什么，找到值得借鉴的作品，亲自体验，再和 AI 一起做出自己的版本。"
       },
       "capabilities": [
@@ -80,13 +83,13 @@
     "icon.svg"
   ],
   "author": "Beacon AI Labs",
-  "homepage": "https://github.com/beacon-ai-labs/dsh-apps#readme",
+  "homepage": "https://dshapp.ai/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/beacon-ai-labs/dsh-apps.git"
+    "url": "git+https://github.com/beacon-ai-labs/dsh-explore.git"
   },
   "bugs": {
-    "url": "https://github.com/beacon-ai-labs/dsh-apps/issues"
+    "url": "https://github.com/beacon-ai-labs/dsh-explore/issues"
   },
   "icon": "./icon.svg",
   "license": "SEE LICENSE IN LICENSE"

@@ -1,6 +1,6 @@
-# <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/icon.svg" width="32" height="32" alt=""> DSH Explore
+# <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[English](https://github.com/beacon-ai-labs/dsh-apps#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装)
+[English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [官网](https://dshapp.ai/)
 
 **DSH Explore 是 DeepSeek Harness 里的 AI 作品灵感库。**
 
@@ -70,13 +70,13 @@
 
 在 **DeepSeek Harness** 里打开 DSH Explore，搜一个「城」字。你可以俯瞰重庆的立体街巷，在海岛上铺一条铁路，或是跟着一滴雨穿过整座城市。
 
-![DeepSeek Harness 网页版中的 DSH Explore 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-zh.jpg?v=2)
+![DeepSeek Harness 网页版中的 DSH Explore 显示频道导航和六件城市主题作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg?v=2)
 
 把《穿越螺旋星系》和《悬浮书架之间》放在一起，会是什么样？在 **DeepSeek Harness** 里试试这个想法。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/galaxy-zh.jpg" width="48.2%" alt="在 DSH Explore 中飞向螺旋星系中心">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/library-zh.jpg" width="48.2%" alt="在 DSH Explore 中仰望悬浮书架间的鲸骨">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/galaxy-zh.jpg" width="48.2%" alt="在 DSH Explore 中飞向螺旋星系中心">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/library-zh.jpg" width="48.2%" alt="在 DSH Explore 中仰望悬浮书架间的鲸骨">
 </p>
 
 > 帮我做一座可以漫游的 3D 图书馆。抽出一本书，书页就散成一片旋转的星系。点一颗星读一页，合上书，星光就落回书架。
@@ -87,7 +87,7 @@
 
 把两件作品的灵感放在一起试试。在[《一滴雨穿过城市》](https://under-the-city.gpt-6-3-astra.demos.sulat.com/)里，跟着雨滴从屋顶滑向街道。再打开[《玻璃琴》](https://developers.openai.com/showcase/glass-armonica)，轻触旋转的玻璃碗，弹一段旋律。
 
-![在 DSH Explore 内体验《玻璃琴》，右侧可查看创作者、原作和来源](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/glass-zh.jpg)
+![在 DSH Explore 内体验《玻璃琴》，右侧可查看创作者、原作和来源](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-zh.jpg)
 
 如果落在窗上的每一滴雨，都能发出一个音呢？把这个想法带回 DeepSeek Harness。
 
@@ -99,58 +99,55 @@
 
 打开 **DeepSeek Harness**（[官网下载桌面端](https://www.deepseek.com/harness/)）。直接在应用里安装插件，无需手动下载压缩包。
 
-复制下面的[插件包名](https://www.npmjs.com/package/dsh-apps)，安装后它会显示为 **DSH Explore**。
+复制完整的 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，保留开头的组织名。插件列表中显示的是 Beacon AI Labs 发布的 **DSH Explore**。
 
 ```text
-dsh-apps
+@beacon-ai-labs/dsh-explore
 ```
+
+已安装 `dsh-apps` 的用户可继续用原包更新，无需卸载或另装。两个包只装一个。请勿省略组织名，`dsh-explore` 是另一款插件。
 
 1. 在 DeepSeek Harness 左侧栏点 **插件**。
 2. 点右上角的 **＋ 添加插件**。
 
-![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-zh.png)
+![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-zh.png)
 
-3. 在 **包名或地址** 里输入 `dsh-apps`，点 **安装**。
+3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore`，点 **安装**。
 4. 看到「已安装」后，点底部的 **立即启用**。
 
-如果找不到包，把下面这行 GitHub 地址粘贴到同一个输入框。图中展示的是这种安装方式。
+如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。截图展示的是早期版本，请以这里的地址为准。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.8
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 ```
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-zh.png" width="48%" alt="第 3 步，在「添加插件」窗口粘贴完整地址，点下方的「安装」。"></a>
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-zh.png" width="48%" alt="第 4 步，在「已安装」窗口点「立即启用」。"></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-zh.png" width="48%" alt="第 3 步，在「添加插件」窗口粘贴完整地址，点下方的「安装」。"></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-zh.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-zh.png" width="48%" alt="第 4 步，在「已安装」窗口点「立即启用」。"></a>
 </p>
 
-5. 点左侧栏新增的 **DSH Explore**。看到「推荐作品」就装好了，点任意封面即可体验。
+5. 点左侧栏的 **Explore**，面板标题为 **DSH Explore**。点击任意封面即可体验作品。
 
-![第 5 步，从左侧栏打开 DSH Explore，右侧显示推荐作品](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-zh.png)
+![第 5 步，旧版侧边栏和推荐作品面板](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/explore-guide-zh.png)
 
 <details>
 <summary>安装失败、找不到插件或看不到作品？</summary>
 
 - **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
-- **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点 DSH Explore 重新打开。
-- **安装失败？** 检查包名是否为 `dsh-apps`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-apps/issues)。
+- **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点 Explore 重新打开。
+- **安装失败？** 检查包名是否为 `@beacon-ai-labs/dsh-explore`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-explore/issues)。
 
 </details>
 
 ## 其他安装方式
 
 <details>
-<summary>从 Beacon AI Labs 的 npm 组织安装</summary>
+<summary>已安装旧版，如何更新？</summary>
 
-第 3 步也可以在 **包名或地址** 里粘贴下面的[组织包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)。两个包都是 DSH Explore，**选一个安装即可**。已经装过 `dsh-apps` 的用户可以继续使用，无需重装。
-
-```text
-@beacon-ai-labs/dsh-explore
-```
-
+如果你安装的是 [`dsh-apps`](https://www.npmjs.com/package/dsh-apps)，请继续沿用。两个包共用插件 ID 和签名更新通道。仅更新面板后，侧边栏可能仍显示 **DSH Explore**。如需显示 **Explore**，请按原安装方式升级插件包并重启 DSH。
 </details>
 
-[下载 v0.5.8](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.8)
+[下载 v0.5.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.5.9)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -158,16 +155,16 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.8
 先打开一次桌面客户端以初始化配置，再完全退出。任选下面一种方式安装，完成后重新打开客户端。如果使用网页版，把命令中的 `desktop` 换成 `web`。
 
 ```sh
-dsh plugin --profile desktop add -w dsh-apps
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
 ```
 
-如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-apps/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
+如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.8.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.8.tgz
+shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w dsh-apps`。
+运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如使用 GitHub、本地压缩包或旧包安装，请将卸载命令中的包名换成 `dsh-apps`。
 
 </details>
 
@@ -177,10 +174,10 @@ shasum -a 256 -c dsh-apps-0.5.8.tgz.sha256 && dsh plugin --profile desktop add -
 进入 **插件 → 发现 → 添加索引源**，粘贴下面的地址。若看不到「发现」，先在实验性插件里启用自定义插件索引。
 
 ```text
-https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
+https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ```
 
-索引采用 [DSH 格式 1](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)，安装时锁定到具体的提交。插件市场维护者也可以直接导入[仓库地址](https://github.com/beacon-ai-labs/dsh-apps)，在根目录读取插件清单。
+索引采用 [DSH 格式 1](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)，安装时锁定到具体的提交。插件市场维护者也可以直接导入[仓库地址](https://github.com/beacon-ai-labs/dsh-explore)，在根目录读取插件清单。
 
 </details>
 
@@ -192,8 +189,8 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
 
 默认关闭。点击右下角的「使用统计」或盾牌图标可查看和修改设置。收起提示不会开启统计。只有在插件内选择「允许统计」后，DSH Explore 才会通过 Google Cloud 和 Google Analytics 统计使用情况。随机标识用于关联版本、操作系统、语言、所选来源、网络所在国家或地区以及预览、全屏时长、分享、做同款和图库工具调用等操作。公开作品编号可能随操作发送。统计不包含搜索词、对话、文件或账号信息。行为明细保留 30 天，Google Analytics 使用独立的保留设置。你可以随时在「使用统计」中关闭统计并清除本机标识。拒绝不影响使用。
 
-[反馈问题](https://github.com/beacon-ai-labs/dsh-apps/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
+[反馈问题](https://github.com/beacon-ai-labs/dsh-explore/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
 
 ## 使用许可
 
-灯塔 AI 分发本插件的官方版本。允许安装和使用，允许插件市场收录并链接到官方下载地址。重新打包、镜像托管和再分发需另行授权。其他权利保留，详见[插件使用许可](https://github.com/beacon-ai-labs/dsh-apps/blob/main/LICENSE)。
+灯塔 AI 分发本插件的官方版本。允许安装和使用，允许插件市场收录并链接到官方下载地址。重新打包、镜像托管和再分发需另行授权。其他权利保留，详见[插件使用许可](https://github.com/beacon-ai-labs/dsh-explore/blob/main/LICENSE)。

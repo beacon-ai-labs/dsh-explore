@@ -1,8 +1,8 @@
-# <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/icon.svg" width="32" height="32" alt=""> DSH Explore
+# <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[简体中文](https://github.com/beacon-ai-labs/dsh-apps/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install)
+[简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Website](https://dshapp.ai/)
 
-**Discover interactive AI projects from across the web in DeepSeek Harness.**
+**DSH Explore is a gallery of interactive AI projects for DeepSeek Harness.**
 
 Click a cover to try a project in your browser. You can also ask DSH Explore in chat, “I want to build a library full of stars. Show me a few 3D projects for inspiration.”
 
@@ -70,13 +70,13 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 
 A search for cities in **DSH Explore** turns up six ways to explore one idea. See Chongqing from above in 3D, lay tracks across a tiny island or follow a raindrop through the streets.
 
-![DSH Explore in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/search-en.jpg?v=2)
+![DSH Explore in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=2)
 
 What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** and **Biblioteca Vasconcelos** together in a DeepSeek Harness chat.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/galaxy-en.jpg" width="48.2%" alt="Flying into a spiral galaxy in DSH Explore">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/library-en.jpg" width="48.2%" alt="The whale skeleton in the grand hall of Biblioteca Vasconcelos in DSH Explore">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/galaxy-en.jpg" width="48.2%" alt="Flying into a spiral galaxy in DSH Explore">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/library-en.jpg" width="48.2%" alt="The whale skeleton in the grand hall of Biblioteca Vasconcelos in DSH Explore">
 </p>
 
 > Build a 3D library I can walk through. When I pull a book from the shelf, let its pages swirl into a galaxy. Let me click a star to read a page and close the book to send the stars back to the shelf.
@@ -87,7 +87,7 @@ What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** a
 
 Follow a raindrop off a rooftop in [Under the City](https://under-the-city.gpt-6-3-astra.demos.sulat.com/) by Sulat. Tap a spinning glass bowl to play a note in [Glass Armonica](https://developers.openai.com/showcase/glass-armonica) by Katia Gil Guzman of OpenAI.
 
-![Glass Armonica open in DSH Explore, with playable keys, creator credit and links to the original project and its source](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/glass-en.jpg)
+![Glass Armonica open in DSH Explore, with playable keys, creator credit and links to the original project and its source](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-en.jpg)
 
 Borrow the rain from one and the music from the other. Try this in DeepSeek Harness.
 
@@ -99,58 +99,55 @@ Some projects also offer **Remix**. Describe your twist and DSH Explore opens a 
 
 Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harness/)). You can install the plugin right in the app without downloading a separate file.
 
-Copy the [package name](https://www.npmjs.com/package/dsh-apps) below. The plugin appears as **DSH Explore** once installed.
+Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore), including the organization prefix. In the plugin list, look for **DSH Explore** by Beacon AI Labs.
 
 ```text
-dsh-apps
+@beacon-ai-labs/dsh-explore
 ```
+
+Already using `dsh-apps`? Keep your installation and update it in place. Install only one of the two packages. The unscoped package `dsh-explore` is an unrelated plugin.
 
 1. Select **Plugins** in the left sidebar of DeepSeek Harness.
 2. Click **+ Add plugin** in the upper right.
 
-![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/plugins-guide-en.png)
+![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png)
 
-3. Enter `dsh-apps` in **Package name or address** and click **Install**.
+3. Enter `@beacon-ai-labs/dsh-explore` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
-If the package is unavailable, paste this GitHub address into the same field. The screenshots below show this alternative.
+If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.8
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 ```
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/paste-guide-en.png" width="46.5%" alt="Step 3. The full plugin address in the Add plugin window, with Install highlighted."></a>
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png" width="46.5%" alt="Step 3. The full plugin address in the Add plugin window, with Install highlighted."></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
 </p>
 
-5. Open **DSH Explore** in the left sidebar. When you see **Recommended works**, click any cover to try a project.
+5. Select **Explore** in the left sidebar. The panel title is **DSH Explore**. Select any cover to try a project.
 
-![Step 5. DSH Explore in the sidebar opens the Recommended feed](https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/.github/screenshots/explore-guide-en.png)
+![Step 5. The Explore panel in an earlier installation](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/explore-guide-en.png)
 
 <details>
 <summary>Trouble installing or opening DSH Explore?</summary>
 
 - **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
-- **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **DSH Explore** again.
-- **Install failed?** Check the spelling of `dsh-apps` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-apps/issues). Remove personal details and credentials before posting.
+- **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **Explore** again.
+- **Install failed?** Check the spelling of `@beacon-ai-labs/dsh-explore` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-explore/issues). Remove personal details and credentials before posting.
 
 </details>
 
 ## Other installation methods
 
 <details>
-<summary>Install from the Beacon AI Labs npm organization</summary>
+<summary>Updating an existing installation</summary>
 
-In step 3, you can also paste the [organization package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) into **Package name or address**. Both names install DSH Explore. **Choose only one.** If you already use `dsh-apps`, keep your current installation.
-
-```text
-@beacon-ai-labs/dsh-explore
-```
-
+If you installed [`dsh-apps`](https://www.npmjs.com/package/dsh-apps), keep using it. Both packages use the same plugin ID and signed update channel. Signed panel updates may leave the old **DSH Explore** sidebar label in place. To get the shorter label, update the installed package through your original installation method and restart DSH.
 </details>
 
-[Download v0.5.8](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.8)
+[Download v0.5.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.5.9)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -158,16 +155,16 @@ In step 3, you can also paste the [organization package name](https://www.npmjs.
 Open the desktop app once to initialize its profile, then quit it completely. Run one of the installation commands below and reopen the app. For DSH Web, replace `desktop` with `web`.
 
 ```sh
-dsh plugin --profile desktop add -w dsh-apps
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
 ```
 
-For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-apps/releases) in the same folder. In that folder, verify the checksum before installing.
+For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.8.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.8.tgz
+shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w dsh-apps` with the profile you used for installation.
+Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. For a GitHub, local archive or legacy package installation, use `dsh-apps` instead of the scoped name.
 
 </details>
 
@@ -177,10 +174,10 @@ Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. 
 In **Plugins → Discover**, add this URL as an index source. If Discover is hidden, enable the experimental custom plugin index in Plugins first.
 
 ```text
-https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
+https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ```
 
-The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to a specific Git commit. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-apps) directly. The bundle manifest is at the root.
+The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to a specific Git commit. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-explore) directly. The bundle manifest is at the root.
 
 </details>
 
@@ -192,8 +189,8 @@ Explore the public collection without signing in. Browsing and search use the on
 
 Reporting is off by default. Select **Usage data** or the shield in the lower-right corner to review your options. Dismissing the prompt keeps reporting off. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.
 
-[Report a problem](https://github.com/beacon-ai-labs/dsh-apps/issues) with your DSH version, operating system and steps to reproduce. Leave out credentials and private project data.
+[Report a problem](https://github.com/beacon-ai-labs/dsh-explore/issues) with your DSH version, operating system and steps to reproduce. Leave out credentials and private project data.
 
 ## License
 
-Beacon AI Labs distributes the official build. You may install and use it. Plugin catalogs may list DSH Explore and link to official downloads. Repackaging, mirroring and redistribution require separate permission. All other rights are reserved. See the [plugin license](https://github.com/beacon-ai-labs/dsh-apps/blob/main/LICENSE).
+Beacon AI Labs distributes the official build. You may install and use it. Plugin catalogs may list DSH Explore and link to official downloads. Repackaging, mirroring and redistribution require separate permission. All other rights are reserved. See the [plugin license](https://github.com/beacon-ai-labs/dsh-explore/blob/main/LICENSE).

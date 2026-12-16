@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import test from 'node:test'
-import { buildScopedArchive, checkRegistry, verifyDownload, scopedName } from './npm-release.mjs'
+import { buildScopedArchive, checkRegistry, verifyDownload, scopedName, tagRepository } from './npm-release.mjs'
 
 const read = path => execFileSync('git', ['show', 'refs/tags/v0.5.5:' + path])
 const version = '0.5.5'
@@ -54,4 +54,10 @@ test('wait for npm metadata before downloading and compare the actual bytes', as
   assert.ok(paths[2].includes('/@beacon-ai-labs/dsh-explore/-/dsh-explore-0.5.5.tgz'))
   await assert.rejects(verifyDownload(scopedName, version, archive, async url => url.includes('.tgz') ? new Response('bad') : Response.json(meta), 0, 2))
   await assert.rejects(verifyDownload(scopedName, version, archive, async () => new Response('', { status: 404 }), 0, 2))
+})
+
+test('the installer points to the renamed repository while published tags remain verifiable', () => {
+  assert.equal(tagRepository('0.5.8'), 'https://github.com/beacon-ai-labs/dsh-apps')
+  assert.equal(tagRepository('0.5.9'), 'https://github.com/beacon-ai-labs/dsh-explore')
+  assert.equal(tagRepository('0.5.10'), 'https://github.com/beacon-ai-labs/dsh-explore')
 })

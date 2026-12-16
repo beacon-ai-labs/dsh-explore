@@ -1,10 +1,16 @@
 {
   "meta": {
     "title": "DSH Explore",
-    "description": "DSH Explore brings mini games, 3D scenes and interactive dashboards into DeepSeek Harness. Browse by topic, try a project and start a new chat from a Remix draft where available.",
+    "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
     "detail": "README.md"
   },
   "panel": {
+    "sidebarLabel": "Explore",
+    "accountId": "DSH Explore ID",
+    "accountIdCopied": "ID copied",
+    "copyAccountId": "Copy DSH Explore ID",
+    "unlinkNotice": " can no longer sign in. Your works, apps and likes are kept.",
+    "linkedElsewhere": " is linked to another DSH Explore account. Unlink it there first.",
     "usageTitle": "Usage data",
     "usageOn": "On",
     "usageOff": "Off",
@@ -290,14 +296,14 @@
     "conflict": "Request conflict. This submission ID was already used with different content.",
     "validationFailed": "The submitted work metadata or channels are invalid.",
     "serviceUnavailable": "The market service is temporarily unavailable. Please try again.",
-    "approveRead": "Read {count} file(s) ({bytes} bytes) from {path} to prepare a DshApp submission? Nothing will be uploaded until you confirm in the card.",
+    "approveRead": "Read {count} file(s) ({bytes} bytes) from {path} to prepare a DSH Explore submission? Nothing will be uploaded until you confirm in the card.",
     "denied": "File access was not authorized. Nothing was read or uploaded.",
     "idle": "No submission has been confirmed in this session.",
     "unconfirmed": "Submission status is unconfirmed. Check your recent submissions before retrying.",
     "processing": "Submitted and still processing.",
     "notLive": "The work is not publicly live.",
     "draftLimit": "Too many pending confirmations. Confirm or cancel an existing card first.",
-    "confirmCard": "Ready for review in the DshApp confirmation card. Nothing has been uploaded yet.",
+    "confirmCard": "Ready for review in the DSH Explore confirmation card. Nothing has been uploaded yet.",
     "savedPrivate": "Saved to My apps (Private). Visible only to your account.",
     "choose": "Ask which finished app to submit. If there are no candidates, identify the final output in this conversation.",
     "channelsLimit": "Select at most 5 unique channels."

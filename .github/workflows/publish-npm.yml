@@ -25,13 +25,9 @@ jobs:
       ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
        (github.event_name == 'release' && !github.event.release.prerelease && !github.event.release.draft))
     runs-on: ubuntu-latest
-    name: Publish ${{ matrix.package }}
-    strategy:
-      fail-fast: false
-      matrix:
-        package: ['@beacon-ai-labs/dsh-explore', dsh-apps]
+    name: Publish @beacon-ai-labs/dsh-explore
     env:
-      PACKAGE_NAME: ${{ matrix.package }}
+      PACKAGE_NAME: "@beacon-ai-labs/dsh-explore"
     timeout-minutes: 15
     permissions:
       contents: read

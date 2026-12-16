@@ -105,7 +105,7 @@
 @beacon-ai-labs/dsh-explore
 ```
 
-已安装 `dsh-apps` 的用户可继续用原包更新，无需卸载或另装。两个包只装一个。请勿省略组织名，`dsh-explore` 是另一款插件。
+请勿省略组织名，`dsh-explore` 是另一款插件。
 
 1. 在 DeepSeek Harness 左侧栏点 **插件**。
 2. 点右上角的 **＋ 添加插件**。
@@ -144,7 +144,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 <details>
 <summary>已安装旧版，如何更新？</summary>
 
-如果你安装的是 [`dsh-apps`](https://www.npmjs.com/package/dsh-apps)，请继续沿用。两个包共用插件 ID 和签名更新通道。仅更新面板后，侧边栏可能仍显示 **DSH Explore**。如需显示 **Explore**，请按原安装方式升级插件包并重启 DSH。
+通过 npm 更新时，请使用完整包名 `@beacon-ai-labs/dsh-explore`。更新插件包后重启 DSH。仅更新签名面板时，侧边栏可能仍显示旧名称。
 </details>
 
 [下载 v0.5.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.5.9)
@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
 shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如使用 GitHub、本地压缩包或旧包安装，请将卸载命令中的包名换成 `dsh-apps`。
+运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如通过 GitHub 或本地压缩包安装，请将卸载命令中的包名换成 `dsh-apps`。
 
 </details>
 

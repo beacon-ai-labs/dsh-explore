@@ -105,7 +105,7 @@ Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/d
 @beacon-ai-labs/dsh-explore
 ```
 
-Already using `dsh-apps`? Keep your installation and update it in place. Install only one of the two packages. The unscoped package `dsh-explore` is an unrelated plugin.
+The unscoped package `dsh-explore` is an unrelated plugin.
 
 1. Select **Plugins** in the left sidebar of DeepSeek Harness.
 2. Click **+ Add plugin** in the upper right.
@@ -144,7 +144,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.5.9
 <details>
 <summary>Updating an existing installation</summary>
 
-If you installed [`dsh-apps`](https://www.npmjs.com/package/dsh-apps), keep using it. Both packages use the same plugin ID and signed update channel. Signed panel updates may leave the old **DSH Explore** sidebar label in place. To get the shorter label, update the installed package through your original installation method and restart DSH.
+For npm updates, use the full package name `@beacon-ai-labs/dsh-explore`. Restart DeepSeek Harness after updating the plugin package. A signed panel update alone may leave the previous sidebar label in place.
 </details>
 
 [Download v0.5.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.5.9)
@@ -164,7 +164,7 @@ For a local install, save the `.tgz` and `.sha256` files from [Releases](https:/
 shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. For a GitHub, local archive or legacy package installation, use `dsh-apps` instead of the scoped name.
+Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. For a GitHub or local archive installation, use `dsh-apps` instead of the scoped name.
 
 </details>
 

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -36,7 +37,7 @@ test('fail closed when DSH changes its bundle format', () => {
 test('the scoped first release can replace only its own staging placeholder', () => {
   const placeholder = { name: scopedName, versions: { '0.0.0-stage': {} }, 'dist-tags': { latest: '0.0.0-stage' } }
   assert.equal(checkRegistry(placeholder, version, 'hash', scopedName), false)
-  assert.throws(() => checkRegistry(placeholder, version, 'hash'))
+  assert.equal(checkRegistry(placeholder, version, 'hash'), false)
   const record = { name: scopedName, versions: { [version]: { dist: { integrity: 'hash' } } }, 'dist-tags': { latest: version } }
   assert.equal(checkRegistry(record, version, 'hash', scopedName), true)
   assert.throws(() => checkRegistry(record, version, 'other', scopedName))
@@ -60,4 +61,22 @@ test('the installer points to the renamed repository while published tags remain
   assert.equal(tagRepository('0.5.8'), 'https://github.com/beacon-ai-labs/dsh-apps')
   assert.equal(tagRepository('0.5.9'), 'https://github.com/beacon-ai-labs/dsh-explore')
   assert.equal(tagRepository('0.5.10'), 'https://github.com/beacon-ai-labs/dsh-explore')
+})
+
+test('the release workflow publishes only the scoped npm package', async () => {
+  const workflow = readFileSync('.github/workflows/publish-npm.yml', 'utf8')
+  assert.ok(workflow.includes('PACKAGE_NAME: "' + scopedName + '"'))
+  assert.doesNotMatch(workflow, /matrix:|PACKAGE_NAME: dsh-apps/)
+  assert.throws(() => checkRegistry(null, version, 'hash', 'dsh-apps'))
+  await assert.rejects(verifyDownload('dsh-apps', version, Buffer.alloc(0), () => {
+    throw new Error('Unexpected request')
+  }), /dsh-explore/)
+})
+
+test('current installation guides direct users to a single npm package', () => {
+  for (const path of ['README.md', 'README.zh.md']) {
+    const guide = readFileSync(path, 'utf8')
+    assert.ok(guide.includes('https://www.npmjs.com/package/' + scopedName))
+    assert.doesNotMatch(guide, /npmjs\.com\/package\/dsh-apps|Both packages|两个包只装一个/)
+  }
 })

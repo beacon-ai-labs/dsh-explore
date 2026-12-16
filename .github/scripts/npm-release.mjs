@@ -15,7 +15,9 @@ const registryURL = name => 'https://registry.npmjs.org/' + name.replace('/', '%
 export function releaseFeed(version) {
   const base = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/'
   if (/^0\.5\.[2-9]$/.test(version)) return base + 'stable.json'
-  if (/^0\.6\.\d+$/.test(version)) return base + '0.6/stable.json'
+  if (version === '0.6.0') return base + '0.6/stable.json'
+  if (/^(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2}$/.test(version) &&
+      version.localeCompare('0.6.2', 'en', { numeric: true }) >= 0) return base + 'package.json'
   throw new Error('Review the update channel for this installer version')
 }
 
@@ -43,8 +45,9 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
   const { payload, signature } = JSON.parse(envelope)
   assert.ok(verify(null, Buffer.from(payload), publicKey, Buffer.from(signature, 'base64')), 'Invalid stable signature')
   const stable = JSON.parse(payload)
-  assert.equal(stable.name, 'dsh-apps')
-  assert.equal(stable.stream, 'npm-stable-v1')
+  const complete = releaseFeed(version).endsWith('/package.json')
+  assert.equal(stable.name, complete ? scopedName : pluginId)
+  assert.equal(stable.stream, complete ? 'dsh-package-v1' : 'npm-stable-v1')
   assert.equal(stable.action, 'release', 'A rollback must not create a new npm version')
   assert.equal(stable.version, version, 'Stable feed and release differ')
   assert.equal(sum.trim(), digest('sha256', archive) + '  dsh-apps-' + version + '.tgz')
@@ -63,6 +66,13 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
   assert.equal(pkg.repository.url, 'git+' + source + '.git')
   if (source === repo) assert.equal(pkg.homepage, 'https://dshapp.ai/')
   assert.ok(!pkg.private && !pkg.scripts && !pkg.publishConfig)
+  if (complete) {
+    assert.equal(stable.peak, version)
+    assert.equal(stable.integrity, 'sha512-' + digest('sha512', archive, 'base64'))
+    assert.equal(readTag('cordis.patch.yml').toString(), '- insert:\n    - id: dsh-apps\n      name: "' + scopedName + '"\n')
+    assert.ok(readTag('client.js').toString().startsWith('window.__ModuleLoader__.load({id:"' + scopedName + '",factory('))
+    return stable.integrity
+  }
   const hostHash = digest('sha256', JSON.stringify(Object.keys(stable.host).sort().map(path => [
     path, path.startsWith('locale/') ? JSON.parse(stable.host[path]).messages : stable.host[path],
   ])))
@@ -213,7 +223,8 @@ async function prepare(name) {
   assert.equal(git('rev-parse', ref).toString().trim(), remote, 'Local release tag differs from GitHub')
   const readTag = path => git('show', ref + ':' + path)
   checkBundle({ version, archive, sum: sum.toString(), envelope, readTag })
-  const bytes = buildScopedArchive(readTag)
+  // A package release goes to npm unchanged, including its compression and file metadata.
+  const bytes = releaseFeed(version).endsWith('/package.json') ? archive : buildScopedArchive(readTag)
   const filename = 'beacon-ai-labs-dsh-explore-' + version + '.tgz'
   const integrity = 'sha512-' + digest('sha512', bytes, 'base64')
   const exists = checkRegistry(record && JSON.parse(record), version, integrity, name)

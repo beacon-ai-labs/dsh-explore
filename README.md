@@ -118,7 +118,7 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.2
 ```
 
 <p align="center">
@@ -126,7 +126,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
   <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
 </p>
 
-5. Select **Explore** in the left sidebar. The panel title is **DSH Explore**. Select any cover to try a project.
+5. Select **Explore** in the left sidebar. Select any cover to try a project.
 
 ![Step 5. The Explore panel in an earlier installation](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/explore-guide-en.png)
 
@@ -144,10 +144,10 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.0
 <details>
 <summary>Updating an existing installation</summary>
 
-If you are running 0.5.9, open the arrow beside **DSH Explore**, enable **Auto-update** and select **Check for updates**. When 0.6.0 appears, fully quit and reopen DeepSeek Harness. Keep your existing installation, including one listed as `dsh-apps`. Check the running version in the Explore panel. The plugin manager may still show the original package version.
+If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.0](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.0)
+[Download v0.6.2](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.2)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -167,7 +167,7 @@ dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.0.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.0.tgz
+shasum -a 256 -c dsh-apps-0.6.2.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.2.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
@@ -189,7 +189,7 @@ The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/
 
 ## Access and updates
 
-Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to bookmark projects, save a new version of your work or publish it under your name. You can review each version before sharing it. Open the arrow next to **DSH Explore** to see your version and check for updates. Restart DSH if prompted to finish the update. Automatic updates are off by default. If enabled, the plugin checks the signature of each update before loading it.
+Explore the public collection without signing in. Browsing and search use the online service. Live previews load from a separate content host. Sign in to bookmark projects, save a new version of your work or publish it under your name. You can review each version before sharing it. Open the arrow next to **Explore** to see your version and check for updates. DSH installs the full package after Explore checks the signed version and npm integrity. Auto-update is off by default for new installations. You can check for updates manually even when it is off. Restart DSH if prompted.
 
 ### Optional usage reporting
 

@@ -29,6 +29,8 @@
     "updateInstalled": "安装包",
     "updateReady": "重开面板生效",
     "updateChecked": "已是最新",
+    "confirmPackage": "确认切换到正式包",
+    "packageNotice": "DSH 将换用 @beacon-ai-labs/dsh-explore 并管理后续更新，保留你的作品。",
     "updateRestart": "下次启动 DSH 生效",
     "updateFailed": "更新失败，请重试",
     "search": "搜索作品或创作者…",

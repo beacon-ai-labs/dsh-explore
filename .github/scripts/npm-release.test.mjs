@@ -125,13 +125,13 @@ test('market previews use existing repository images outside the installer', () 
   assert.ok(!pkg.files.includes('screenshots.json'))
 })
 
-test('signed update feeds are scoped to compatible full installers', async () => {
+test('all new versions share a single signed package descriptor', async () => {
   const { releaseFeed } = await import('./npm-release.mjs')
   const base = 'https://dshapp-prod-api-1010859795953.asia-east1.run.app/updates/'
   assert.equal(releaseFeed('0.5.9'), base + 'stable.json')
   assert.equal(releaseFeed('0.6.0'), base + '0.6/stable.json')
-  assert.equal(releaseFeed('0.6.12'), base + '0.6/stable.json')
-  assert.throws(() => releaseFeed('0.7.0'))
+  for (const version of ['0.6.2', '0.6.12', '0.7.0', '1.0.0']) assert.equal(releaseFeed(version), base + 'package.json')
+  assert.throws(() => releaseFeed('latest'))
 })
 
 test('the installer must embed the exact default export, including dollar signs in minified names', async () => {

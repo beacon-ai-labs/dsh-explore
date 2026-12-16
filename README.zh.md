@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore
 shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如通过 GitHub 或本地压缩包安装，请将卸载命令中的包名换成 `dsh-apps`。
+运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。
 
 </details>
 
@@ -177,7 +177,7 @@ shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -
 https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ```
 
-索引采用 [DSH 格式 1](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)，安装时锁定到具体的提交。插件市场维护者也可以直接导入[仓库地址](https://github.com/beacon-ai-labs/dsh-explore)，在根目录读取插件清单。
+索引采用 [DSH 格式 1](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)，安装时锁定具体版本。选择 0.5.9 时，「发现」会从 npm 安装 `@beacon-ai-labs/dsh-explore@0.5.9`。插件市场维护者也可以直接导入[仓库地址](https://github.com/beacon-ai-labs/dsh-explore)，在根目录读取插件清单。
 
 </details>
 

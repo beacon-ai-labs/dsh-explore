@@ -1,5 +1,5 @@
 {
-  "name": "dsh-apps",
+  "name": "@beacon-ai-labs/dsh-explore",
   "version": "0.5.9",
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
   "keywords": [

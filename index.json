@@ -36,7 +36,7 @@
   },
   "plugins": [
     {
-      "name": "dsh-apps",
+      "name": "@beacon-ai-labs/dsh-explore",
       "title": {
         "en": "DSH Explore",
         "zh": "DSH Explore"
@@ -87,9 +87,7 @@
           "version": "0.5.9",
           "publishTimestamp": 1797414253,
           "source": {
-            "type": "git",
-            "url": "https://github.com/beacon-ai-labs/dsh-explore",
-            "commit": "86fe25e04975bf29453238bdf6d36bd1d797f04a"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"

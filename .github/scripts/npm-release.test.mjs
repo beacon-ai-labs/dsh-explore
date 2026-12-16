@@ -80,3 +80,47 @@ test('current installation guides direct users to a single npm package', () => {
     assert.doesNotMatch(guide, /npmjs\.com\/package\/dsh-apps|Both packages|两个包只装一个/)
   }
 })
+
+test('direct Git installs use the same module registration and stable ID as npm', () => {
+  const pkg = JSON.parse(readFileSync('package.json'))
+  assert.equal(pkg.name, scopedName)
+  const archive = buildScopedArchive(readFileSync)
+  for (const file of ['package.json', 'cordis.patch.yml', 'client.js']) {
+    assert.ok(entry(archive, file).equals(readFileSync(file)), file + ' differs from the registry installer')
+  }
+  assert.match(entry(archive, 'cordis.patch.yml').toString(), /id: dsh-apps\s+name: "@beacon-ai-labs\/dsh-explore"/)
+  assert.ok(entry(archive, 'client.js').toString().startsWith('window.__ModuleLoader__.load({id:"' + scopedName + '"'))
+  for (const file of ['client.js', 'cordis.patch.yml']) {
+    assert.throws(() => buildScopedArchive(path => path === file ? read(path) : readFileSync(path)))
+  }
+})
+
+test('Discover resolves the scoped installer even when the original tag predates the rename', () => {
+  const { plugins } = JSON.parse(readFileSync('index.json'))
+  assert.deepEqual(plugins.map(plugin => plugin.name), [scopedName])
+  assert.ok(plugins[0].versions.length > 0)
+  for (const { version, source } of plugins[0].versions) {
+    if (source.type === 'npm') {
+      assert.equal(version, '0.5.9')
+      assert.deepEqual(source, { type: 'npm' })
+      continue
+    }
+    const tag = 'refs/tags/v' + version
+    const sha = execFileSync('git', ['rev-parse', tag + '^{commit}'], { encoding: 'utf8' }).trim()
+    assert.deepEqual(source, { type: 'git', url: tagRepository(version), commit: sha })
+    assert.equal(JSON.parse(execFileSync('git', ['show', tag + ':package.json'])).name, scopedName)
+  }
+})
+
+test('market previews use existing repository images outside the installer', () => {
+  const paths = JSON.parse(readFileSync('screenshots.json'))
+  assert.ok(Array.isArray(paths) && paths.length > 0 && paths.length <= 8)
+  assert.equal(new Set(paths).size, paths.length)
+  const pkg = JSON.parse(readFileSync('package.json'))
+  for (const path of paths) {
+    assert.match(path, /^\.github\/screenshots\/[\w-]+\.(?:jpg|png|webp)$/)
+    assert.ok(readFileSync(path).length > 0)
+    assert.ok(!pkg.files.includes(path))
+  }
+  assert.ok(!pkg.files.includes('screenshots.json'))
+})

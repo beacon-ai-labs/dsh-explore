@@ -164,7 +164,7 @@ For a local install, save the `.tgz` and `.sha256` files from [Releases](https:/
 shasum -a 256 -c dsh-apps-0.5.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.9.tgz
 ```
 
-Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. For a GitHub or local archive installation, use `dsh-apps` instead of the scoped name.
+Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
 
 </details>
 
@@ -177,7 +177,7 @@ In **Plugins → Discover**, add this URL as an index source. If Discover is hid
 https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 ```
 
-The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to a specific Git commit. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-explore) directly. The bundle manifest is at the root.
+The [DSH format 1 index](https://deepseek-harness.github.io/deepseek-harness/en/guide/plugin-market) pins installation to an exact release. For version 0.5.9, Discover installs `@beacon-ai-labs/dsh-explore@0.5.9` from npm. Catalog maintainers can also import the [repository](https://github.com/beacon-ai-labs/dsh-explore) directly. The bundle manifest is at the root.
 
 </details>
 

@@ -42,7 +42,8 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
     assert.ok(body.equals(readTag(file)), 'Tag mismatch in ' + file)
   }
   const pkg = JSON.parse(readTag('package.json'))
-  assert.equal(pkg.name, 'dsh-apps')
+  // The immutable releases through v0.5.9 predate the scoped Git installer.
+  assert.equal(pkg.name, /^0\.5\.[2-9]$/.test(version) ? pluginId : scopedName)
   assert.equal(pkg.version, version)
   const source = tagRepository(version)
   assert.equal(pkg.repository.url, 'git+' + source + '.git')
@@ -62,12 +63,14 @@ export function checkBundle({ version, archive, sum, envelope, readTag }) {
 /** Reuse the verified release and its single DSH panel. Only the module loader and installer use the scoped name. */
 export function buildScopedArchive(readTag) {
   const pkg = JSON.parse(readTag('package.json'))
-  assert.equal(pkg.name, pluginId)
+  assert.ok(pkg.name === pluginId || pkg.name === scopedName)
+  const legacy = pkg.name === pluginId
   assert.ok(!pkg.private && !pkg.scripts && !pkg.publishConfig)
   assert.deepEqual(['package.json', ...pkg.files].sort(), [...files].sort())
   const patch = readTag('cordis.patch.yml').toString()
-  assert.equal(patch, '- insert:\n    - id: dsh-apps\n      name: dsh-apps\n')
-  const loader = 'window.__ModuleLoader__.load({id:"dsh-apps",factory('
+  const registration = legacy ? pluginId : JSON.stringify(scopedName)
+  assert.equal(patch, '- insert:\n    - id: dsh-apps\n      name: ' + registration + '\n')
+  const loader = 'window.__ModuleLoader__.load({id:' + JSON.stringify(pkg.name) + ',factory('
   const client = readTag('client.js').toString()
   assert.ok(client.startsWith(loader), 'Unknown DSH client registration')
   const dir = mkdtempSync(join(tmpdir(), 'dsh-explore-'))
@@ -75,9 +78,9 @@ export function buildScopedArchive(readTag) {
     const contents = new Map()
     for (const file of files) {
       let data = readTag(file)
-      if (file === 'package.json') data = JSON.stringify({ ...pkg, name: scopedName }, null, 2) + '\n'
-      if (file === 'cordis.patch.yml') data = patch.replace('name: dsh-apps', 'name: "' + scopedName + '"')
-      if (file === 'client.js') data = client.replace(loader, loader.replace(pluginId, scopedName))
+      if (legacy && file === 'package.json') data = JSON.stringify({ ...pkg, name: scopedName }, null, 2) + '\n'
+      if (legacy && file === 'cordis.patch.yml') data = patch.replace('name: dsh-apps', 'name: "' + scopedName + '"')
+      if (legacy && file === 'client.js') data = client.replace(loader, loader.replace(pluginId, scopedName))
       if (file.startsWith('README')) data = scopedGuide(file, pkg.version, data.toString())
       const path = join(dir, file)
       mkdirSync(dirname(path), { recursive: true })

@@ -118,7 +118,7 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.3
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.4
 ```
 
 <p align="center">
@@ -144,12 +144,12 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.3
 <details>
 <summary>Updating an existing installation</summary>
 
-If you installed 0.6.2 from npm and enabled **Auto-update**, DSH will install 0.6.3 without asking you to switch packages again. After the update, fully quit and reopen DSH, then sign in once using your original method. On desktops with secure storage, you can choose to stay signed in on this device.
+If you installed the npm package and enabled **Auto-update**, DSH will install 0.6.4 automatically. Fully quit and reopen DSH after the update. If Google or DSH sign-in previously ended on a `forbidden` page or an expired request, close the old tab and start a new sign-in from **Explore** using your original method.
 
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.3](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.3)
+[Download v0.6.4](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.4)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -169,7 +169,7 @@ dsh plugin --profile web add @beacon-ai-labs/dsh-explore
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.3.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.3.tgz
+shasum -a 256 -c dsh-apps-0.6.4.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.4.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.

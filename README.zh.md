@@ -116,7 +116,7 @@ dsh-apps
 如果找不到包，把下面这行 GitHub 地址粘贴到同一个输入框。图中展示的是这种安装方式。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
+git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.6
 ```
 
 <p align="center">
@@ -150,7 +150,7 @@ git+https://github.com/beacon-ai-labs/dsh-apps.git#v0.5.5
 
 </details>
 
-[下载 v0.5.5](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.5)
+[下载 v0.5.6](https://github.com/beacon-ai-labs/dsh-apps/releases/tag/v0.5.6)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -164,7 +164,7 @@ dsh plugin --profile desktop add -w dsh-apps
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-apps/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.5.5.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.5.tgz
+shasum -a 256 -c dsh-apps-0.5.6.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.5.6.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w dsh-apps`。
@@ -186,7 +186,11 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-apps/main/index.json
 
 ## 联网与更新
 
-浏览公开作品无需登录。浏览和搜索会访问在线服务，互动预览从独立的内容域名加载。本版本仅供浏览和获取创作灵感，暂未开放发布、点赞和私有作品库。自动更新默认关闭，开启后会在加载更新前验证代码签名。
+浏览公开作品无需登录。浏览和搜索会访问在线服务，互动预览从独立的内容域名加载。登录后可点赞、保存私有作品，并在确认后发布作品。自动更新默认关闭，开启后会在加载更新前验证代码签名。
+
+### 可选的使用统计
+
+默认关闭。只有在插件内选择「允许统计」后，DSH Explore 才会通过 Google Cloud 和 Google Analytics 统计使用情况。随机标识用于关联版本、操作系统、语言、所选来源、网络所在国家或地区以及预览、全屏时长、分享、做同款和图库工具调用等操作。公开作品编号可能随操作发送。统计不包含搜索词、对话、文件或账号信息。行为明细保留 30 天，Google Analytics 使用独立的保留设置。你可以随时在「使用统计」中关闭统计并清除本机标识。拒绝不影响使用。
 
 [反馈问题](https://github.com/beacon-ai-labs/dsh-apps/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
 

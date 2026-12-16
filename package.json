@@ -1,6 +1,6 @@
 {
   "name": "dsh-apps",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "description": "Discover standout AI projects from across the web in DeepSeek Harness. Ask DSH Explore for ideas in chat, try the originals, and start a new draft with Remix.",
   "keywords": [
     "dsh-plugin",

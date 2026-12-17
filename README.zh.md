@@ -102,7 +102,7 @@
 复制完整的 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，保留开头的组织名和末尾的版本号。部分宿主会延迟提供新版，指定版本号可直接安装本次发布的版本。插件列表中显示的是 Beacon AI Labs 发布的 **DSH Explore**。
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.9
+@beacon-ai-labs/dsh-explore@0.6.10
 ```
 
 请勿省略组织名，`dsh-explore` 是另一款插件。
@@ -112,13 +112,13 @@
 
 ![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-zh.png)
 
-3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.9`，点 **安装**。
+3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.10`，点 **安装**。
 4. 看到「已安装」后，点底部的 **立即启用**。
 
 如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。截图展示的是早期版本，请以这里的地址为准。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.9
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.10
 ```
 
 <p align="center">
@@ -150,22 +150,24 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.9
 <details>
 <summary>已安装旧版，如何更新？</summary>
 
-**如果出现登录提示后整个 DSH 都点不动**，在 DSH 窗口按 **Esc**，再切到其他对话。打开 **探索**，点击名称旁的箭头，选择 **检查更新**。若出现 **立即更新**，点击安装。等 0.6.9 安装完成后，完全退出并重新打开 DSH。如果仍然点不动，完全退出 DSH 后可用下方命令覆盖安装，无需删除对话或作品。
+**0.6.10 的作品封面**　从对话直接发布草稿时，即使没有修改内容，也会保存预览图。已选的自定义封面会保留。部分老作品可以直接显示内嵌的 WebP 海报，无需重新发布。
+
+**如果出现登录提示后整个 DSH 都点不动**，在 DSH 窗口按 **Esc**，再切到其他对话。打开 **探索**，点击名称旁的箭头，选择 **检查更新**。若出现 **立即更新**，点击安装。等 0.6.10 安装完成后，完全退出并重新打开 DSH。如果仍然点不动，完全退出 DSH 后可用下方命令覆盖安装，无需删除对话或作品。
 
 从 GitHub、npm、DSH 插件市场或本地安装包安装的官方插件都会自动更新。离开「探索」后，保持 DSH 运行即可。点击 **探索** 旁的箭头可关闭 **自动更新**。关闭后，仍可点击 **检查更新** → **立即更新**。
 
 **从旧版升级**时，点击 **探索** 旁的箭头，选择 **检查更新**。部分旧版会要求确认切换到正式包一次。按提示重启 DSH 即可。已有作品和你设置过的更新偏好都会保留。
 
-**如果从 GitHub 或插件市场安装的旧版提示“更新失败”**，请先确认插件包名为 `@beacon-ai-labs/dsh-explore`。完全退出 DSH 后，执行下方命令覆盖安装，无需卸载。网页版请把 `desktop` 换成 `web`。重新打开探索后，检查版本号是否为 0.6.9。作品和自动更新偏好会保留。
+**如果从 GitHub 或插件市场安装的旧版提示“更新失败”**，请先确认插件包名为 `@beacon-ai-labs/dsh-explore`。完全退出 DSH 后，执行下方命令覆盖安装，无需卸载。网页版请把 `desktop` 换成 `web`。重新打开探索后，检查版本号是否为 0.6.10。作品和自动更新偏好会保留。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.9 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 已安装 0.5.9 或 0.6.0 的用户，点 **DSH Explore** 旁的箭头，开启 **自动更新** 并点 **检查更新**。按提示重启 DSH，回到同一菜单点一次 **确认切换到正式包**。DSH 会换用 `@beacon-ai-labs/dsh-explore` 并保留你的作品，无需手动卸载。
 </details>
 
-[下载 v0.6.9](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.9)
+[下载 v0.6.10](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.10)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -173,19 +175,19 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.9 --save-exa
 使用 **DSH 桌面版**时，先打开一次客户端以初始化配置，再完全退出。运行以下命令后重新打开客户端。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.9 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
 ```
 
 使用 **DSH 网页版**时，运行以下命令，然后重启 Web 服务。
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.9 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
 ```
 
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.9.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.9.tgz
+shasum -a 256 -c dsh-apps-0.6.10.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.10.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。

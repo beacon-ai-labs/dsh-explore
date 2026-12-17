@@ -24,7 +24,7 @@
     "developmentUpdates": "开发环境 · 自动热更新",
     "pluginUpdates": "插件更新",
     "autoUpdates": "自动更新",
-    "updateNotice": "每 6 小时检查一次签名更新",
+    "updateNotice": "离开探索后自动安装已验证的更新",
     "checkUpdate": "检查更新",
     "updateInstalled": "安装包",
     "updateReady": "重开面板生效",

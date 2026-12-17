@@ -43,7 +43,7 @@ jobs:
           package-manager-cache: false
       - name: Test package identity, staging and download checks
         run: node --test .github/scripts/npm-release.test.mjs
-      - name: Check the stable signature, release assets, tag and npm registry
+      - name: Verify the signed installer, release tag, active channel and npm registry
         id: verify
         env:
           RELEASE_TAG: ${{ github.event.release.tag_name }}

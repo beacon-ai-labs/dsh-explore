@@ -24,7 +24,7 @@
     "developmentUpdates": "Development · Live reload",
     "pluginUpdates": "Plugin updates",
     "autoUpdates": "Auto-update",
-    "updateNotice": "Checks for signed updates every 6 hours.",
+    "updateNotice": "Installs signed updates when Explore is closed.",
     "checkUpdate": "Check for updates",
     "updateInstalled": "Installed",
     "updateReady": "Reopen panel to apply",

@@ -122,7 +122,7 @@
     "stillPreview": "此作品暂时无法嵌入，当前显示实景截图。",
     "sampleDiscussion": "示例讨论",
     "curatedBy": "整理者",
-    "sampleViews": "次浏览（示例数据）",
+    "viewsWithInitial": "次浏览（含初始值 {initial}）",
     "openFullWork": "查看完整作品",
     "visitOriginal": "前往原作",
     "guideSource": "来源",

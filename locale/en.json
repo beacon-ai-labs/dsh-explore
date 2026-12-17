@@ -122,7 +122,7 @@
     "stillPreview": "This project cannot be embedded here. Showing a screenshot.",
     "sampleDiscussion": "Sample discussion",
     "curatedBy": "Curated by",
-    "sampleViews": "sample views",
+    "viewsWithInitial": "views (including an initial count of {initial})",
     "openFullWork": "Open full project",
     "visitOriginal": "Open original",
     "guideSource": "Source",

@@ -118,7 +118,7 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.10
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.11
 ```
 
 <p align="center">
@@ -167,7 +167,7 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-ex
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.10](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.10)
+[Download v0.6.11](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.11)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -187,7 +187,7 @@ dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.10.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.10.tgz
+shasum -a 256 -c dsh-apps-0.6.11.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.11.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
@@ -215,9 +215,13 @@ Explore the public collection without signing in. Browsing and search use the on
 
 Sign in with your existing method first. Open your profile picture → **Account settings** → **Link** and confirm the new identity. Both methods share one DSH Explore ID, projects and favorites. Matching names and emails never merge accounts. Keep at least one sign-in method linked.
 
-### Optional usage reporting
+### Usage data
 
-Reporting is off by default. Select **Usage data** or the shield in the lower-right corner to review your options. Dismissing the prompt keeps reporting off. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.
+Basic statistics are on by default for the public market, including when signed out. Opening a visible panel sends a count to our Google Cloud service. A date saved in the DSH home counts an active installation once per Beijing day, with permission first in some regions. Returns within 30 days report the interval in whole days for weekly and monthly deduplication. Google Cloud forwards an open event to Google Analytics with the session start time and a visitor identifier derived from a local random ID. The basic ID expires after 30 days. It contains no account information, hardware identifiers, work IDs or search terms.
+
+In the shield menu, **Disable details** clears the detailed analytics ID and keeps basic counts. **All off** stops both levels of plugin reporting and deletes the identifiers. The server still counts ordinary channel list requests in aggregate. If you opted out in an earlier version, reporting stays off until you choose **Enable basic stats** or **Allow details**.
+
+Detailed analytics uses Google Cloud and Google Analytics. A random ID links version, OS, language, source, approximate network country or region and actions including public work IDs, previews, fullscreen time, shares, Remix and gallery tool use. No search terms, chats, files or account details. Activity logs expire after 30 days. GA4 retention is separate. Turn this off and clear the local ID at any time without losing features.
 
 [Report a problem](https://github.com/beacon-ai-labs/dsh-explore/issues) with your DSH version, operating system and steps to reproduce. Leave out credentials and private project data.
 

@@ -118,7 +118,7 @@
 如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。截图展示的是早期版本，请以这里的地址为准。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.10
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.11
 ```
 
 <p align="center">
@@ -167,7 +167,7 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-ex
 已安装 0.5.9 或 0.6.0 的用户，点 **DSH Explore** 旁的箭头，开启 **自动更新** 并点 **检查更新**。按提示重启 DSH，回到同一菜单点一次 **确认切换到正式包**。DSH 会换用 `@beacon-ai-labs/dsh-explore` 并保留你的作品，无需手动卸载。
 </details>
 
-[下载 v0.6.10](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.10)
+[下载 v0.6.11](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.11)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -187,7 +187,7 @@ dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.10.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.10.tgz
+shasum -a 256 -c dsh-apps-0.6.11.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.11.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。
@@ -215,9 +215,13 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 
 已有账号请先用原方式登录，再点击右上角头像 → **账号设置** → **去绑定**。核对身份后点击 **确认绑定**。两种登录方式共用同一个 DSH Explore ID、作品和收藏。相同昵称或邮箱不会触发自动合并。解绑时必须保留至少一种登录方式。
 
-### 可选的使用统计
+### 使用统计
 
-默认关闭。点击右下角的「使用统计」或盾牌图标可查看和修改设置。收起提示不会开启统计。只有在插件内选择「允许统计」后，DSH Explore 才会通过 Google Cloud 和 Google Analytics 统计使用情况。随机标识用于关联版本、操作系统、语言、所选来源、网络所在国家或地区以及预览、全屏时长、分享、做同款和图库工具调用等操作。公开作品编号可能随操作发送。统计不包含搜索词、对话、文件或账号信息。行为明细保留 30 天，Google Analytics 使用独立的保留设置。你可以随时在「使用统计」中关闭统计并清除本机标识。拒绝不影响使用。
+正式市场默认开启基础统计，未登录也会计入。面板首次可见时向我们的 Google Cloud 服务上报一次打开。插件在 DSH 配置目录记录上次打开日期，按北京时间每天去重，回访时上报 1 至 29 天的间隔用于计算周活、月活，部分地区需先允许。基础统计还会通过 Google Cloud 向 Google Analytics 上报打开事件、会话时间和用本机随机标识派生的访客编号。基础模式的随机标识最多使用 30 天，不含账号、硬件标识、作品编号或搜索内容。
+
+在面板的盾牌菜单选择「关闭详细分析」会清除详细分析的随机标识，保留基础计数。「全部关闭」会停止插件上报并清除统计标识。服务器仍会汇总正常的频道列表请求次数。旧版已拒绝使用统计的用户仍保持关闭，可单独选择「开启基础统计」。
+
+详细分析需要单独允许，使用 Google Cloud 和 Google Analytics。我们用随机标识关联版本、系统、语言、来源、网络所在国家或地区和操作（包括公开作品编号、预览、全屏时长、分享、同款与图库工具调用）。不采集搜索词、对话、文件或账号信息。行为明细保留 30 天，GA4 按其独立设置保留。可随时关闭并清除本机标识，不影响使用。
 
 [反馈问题](https://github.com/beacon-ai-labs/dsh-explore/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
 

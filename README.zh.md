@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [官网](https://dshapp.ai/)
+[English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [核心团队](#核心团队) · [官网](https://dshapp.ai/)
 
 **DSH Explore 是 DeepSeek Harness 里的 AI 作品灵感库。**
 
@@ -209,13 +209,20 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 
 ### 登录和账号设置
 
-已有账号请先用原方式登录，再点击右上角头像 → **账号设置** → **绑定账号**。核对身份后点击 **确认绑定**。两种登录方式共用同一个 DSH Explore ID、作品和收藏。相同昵称或邮箱不会触发自动合并。解绑时必须保留至少一种登录方式。
+已有账号请先用原方式登录，再点击右上角头像 → **账号设置** → **去绑定**。核对身份后点击 **确认绑定**。两种登录方式共用同一个 DSH Explore ID、作品和收藏。相同昵称或邮箱不会触发自动合并。解绑时必须保留至少一种登录方式。
 
 ### 可选的使用统计
 
 默认关闭。点击右下角的「使用统计」或盾牌图标可查看和修改设置。收起提示不会开启统计。只有在插件内选择「允许统计」后，DSH Explore 才会通过 Google Cloud 和 Google Analytics 统计使用情况。随机标识用于关联版本、操作系统、语言、所选来源、网络所在国家或地区以及预览、全屏时长、分享、做同款和图库工具调用等操作。公开作品编号可能随操作发送。统计不包含搜索词、对话、文件或账号信息。行为明细保留 30 天，Google Analytics 使用独立的保留设置。你可以随时在「使用统计」中关闭统计并清除本机标识。拒绝不影响使用。
 
 [反馈问题](https://github.com/beacon-ai-labs/dsh-explore/issues)时请注明 DSH 版本、操作系统和复现步骤，避免附带凭据或私人项目数据。
+
+## 核心团队
+
+| 开发者 | 主要贡献 |
+| --- | --- |
+| [<img src="https://avatars.githubusercontent.com/u/4568031?s=80" width="36" height="36" alt=""> Jason Jin](https://github.com/jasonjin-ai) | 作品推荐、DSH Explore 官网、插件自动更新 |
+| [<img src="https://avatars.githubusercontent.com/u/253279898?s=80" width="36" height="36" alt=""> Kelvin](https://github.com/kelvinwang5311-byte) | 通行密钥登录、账号绑定、作品收藏、版本管理和对话发布 |
 
 ## 使用许可
 

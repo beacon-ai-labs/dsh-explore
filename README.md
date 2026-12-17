@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Website](https://dshapp.ai/)
+[简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Core Team](#core-team) · [Website](https://dshapp.ai/)
 
 **DSH Explore is a gallery of interactive AI projects for DeepSeek Harness.**
 
@@ -216,6 +216,13 @@ Sign in with your existing method first. Open your profile picture → **Account
 Reporting is off by default. Select **Usage data** or the shield in the lower-right corner to review your options. Dismissing the prompt keeps reporting off. If you allow it in the plugin, DSH Explore uses Google Cloud and Google Analytics to measure usage. A random ID links the plugin version, operating system, language, selected source and approximate country or region to actions such as previews, fullscreen time, shares, Remix and gallery tool calls. Events can include public project IDs. Reports exclude search terms, chats, files and account details. Activity logs expire after 30 days. Google Analytics has separate retention settings. You can turn reporting off and clear your local ID under **Usage data** at any time. All features remain available if you decline.
 
 [Report a problem](https://github.com/beacon-ai-labs/dsh-explore/issues) with your DSH version, operating system and steps to reproduce. Leave out credentials and private project data.
+
+## Core Team
+
+| Developer | Contributions |
+| --- | --- |
+| [<img src="https://avatars.githubusercontent.com/u/4568031?s=80" width="36" height="36" alt=""> Jason Jin](https://github.com/jasonjin-ai) | Project recommendations, the DSH Explore website, and automatic plugin updates |
+| [<img src="https://avatars.githubusercontent.com/u/253279898?s=80" width="36" height="36" alt=""> Kelvin](https://github.com/kelvinwang5311-byte) | Passkey sign-in, account linking, favorites, project versions, and publishing from chat |
 
 ## License
 

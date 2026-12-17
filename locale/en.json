@@ -29,6 +29,7 @@
     "updateInstalled": "Installed",
     "updateReady": "Reopen panel to apply",
     "updateChecked": "Up to date",
+    "updateNow": "Update",
     "confirmPackage": "Confirm switch to npm",
     "packageNotice": "DSH will replace this installation with @beacon-ai-labs/dsh-explore and manage future updates. Your projects stay in place.",
     "updateRestart": "Applies on next launch",

@@ -40,16 +40,44 @@ export function checkPanel(embedded, signed) {
     'Unexpected bundled panel')
 }
 
+function authenticatedPayload(envelope, key) {
+  const { payload, signature } = JSON.parse(envelope)
+  assert.equal(typeof payload, 'string')
+  assert.equal(typeof signature, 'string')
+  assert.ok(verify(null, Buffer.from(payload), key, Buffer.from(signature, 'base64')), 'Invalid release signature')
+  return JSON.parse(payload)
+}
+
+/** Authorize a new npm upload from its immutable tag while clients still see the previous release.
+ * A rerun of an active or legacy release works without adding files to historical tags. */
+export function publicationEnvelope(version, live, readTag, key = publicKey) {
+  if (!releaseFeed(version).endsWith('/package.json')) return live
+  const active = authenticatedPayload(live, key)
+  assert.equal(active.stream, 'dsh-package-v1')
+  assert.equal(active.name, scopedName)
+  assert.ok(Number.isSafeInteger(active.serial) && active.serial > 0)
+  if (active.version === version) return live
+  assert.match(active.peak, /^\d+\.\d+\.\d+$/)
+  assert.ok(version.localeCompare(active.peak, 'en', { numeric: true }) > 0, 'Version already released')
+  const envelope = readTag('.github/package-release.json').toString().trim()
+  const next = authenticatedPayload(envelope, key)
+  assert.equal(next.name, scopedName)
+  assert.equal(next.stream, 'dsh-package-v1')
+  assert.equal(next.action, 'release')
+  assert.equal(next.version, version)
+  assert.equal(next.peak, version)
+  assert.equal(next.serial, active.serial + 1, 'Refresh the signed descriptor after a channel change')
+  return envelope
+}
+
 /** Verify the released tarball without unpacking or running any of its contents. */
 export function checkBundle({ version, archive, sum, envelope, readTag }) {
-  const { payload, signature } = JSON.parse(envelope)
-  assert.ok(verify(null, Buffer.from(payload), publicKey, Buffer.from(signature, 'base64')), 'Invalid stable signature')
-  const stable = JSON.parse(payload)
+  const stable = authenticatedPayload(envelope, publicKey)
   const complete = releaseFeed(version).endsWith('/package.json')
   assert.equal(stable.name, complete ? scopedName : pluginId)
   assert.equal(stable.stream, complete ? 'dsh-package-v1' : 'npm-stable-v1')
   assert.equal(stable.action, 'release', 'A rollback must not create a new npm version')
-  assert.equal(stable.version, version, 'Stable feed and release differ')
+  assert.equal(stable.version, version, 'Signed installer and release differ')
   assert.equal(sum.trim(), digest('sha256', archive) + '  dsh-apps-' + version + '.tgz')
   const tar = (...args) => execFileSync('tar', args, { input: archive })
   const entries = tar('-tzf', '-').toString().trim().split('\n')
@@ -214,7 +242,7 @@ async function prepare(name) {
   const version = tag.slice(1)
   const file = 'dsh-apps-' + version + '.tgz'
   const url = repo + '/releases/download/' + tag + '/' + file
-  const [archive, sum, envelope, record] = await Promise.all([
+  const [archive, sum, live, record] = await Promise.all([
     read(url, 'follow'), read(url + '.sha256', 'follow'), read(releaseFeed(version)), read(registry),
   ])
   const ref = 'refs/tags/' + tag
@@ -222,6 +250,7 @@ async function prepare(name) {
   const remote = git('ls-remote', '--refs', repo + '.git', ref).toString().split('\t')[0]
   assert.equal(git('rev-parse', ref).toString().trim(), remote, 'Local release tag differs from GitHub')
   const readTag = path => git('show', ref + ':' + path)
+  const envelope = publicationEnvelope(version, live, readTag)
   checkBundle({ version, archive, sum: sum.toString(), envelope, readTag })
   // A package release goes to npm unchanged, including its compression and file metadata.
   const bytes = releaseFeed(version).endsWith('/package.json') ? archive : buildScopedArchive(readTag)

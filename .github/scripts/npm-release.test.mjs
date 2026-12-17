@@ -146,3 +146,27 @@ test('the installer must embed the exact default export, including dollar signs 
     assert.throws(() => checkPanel(undefined, signed))
   }
 })
+
+test('a tagged signature authorizes the next npm upload while clients stay on the current release', async () => {
+  const { generateKeyPairSync, sign } = await import('node:crypto')
+  const { publicationEnvelope } = await import('./npm-release.mjs')
+  const { publicKey, privateKey } = generateKeyPairSync('ed25519')
+  const envelope = (version, serial, extra = {}) => {
+    const payload = JSON.stringify({ name: scopedName, stream: 'dsh-package-v1', action: 'release',
+      version, peak: version, serial, integrity: sha(Buffer.from(version)), ...extra })
+    return JSON.stringify({ payload, signature: sign(null, Buffer.from(payload), privateKey).toString('base64') })
+  }
+  const live = envelope('0.6.8', 16)
+  const staged = envelope('0.6.9', 17)
+  const pick = (candidate, active = live) => publicationEnvelope('0.6.9', active, file => {
+    assert.equal(file, '.github/package-release.json')
+    return Buffer.from(candidate)
+  }, publicKey)
+  assert.equal(pick(staged), staged)
+  assert.equal(publicationEnvelope('0.6.8', live, () => assert.fail('old tag has no descriptor'), publicKey), live)
+  for (const bad of [staged.replace('0.6.9', '0.6.0'), envelope('0.6.9', 16), envelope('0.6.9', 18),
+    envelope('0.6.9', 17, { name: 'other' }), envelope('0.6.9', 17, { action: 'rollback' }),
+    envelope('0.6.10', 17), '{}']) assert.throws(() => pick(bad))
+  assert.throws(() => pick(staged, live.replace('0.6.8', '0.6.3')))
+  assert.throws(() => pick(staged, envelope('0.6.7', 16, { action: 'rollback', peak: '0.6.9' })))
+})

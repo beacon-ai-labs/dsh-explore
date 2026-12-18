@@ -102,7 +102,7 @@ Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harnes
 Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore), including the organization prefix and version below. Specifying the version avoids an older build on hosts that delay new releases. In the plugin list, look for **DSH Explore** by Beacon AI Labs.
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.10
+@beacon-ai-labs/dsh-explore@0.6.13
 ```
 
 The unscoped package `dsh-explore` is an unrelated plugin.
@@ -112,13 +112,13 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 
 ![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png)
 
-3. Enter `@beacon-ai-labs/dsh-explore@0.6.10` in **Package name or address** and click **Install**.
+3. Enter `@beacon-ai-labs/dsh-explore@0.6.13` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
 If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.12
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.13
 ```
 
 <p align="center">
@@ -150,24 +150,30 @@ If your DSH marketplace has a search box, search for the package name and check 
 <details>
 <summary>Updating an existing installation</summary>
 
-**Project covers in 0.6.10** — Publishing a chat draft now saves the preview image even if you leave the draft unchanged. Your custom cover stays in place. Older projects with a supported embedded WebP poster can show it without being republished.
+**Update reminders in 0.6.13**
 
-**If DSH stops responding to clicks after a sign-in prompt**, press **Esc** in the DSH window and switch to another chat. Open **Explore**, click the arrow next to its name and select **Check for updates**. Click **Update** if shown. Once 0.6.10 is installed, fully quit DSH and reopen it. If you still cannot click, quit DSH and use the command below. You can keep your chat history and projects.
+- Select **Update available** to see what changed or install the update. You can keep browsing until you next start DSH.
+- The **Update recommended** banner explains what the release improves. Choose **Later** to keep only the header reminder for that version. Your auto-update preference stays the same.
+- If your version can no longer use the Explore service, the entire Explore panel shows update instructions. Save your work after installation, quit DSH completely and reopen it. You can keep using the rest of DSH.
 
-Explore now updates automatically in the background when its panel is closed and DSH is running. Official installations from GitHub, npm, DSH marketplaces and local archives all use the same signed release. You can turn off **Auto-update** from the arrow next to **Explore**. If you do, use **Check for updates** and then **Update** to install a new version.
+**If DSH stops responding to clicks after a sign-in prompt**, press **Esc** in the DSH window and switch to another chat. Open **Explore**, click the arrow next to its name and select **Check for updates**. Click **Update now** if shown. Once 0.6.13 is installed, fully quit DSH and reopen it. If you still cannot click, quit DSH and use the command below. You can keep your chat history and projects.
+
+Explore updates automatically when you leave the panel and DSH is still running. This works for the official plugin installed from GitHub, npm, a DSH marketplace or a local archive. Explore verifies the signed release and checks npm integrity before DSH installs the complete package from npm. Your projects and update preference stay in place.
+
+Auto-update is on by default for new installations. Open the arrow or update label beside **Explore** to turn it off. You’ll still see new versions, and installation waits for **Update now**. **Check for updates** only checks the version.
 
 **Updating from an earlier version** — Open the arrow next to **Explore** and choose **Check for updates**. Older versions may ask you to confirm the switch to npm once. Restart DSH if prompted. Your projects and any explicit update preference stay in place.
 
-**If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that it shows 0.6.10. Your projects and update preference stay in place.
+**If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that it shows 0.6.13. Your projects and update preference stay in place.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.12](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.12)
+[Download v0.6.13](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.13)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -175,19 +181,19 @@ If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on 
 For **DSH Desktop**, open the app once to initialize its profile, quit it completely, then run this command and reopen the app.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact
 ```
 
 For **DSH Web**, run this command and restart the Web profile.
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.12.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.12.tgz
+shasum -a 256 -c dsh-apps-0.6.13.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.13.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
@@ -217,9 +223,9 @@ Sign in with your existing method first. Open your profile picture → **Account
 
 ### Usage data
 
-Basic statistics are on by default for the public market, including when signed out. Opening a visible panel sends a count to our Google Cloud service. A date saved in the DSH home counts an active installation once per Beijing day, with permission first in some regions. Returns within 30 days report the interval in whole days for weekly and monthly deduplication. Google Cloud forwards an open event to Google Analytics with the session start time and a visitor identifier derived from a local random ID. The basic ID expires after 30 days. It contains no account information, hardware identifiers, work IDs or search terms.
+Basic statistics are on by default for the public market, including when signed out. Opening a visible panel sends a count to our Google Cloud service. A date saved in the DSH home counts an active installation once per Beijing day. A fresh random receipt belongs to a single open. Up to 256 pending counts can retry within seven days directly or through dshapp.ai. Returns within 30 days report the interval in whole days for weekly and monthly deduplication. Where permitted, Google Cloud separately forwards an open event to Google Analytics with the session start time and a visitor identifier derived from a local random ID. The basic ID expires after 30 days. It contains no account information, hardware identifiers, work IDs or search terms.
 
-In the shield menu, **Disable details** clears the detailed analytics ID and keeps basic counts. **All off** stops both levels of plugin reporting and deletes the identifiers. The server still counts ordinary channel list requests in aggregate. If you opted out in an earlier version, reporting stays off until you choose **Enable basic stats** or **Allow details**.
+In the shield menu, **Disable details** clears the detailed analytics ID and keeps basic counts. **All off** stops both levels of plugin reporting and deletes the identifiers and any pending counts. The server still counts ordinary channel list requests in aggregate. If you opted out in an earlier version, reporting stays off until you choose **Enable basic stats** or **Allow details**.
 
 Detailed analytics uses Google Cloud and Google Analytics. A random ID links version, OS, language, source, approximate network country or region and actions including public work IDs, previews, fullscreen time, shares, Remix and gallery tool use. No search terms, chats, files or account details. Activity logs expire after 30 days. GA4 retention is separate. Turn this off and clear the local ID at any time without losing features.
 

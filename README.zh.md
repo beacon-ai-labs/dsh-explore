@@ -102,7 +102,7 @@
 复制完整的 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，保留开头的组织名和末尾的版本号。部分宿主会延迟提供新版，指定版本号可直接安装本次发布的版本。插件列表中显示的是 Beacon AI Labs 发布的 **DSH Explore**。
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.10
+@beacon-ai-labs/dsh-explore@0.6.13
 ```
 
 请勿省略组织名，`dsh-explore` 是另一款插件。
@@ -112,13 +112,13 @@
 
 ![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-zh.png)
 
-3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.10`，点 **安装**。
+3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.13`，点 **安装**。
 4. 看到「已安装」后，点底部的 **立即启用**。
 
 如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。截图展示的是早期版本，请以这里的地址为准。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.12
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.13
 ```
 
 <p align="center">
@@ -150,24 +150,30 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.12
 <details>
 <summary>已安装旧版，如何更新？</summary>
 
-**0.6.10 的作品封面**　从对话直接发布草稿时，即使没有修改内容，也会保存预览图。已选的自定义封面会保留。部分老作品可以直接显示内嵌的 WebP 海报，无需重新发布。
+**0.6.13 的分级更新提示**
 
-**如果出现登录提示后整个 DSH 都点不动**，在 DSH 窗口按 **Esc**，再切到其他对话。打开 **探索**，点击名称旁的箭头，选择 **检查更新**。若出现 **立即更新**，点击安装。等 0.6.10 安装完成后，完全退出并重新打开 DSH。如果仍然点不动，完全退出 DSH 后可用下方命令覆盖安装，无需删除对话或作品。
+- 看到 **有更新** 时，点击即可查看更新内容或立即安装。安装后可以继续浏览，新版本在下次启动 DSH 时生效。
+- **建议更新** 横幅会说明更新带来的改善。选择 **稍后**，同一版本只保留标题旁的入口，自动更新设置保持不变。
+- 当前版本已无法使用探索服务时，整个探索面板会显示更新指引。完成安装后，请保存工作，完全退出并重新打开 DSH。其他 DSH 功能可继续使用。
 
-从 GitHub、npm、DSH 插件市场或本地安装包安装的官方插件都会自动更新。离开「探索」后，保持 DSH 运行即可。点击 **探索** 旁的箭头可关闭 **自动更新**。关闭后，仍可点击 **检查更新** → **立即更新**。
+**如果出现登录提示后整个 DSH 都点不动**，在 DSH 窗口按 **Esc**，再切到其他对话。打开 **探索**，点击名称旁的箭头，选择 **检查更新**。若出现 **立即更新**，点击安装。等 0.6.13 安装完成后，完全退出并重新打开 DSH。如果仍然点不动，完全退出 DSH 后可用下方命令覆盖安装，无需删除对话或作品。
+
+从 GitHub、npm、DSH 插件市场或本地安装包安装的官方插件都会自动更新。离开「探索」后，保持 DSH 运行即可。Explore 会验证版本签名和 npm 包的完整性信息，再由 DSH 从 npm 安装完整插件。你的作品和更新设置会保留。
+
+首次安装默认开启自动更新。点击 **探索** 旁的箭头或更新提示可以关闭。关闭后仍会检查并提示新版本，只有点击 **立即更新** 才会安装。**检查更新** 只查询版本。
 
 **从旧版升级**时，点击 **探索** 旁的箭头，选择 **检查更新**。部分旧版会要求确认切换到正式包一次。按提示重启 DSH 即可。已有作品和你设置过的更新偏好都会保留。
 
-**如果从 GitHub 或插件市场安装的旧版提示“更新失败”**，请先确认插件包名为 `@beacon-ai-labs/dsh-explore`。完全退出 DSH 后，执行下方命令覆盖安装，无需卸载。网页版请把 `desktop` 换成 `web`。重新打开探索后，检查版本号是否为 0.6.10。作品和自动更新偏好会保留。
+**如果从 GitHub 或插件市场安装的旧版提示“更新失败”**，请先确认插件包名为 `@beacon-ai-labs/dsh-explore`。完全退出 DSH 后，执行下方命令覆盖安装，无需卸载。网页版请把 `desktop` 换成 `web`。重新打开探索后，检查版本号是否为 0.6.13。作品和自动更新偏好会保留。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 已安装 0.5.9 或 0.6.0 的用户，点 **DSH Explore** 旁的箭头，开启 **自动更新** 并点 **检查更新**。按提示重启 DSH，回到同一菜单点一次 **确认切换到正式包**。DSH 会换用 `@beacon-ai-labs/dsh-explore` 并保留你的作品，无需手动卸载。
 </details>
 
-[下载 v0.6.12](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.12)
+[下载 v0.6.13](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.13)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -175,19 +181,19 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-ex
 使用 **DSH 桌面版**时，先打开一次客户端以初始化配置，再完全退出。运行以下命令后重新打开客户端。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact
 ```
 
 使用 **DSH 网页版**时，运行以下命令，然后重启 Web 服务。
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.10 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.13 --save-exact
 ```
 
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.12.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.12.tgz
+shasum -a 256 -c dsh-apps-0.6.13.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.13.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。
@@ -217,9 +223,9 @@ https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/index.json
 
 ### 使用统计
 
-正式市场默认开启基础统计，未登录也会计入。面板首次可见时向我们的 Google Cloud 服务上报一次打开。插件在 DSH 配置目录记录上次打开日期，按北京时间每天去重，回访时上报 1 至 29 天的间隔用于计算周活、月活，部分地区需先允许。基础统计还会通过 Google Cloud 向 Google Analytics 上报打开事件、会话时间和用本机随机标识派生的访客编号。基础模式的随机标识最多使用 30 天，不含账号、硬件标识、作品编号或搜索内容。
+正式市场默认开启基础统计，未登录也会计入。面板首次可见时向我们的 Google Cloud 服务上报一次打开。插件在 DSH 配置目录记录上次打开日期，按北京时间每天去重，回访时上报 1 至 29 天的间隔用于计算周活、月活。每次打开使用独立随机编号，最多暂存 256 条，7 天内直接或经官网补报。部分地区需先允许 Google Analytics。符合条件时还会通过 Google Cloud 向 Google Analytics 上报打开事件、会话时间和用本机随机标识派生的访客编号。基础模式的随机标识最多使用 30 天，不含账号、硬件标识、作品编号或搜索内容。
 
-在面板的盾牌菜单选择「关闭详细分析」会清除详细分析的随机标识，保留基础计数。「全部关闭」会停止插件上报并清除统计标识。服务器仍会汇总正常的频道列表请求次数。旧版已拒绝使用统计的用户仍保持关闭，可单独选择「开启基础统计」。
+在面板的盾牌菜单选择「关闭详细分析」会清除详细分析的随机标识，保留基础计数。「全部关闭」会停止插件上报并清除统计标识和待发记录。服务器仍会汇总正常的频道列表请求次数。旧版已拒绝使用统计的用户仍保持关闭，可单独选择「开启基础统计」。
 
 详细分析需要单独允许，使用 Google Cloud 和 Google Analytics。我们用随机标识关联版本、系统、语言、来源、网络所在国家或地区和操作（包括公开作品编号、预览、全屏时长、分享、同款与图库工具调用）。不采集搜索词、对话、文件或账号信息。行为明细保留 30 天，GA4 按其独立设置保留。可随时关闭并清除本机标识，不影响使用。
 

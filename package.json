@@ -1,11 +1,12 @@
 {
   "name": "@beacon-ai-labs/dsh-explore",
-  "version": "0.6.14",
+  "version": "0.6.15",
   "exploreUpdate": {
     "minSupportedVersion": "0.6.12",
+    "recommended": true,
     "releaseNotes": {
-      "zh": "打开公开作品立即计入浏览，游客、作者和再次打开都会计数。列表与详情显示相同的累计次数。",
-      "en": "Each public project open now counts, including repeat visits, guests and creators. Lists and details show the same total."
+      "zh": "支持站外嵌入计数。请更新并重启 DSH，避免插件与内嵌播放器重复计数。",
+      "en": "External embeds now count as opens. Update and restart DSH to avoid counting the same open twice in the plugin and its player."
     }
   },
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",

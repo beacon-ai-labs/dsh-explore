@@ -2,9 +2,19 @@
 
 [简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Core Team](#core-team) · [Website](https://dshapp.ai/)
 
-**DSH Explore is a gallery of interactive AI projects for DeepSeek Harness.**
+**DSH Explore is a DeepSeek Harness plugin for discovering, previewing, and remixing interactive AI projects.**
 
-Click a cover to try a project in your browser. You can also ask DSH Explore in chat, “I want to build a library full of stars. Show me a few 3D projects for inspiration.”
+Click a cover to try a project in your browser, or find inspiration in chat.
+
+## Quick start
+
+[Install DSH Explore](#install) in DeepSeek Harness: open Plugins, choose Add plugin, install the package, and enable it.
+
+In chat, ask: "I want to build a library full of stars. Show me a few 3D projects for inspiration."
+
+Open a result to preview it. Choose Remix to prepare a new session inspired by the project.
+
+If DSH Explore helps you find ideas, star this repository to follow updates.
 
 ## Explore in 3D
 

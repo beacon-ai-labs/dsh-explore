@@ -2,9 +2,19 @@
 
 [English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [核心团队](#核心团队) · [官网](https://dshapp.ai/)
 
-**DSH Explore 是 DeepSeek Harness 里的 AI 作品灵感库。**
+**DSH Explore 是 DeepSeek Harness 插件，帮助你发现、预览和 Remix 交互式 AI 作品。**
 
-点开封面，就能在浏览器里体验原作。也可以在对话里问 DSH Explore，「我想做一座星空图书馆，能帮我找几个 3D 作品参考吗？」
+点开封面，在浏览器里体验原作；也可以在对话里寻找灵感。
+
+## 快速开始
+
+[安装 DSH Explore](#安装)：在 DeepSeek Harness 中打开「插件」，选择「添加插件」，输入完整包名并安装、启用。
+
+在对话里试试：「我想做一座星空图书馆，能帮我找几个 3D 作品参考吗？」
+
+打开结果预览；选择 Remix，可准备基于作品灵感的新会话。
+
+如果 DSH Explore 帮你找到灵感，欢迎 Star 仓库关注更新。
 
 ## 3D 精选
 

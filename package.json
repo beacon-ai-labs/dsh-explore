@@ -1,11 +1,11 @@
 {
   "name": "@beacon-ai-labs/dsh-explore",
-  "version": "0.6.16",
+  "version": "0.6.17",
   "exploreUpdate": {
     "minSupportedVersion": "0.6.12",
     "releaseNotes": {
-      "zh": "切回探索时保留推荐列表和浏览位置。推荐每 5 分钟自动检查更新，也可以手动刷新。",
-      "en": "Explore keeps your recommendations and scroll position when you switch tabs. It checks for updates every five minutes. You can also refresh manually."
+      "zh": "游玩区随窗口大小调整，下滑即可查看官网同步的评论和相关推荐。支持回复、点赞和中英文切换。",
+      "en": "The player adapts to your window. Scroll down for comments shared with the website and related projects. Reply, like, or switch languages while playing."
     }
   },
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",

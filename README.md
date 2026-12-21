@@ -4,7 +4,9 @@
 
 **DSH Explore is a DeepSeek Harness plugin for discovering, previewing, and remixing interactive AI projects.**
 
-Click a cover to try a project in your browser, or find inspiration in chat.
+Try a project on the [website](https://dshapp.ai/?lang=en) or ask for ideas in a DeepSeek Harness chat.
+
+[![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/?lang=en)
 
 ## Quick start
 
@@ -23,7 +25,7 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 <p align="center">
   <a href="https://dshapp.ai/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f" title="Galaxy Dive · Fly along a spiral arm toward the galactic core · Marko Vineli"><img src="https://covers.dshapp.ai/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="Galaxy Dive · Fly along a spiral arm toward the galactic core"></a>
   <a href="https://dshapp.ai/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584" title="Biblioteca Vasconcelos · Look up at a whale skeleton suspended between the stacks in Mexico City · Cristian Correa"><img src="https://covers.dshapp.ai/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="Biblioteca Vasconcelos · Look up at a whale skeleton suspended between the stacks in Mexico City"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-94bf-5e80-a8a6-4087d2de9668" title="Changfeng · Glide past mountain gates above a sea of clouds · Guizang"><img src="https://covers.dshapp.ai/covers/5eed1215-232a-5fb6-a61b-f5367cc2e96b.webp" width="48.2%" alt="Changfeng · Glide past mountain gates above a sea of clouds"></a>
+  <a href="https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a" title="A Seagull over Istanbul · Glide over Istanbul at sunset · Ozgun Genc"><img src="https://covers.dshapp.ai/covers/5eed1215-e45b-5fa0-adc3-e0648c1f6f09.webp" width="48.2%" alt="A Seagull over Istanbul · Glide over Istanbul at sunset"></a>
   <a href="https://dshapp.ai/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22" title="Shadow · Turn scattered fragments until their shadows form a swallow · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="Shadow · Turn scattered fragments until their shadows form a swallow"></a><br>
   <a href="https://dshapp.ai/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85" title="Micro Atlas · Explore eight structures inside a living cell · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="Micro Atlas · Explore eight structures inside a living cell"></a>
   <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7" title="Toyland · Use a jetpack to collect 24 stars on a toy island · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="Toyland · Use a jetpack to collect 24 stars on a toy island"></a>
@@ -34,7 +36,7 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 
 <p align="center">
   <a href="https://dshapp.ai/w/5eed1215-495e-56f5-a6e0-b304c6e1789c" title="HX-6 Hexapod · Compare a six-legged robot’s gait on Mars and the Moon · Acorama"><img src="https://covers.dshapp.ai/covers/5eed1215-160d-593d-acff-97b71d8fa749.webp" width="31.9%" alt="HX-6 Hexapod · Compare a six-legged robot’s gait on Mars and the Moon"></a>
-  <a href="https://dshapp.ai/w/5eed1215-19fa-5053-aa35-d6e593ab6e89" title="Island Pavilion · Circle a tiny island and line up the pavilion with its reflection · Guizang"><img src="https://covers.dshapp.ai/covers/5eed1215-47c9-52dc-a93c-efccc4752dea.webp" width="31.9%" alt="Island Pavilion · Circle a tiny island and line up the pavilion with its reflection"></a>
+  <a href="https://dshapp.ai/w/5eed1215-7d66-5ed3-a14d-5af00fe17186" title="The Cat of Bellweather Harbour · Explore lantern-lit streets as a harbour cat · Ryan Bowen"><img src="https://covers.dshapp.ai/covers/5eed1215-d635-5256-ac2f-f32909ce549a.webp" width="31.9%" alt="The Cat of Bellweather Harbour · Explore lantern-lit streets as a harbour cat"></a>
   <a href="https://dshapp.ai/w/5eed1215-e452-588c-a3d3-db0eb311e617" title="Afterburn · Race across the coastal bridge on the Azure Coast circuit · Aksh"><img src="https://covers.dshapp.ai/covers/5eed1215-9163-5ea3-afea-4eb77d316836.webp" width="31.9%" alt="Afterburn · Race across the coastal bridge on the Azure Coast circuit"></a><br>
   <a href="https://dshapp.ai/w/5eed1215-cd38-5ec4-a429-18f89012347b" title="Aerie · Swoop through the canopy past a forest footbridge · gokaygokay"><img src="https://covers.dshapp.ai/covers/5eed1215-f74d-52c0-aab1-14f16443f321.webp" width="31.9%" alt="Aerie · Swoop through the canopy past a forest footbridge"></a>
   <a href="https://dshapp.ai/w/5eed1215-8dfe-59cc-a2b0-4a442738999a" title="TreeGen Studio · Shape a tree by changing how its branches grow · SamG"><img src="https://covers.dshapp.ai/covers/5eed1215-828c-5665-a4e4-65bf3666d3e0.webp" width="31.9%" alt="TreeGen Studio · Shape a tree by changing how its branches grow"></a>
@@ -47,7 +49,7 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 
 <p align="center">
   <a href="https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf" title="Under the City · Follow a raindrop from a rooftop to the sea · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3290-5493-ae30-b47de2e5d046.webp" width="48.2%" alt="Under the City · Follow a raindrop from a rooftop to the sea"></a>
-  <a href="https://dshapp.ai/w/5eed1215-2114-5fad-a614-c45e395232e0" title="Glass Armonica · Play a melody on spinning glass bowls · Katia Gil Guzman, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-8f51-58d2-af88-ba6d78c4af55.webp" width="48.2%" alt="Glass Armonica · Play a melody on spinning glass bowls"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-3d37-5ea1-aabb-830b15c012aa" title="Dragon of the Azure Sea · Watch a dragon breathe fire over the waves · gee666"><img src="https://covers.dshapp.ai/covers/5eed1215-a3b9-5f53-ac42-3e82f6d9d0ce.webp" width="48.2%" alt="Dragon of the Azure Sea · Watch a dragon breathe fire over the waves"></a><br>
   <a href="https://dshapp.ai/w/5eed1215-d9b2-556f-ac01-9be8dc353453" title="Water for Batad · Trace the water through mountainside rice terraces · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3809-54c7-aee7-b860bff04358.webp" width="31.9%" alt="Water for Batad · Trace the water through mountainside rice terraces"></a>
   <a href="https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735" title="Mouthful · Play a phrase on a keyboard of singing puppets · Matias Castello, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-b355-5fde-adca-ac1505ff842b.webp" width="31.9%" alt="Mouthful · Play a phrase on a keyboard of singing puppets"></a>
   <a href="https://dshapp.ai/w/5eed1215-6a39-56ff-abfe-fd0cf5d18466" title="Rail Town · Connect nine island stations with a miniature railway · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-f812-5daf-a86c-b889c95da40b.webp" width="31.9%" alt="Rail Town · Connect nine island stations with a miniature railway"></a><br>
@@ -67,7 +69,7 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
   <a href="https://dshapp.ai/w/5eed1215-d082-51e3-a0c0-834632116dec" title="The Plot Thickens · Step inside a bookshop on a rainy evening · Katia Gil Guzman, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-ba7f-54a2-a01f-03309238c478.webp" width="23.7%" alt="The Plot Thickens · Step inside a bookshop on a rainy evening"></a>
   <a href="https://dshapp.ai/w/5eed1215-cf7a-5993-a847-a2e49b968346" title="Neon Rift · Ride through neon tunnels to a synth beat · Robin Willig"><img src="https://covers.dshapp.ai/covers/5eed1215-ce8e-586d-a87b-dbb088302fa0.webp" width="23.7%" alt="Neon Rift · Ride through neon tunnels to a synth beat"></a>
   <a href="https://dshapp.ai/w/5eed1215-69c8-540a-a2af-eea005d46a4f" title="Clockwork Observatory · Set a mechanical observatory in motion · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-7ea8-5d59-a3ba-428b371b33e9.webp" width="23.7%" alt="Clockwork Observatory · Set a mechanical observatory in motion"></a>
-  <a href="https://dshapp.ai/w/5eed1215-b1ae-5dad-af2f-42d930ba3ac0" title="Kyoto Focus Room · Tune the weather and music in a Kyoto attic · Niels"><img src="https://covers.dshapp.ai/covers/5eed1215-386b-55ee-a309-92b3dcb0608a.webp" width="23.7%" alt="Kyoto Focus Room · Tune the weather and music in a Kyoto attic"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-ef0e-5935-a29a-b9c0446978ea" title="A Night Walk in Suzhou · Walk through a moon gate into a Suzhou garden at night · Yihan Zhu"><img src="https://covers.dshapp.ai/covers/5eed1215-5b2d-5322-a541-838894d9f2a0.webp" width="23.7%" alt="A Night Walk in Suzhou · Walk through a moon gate into a Suzhou garden at night"></a><br>
   <a href="https://dshapp.ai/w/5eed1215-a823-5273-adad-cecae3a3c9a2" title="Cloud Lab · Fly inside a sunlit cloud · Lovis Odin"><img src="https://covers.dshapp.ai/covers/5eed1215-25f2-5f64-a40a-17a8ede9030b.webp" width="23.7%" alt="Cloud Lab · Fly inside a sunlit cloud"></a>
   <a href="https://dshapp.ai/w/5eed1215-d134-5439-a65d-6963c04030fd" title="Closing the Mactan Channel Span · Build a bridge from both sides of a channel · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-0030-560f-a528-431b18e10440.webp" width="23.7%" alt="Closing the Mactan Channel Span · Build a bridge from both sides of a channel"></a>
   <a href="https://dshapp.ai/w/5eed1215-9547-5c37-a7e5-ba9a336af171" title="A Wasp Made This · Follow a paper wasp as it turns wood into a nest · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3b0a-5009-a013-56f39f91705d.webp" width="23.7%" alt="A Wasp Made This · Follow a paper wasp as it turns wood into a nest"></a>
@@ -78,32 +80,32 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
 
 ## Inside DeepSeek Harness
 
-A search for cities in **DSH Explore** turns up six ways to explore one idea. See Chongqing from above in 3D, lay tracks across a tiny island or follow a raindrop through the streets.
+Open **Explore** in the DeepSeek Harness sidebar. Browse recommended and recent projects on **Home**, or pick **3D Worlds** to find a scene you can walk through.
 
-![DSH Explore in DeepSeek Harness Web showing the channel list and six city projects with their original titles](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=2)
+![Explore in DeepSeek Harness with categories, recommended projects, Latest and Trending (7d)](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/explore-guide-en.png?v=3)
 
 What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** and **Biblioteca Vasconcelos** together in a DeepSeek Harness chat.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/galaxy-en.jpg" width="48.2%" alt="Flying into a spiral galaxy in DSH Explore">
-  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/library-en.jpg" width="48.2%" alt="The whale skeleton in the grand hall of Biblioteca Vasconcelos in DSH Explore">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/galaxy-en.jpg?v=3" width="48.2%" alt="Flying into a spiral galaxy in DSH Explore">
+  <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/library-en.jpg?v=3" width="48.2%" alt="The whale skeleton in the grand hall of Biblioteca Vasconcelos in DSH Explore">
 </p>
 
 > Build a 3D library I can walk through. When I pull a book from the shelf, let its pages swirl into a galaxy. Let me click a star to read a page and close the book to send the stars back to the shelf.
 
-## What if you could play a window like a piano?
+## What if raindrops could sing?
 
 > I want to turn a web page into a musical instrument. Search DSH Explore for unusual ways to make sound with a touch.
 
-Follow a raindrop off a rooftop in [Under the City](https://under-the-city.gpt-6-3-astra.demos.sulat.com/) by Sulat. Tap a spinning glass bowl to play a note in [Glass Armonica](https://developers.openai.com/showcase/glass-armonica) by Katia Gil Guzman of OpenAI.
+Follow a raindrop off a rooftop in [Under the City](https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf) by Sulat. Then open [Mouthful](https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735) by Matias Castello of OpenAI. Press A, S, D, F and G to hear five puppets sing a syllable each.
 
-![Glass Armonica open in DSH Explore, with playable keys, creator credit and links to the original project and its source](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-en.jpg)
+![Mouthful in Explore, with five playable keys and controls for comments, favorites, sharing and Remix](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-en.jpg?v=3)
 
 Borrow the rain from one and the music from the other. Try this in DeepSeek Harness.
 
 > Build a window I can play like an instrument. Each tap leaves a raindrop and plays a note. The higher I tap, the higher the pitch. Loop the last four seconds so I can layer a second melody over the first.
 
-Some projects also offer **Remix**. Describe your twist and DSH Explore opens a new chat with a draft based on the public description. It credits the creator and links to the original. Edit it before you send it.
+Some projects also offer **Remix**. Select it to open a new chat with a draft that credits the creator and links to the project. Add your idea, then review the draft before sending it.
 
 ## Install
 
@@ -120,25 +122,23 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 1. Select **Plugins** in the left sidebar of DeepSeek Harness.
 2. Click **+ Add plugin** in the upper right.
 
-![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png)
+![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png?v=3)
 
 3. Enter `@beacon-ai-labs/dsh-explore@0.6.17` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
-If npm is unavailable, use the GitHub address below in the same field. The screenshots show an earlier build. Use the address printed here.
+If npm is unavailable, use the GitHub address below in the same field.
 
 ```text
 git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.17
 ```
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png" width="46.5%" alt="Step 3. The full plugin address in the Add plugin window, with Install highlighted."></a>
-  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png?v=3"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/paste-guide-en.png?v=3" width="46.5%" alt="Step 3. The npm package name and version in the Add plugin window, with Install highlighted."></a>
+  <a href="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png?v=3"><img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/enable-guide-en.png?v=3" width="49.4%" alt="Step 4. The Installed window, with Enable now highlighted."></a>
 </p>
 
-5. Select **Explore** in the left sidebar. Select any cover to try a project.
-
-![Step 5. The Explore panel in an earlier installation](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/explore-guide-en.png)
+5. Select **Explore** in the left sidebar. Click a cover in [Recommended projects](#inside-deepseek-harness) to try it.
 
 If your DSH marketplace has a search box, search for the package name and check that the publisher is Beacon AI Labs.
 

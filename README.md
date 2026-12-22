@@ -114,7 +114,7 @@ Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harnes
 Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore), including the organization prefix and version below. Specifying the version avoids an older build on hosts that delay new releases. In the plugin list, look for **DSH Explore** by Beacon AI Labs.
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.17
+@beacon-ai-labs/dsh-explore@0.6.18
 ```
 
 The unscoped package `dsh-explore` is an unrelated plugin.
@@ -124,7 +124,7 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 
 ![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png?v=3)
 
-3. Enter `@beacon-ai-labs/dsh-explore@0.6.17` in **Package name or address** and click **Install**.
+3. Enter `@beacon-ai-labs/dsh-explore@0.6.18` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
 If npm is unavailable, use the GitHub address below in the same field.
@@ -182,7 +182,7 @@ External sites can embed a shared project link or its public player. Each time t
 - The **Update recommended** banner explains what the release improves. Choose **Later** to keep only the header reminder for that version. Your auto-update preference stays the same.
 - If your version can no longer use the Explore service, the entire Explore panel shows update instructions. Save your work after installation, quit DSH completely and reopen it. You can keep using the rest of DSH.
 
-**If DSH stops responding to clicks after a sign-in prompt**, press **Esc** in the DSH window and switch to another chat. Open **Explore**, click the arrow next to its name and select **Check for updates**. Click **Update now** if shown. Once 0.6.17 is installed, fully quit DSH and reopen it. If you still cannot click, quit DSH and use the command below. You can keep your chat history and projects.
+**If DSH stops responding to clicks after a sign-in prompt**, press **Esc** in the DSH window and switch to another chat. Open **Explore**, click the arrow next to its name and select **Check for updates**. Click **Update now** if shown. Once the update is installed, fully quit DSH and reopen it. If you still cannot click, quit DSH and use the command below. You can keep your chat history and projects.
 
 Explore updates automatically when you leave the panel and DSH is still running. This works for the official plugin installed from GitHub, npm, a DSH marketplace or a local archive. Explore verifies the signed release and checks npm integrity before DSH installs the complete package from npm. Your projects and update preference stay in place.
 
@@ -190,10 +190,10 @@ Auto-update is on by default for new installations. Open the arrow or update lab
 
 **Updating from an earlier version** — Open the arrow next to **Explore** and choose **Check for updates**. Older versions may ask you to confirm the switch to npm once. Restart DSH if prompted. Your projects and any explicit update preference stay in place.
 
-**If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that it shows 0.6.17. Your projects and update preference stay in place.
+**If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that the installed version matches the command below. Your projects and update preference stay in place.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.17 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
@@ -207,13 +207,13 @@ If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on 
 For **DSH Desktop**, open the app once to initialize its profile, quit it completely, then run this command and reopen the app.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.17 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact
 ```
 
 For **DSH Web**, run this command and restart the Web profile.
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.17 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.

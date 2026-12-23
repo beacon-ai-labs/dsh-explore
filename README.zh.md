@@ -1,10 +1,10 @@
 # <img src="https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/icon.svg" width="32" height="32" alt=""> DSH Explore
 
-[English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [核心团队](#核心团队) · [官网](https://dshapp.ai/)
+[English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [核心团队](#核心团队) · [官网](https://dshapp.ai/?lang=zh)
 
-**DSH Explore 是 DeepSeek Harness 插件，帮助你发现、预览和 Remix 交互式 AI 作品。**
+**DSH Explore 是 Beacon AI Labs 推出的交互式 AI 作品库。** 在[官网 dshapp.ai](https://dshapp.ai/?lang=zh) 就能试玩 AI 游戏、体验交互应用，或从[创作模板](https://dshapp.ai/templates?lang=zh)开始改编作品。
 
-在[官网](https://dshapp.ai/?lang=zh)点开作品就能试玩，也可以在 DeepSeek Harness 里用对话找灵感。
+想在 DeepSeek Harness（DSH）里边聊边找作品？按[插件安装指南](https://dshapp.ai/plugin?lang=zh)安装 [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，就能在对话里预览和改编喜欢的作品。
 
 [![DSH Explore 官网首页，轮播区展示《海鸥飞越伊斯坦布尔》，下方是编辑精选](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg?v=3)](https://dshapp.ai/?lang=zh)
 

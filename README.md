@@ -2,11 +2,11 @@
 
 [简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Core Team](#core-team) · [Website](https://dshapp.ai/)
 
-**DSH Explore is a DeepSeek Harness plugin for discovering, previewing, and remixing interactive AI projects.**
+**DSH Explore is an interactive AI project gallery by Beacon AI Labs.** Play AI games, try apps on [dshapp.ai](https://dshapp.ai/), or start a remix with a [project template](https://dshapp.ai/templates).
 
-Try a project on the [website](https://dshapp.ai/?lang=en) or ask for ideas in a DeepSeek Harness chat.
+To find, preview, and remix projects in a DeepSeek Harness (DSH) chat, follow the [plugin installation guide](https://dshapp.ai/plugin) for [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore).
 
-[![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/?lang=en)
+[![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/)
 
 ## Quick start
 

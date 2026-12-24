@@ -84,12 +84,12 @@
       },
       "versions": [
         {
-          "version": "0.6.18",
-          "publishTimestamp": 1797946567,
+          "version": "0.6.19",
+          "publishTimestamp": 1798086530,
           "source": {
             "type": "git",
             "url": "https://github.com/beacon-ai-labs/dsh-explore",
-            "commit": "a2595d9efcaabc7341376c03a533ae6f851dcb03"
+            "commit": "481f194a0feb0dd0a0491a6773f88ec57d6353fe"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"

@@ -114,7 +114,7 @@ Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harnes
 Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore), including the organization prefix and version below. Specifying the version avoids an older build on hosts that delay new releases. In the plugin list, look for **DSH Explore** by Beacon AI Labs.
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.18
+@beacon-ai-labs/dsh-explore@0.6.19
 ```
 
 The unscoped package `dsh-explore` is an unrelated plugin.
@@ -124,13 +124,13 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 
 ![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png?v=3)
 
-3. Enter `@beacon-ai-labs/dsh-explore@0.6.18` in **Package name or address** and click **Install**.
+3. Enter `@beacon-ai-labs/dsh-explore@0.6.19` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
 If npm is unavailable, use the GitHub address below in the same field.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.18
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.19
 ```
 
 <p align="center">
@@ -193,13 +193,13 @@ Auto-update is on by default for new installations. Open the arrow or update lab
 **If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that the installed version matches the command below. Your projects and update preference stay in place.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.18](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.18)
+[Download v0.6.19](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.19)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -207,19 +207,19 @@ If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on 
 For **DSH Desktop**, open the app once to initialize its profile, quit it completely, then run this command and reopen the app.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact
 ```
 
 For **DSH Web**, run this command and restart the Web profile.
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.18 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.18.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.18.tgz
+shasum -a 256 -c dsh-apps-0.6.19.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.19.tgz
 ```
 
 Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.

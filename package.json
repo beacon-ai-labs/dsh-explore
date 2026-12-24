@@ -1,11 +1,11 @@
 {
   "name": "@beacon-ai-labs/dsh-explore",
-  "version": "0.6.19",
+  "version": "0.6.20",
   "exploreUpdate": {
     "minSupportedVersion": "0.6.12",
     "releaseNotes": {
-      "zh": "在「我的作品」里直接上传 HTML、ZIP 或作品文件夹，也可以让 Agent 上传。确认后保存为私有草稿。",
-      "en": "Upload HTML, a ZIP or a project folder from My projects, or ask your agent to upload. Review the files before saving a private draft."
+      "zh": "改进跨月、季度和年度的访客去重。继续使用每次浏览独立的回执，保留原有关闭选项。",
+      "en": "Improves repeat-visit counting across months, quarters and years. Each view still has its own receipt. Existing privacy choices stay in effect."
     }
   },
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",

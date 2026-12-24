@@ -114,7 +114,7 @@
 复制完整的 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，保留开头的组织名和末尾的版本号。部分宿主会延迟提供新版，指定版本号可直接安装本次发布的版本。插件列表中显示的是 Beacon AI Labs 发布的 **DSH Explore**。
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.19
+@beacon-ai-labs/dsh-explore@0.6.20
 ```
 
 请勿省略组织名，`dsh-explore` 是另一款插件。
@@ -124,13 +124,13 @@
 
 ![第 1、2 步，左侧栏的「插件」和右上角的「添加插件」已用蓝框标出](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-zh.png?v=3)
 
-3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.19`，点 **安装**。
+3. 在 **包名或地址** 里输入 `@beacon-ai-labs/dsh-explore@0.6.20`，点 **安装**。
 4. 看到「已安装」后，点底部的 **立即启用**。
 
 如果找不到包，可在同一输入框粘贴下方的 GitHub 地址。
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.19
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.20
 ```
 
 <p align="center">
@@ -193,13 +193,13 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.19
 **如果从 GitHub 或插件市场安装的旧版提示“更新失败”**，请先确认插件包名为 `@beacon-ai-labs/dsh-explore`。完全退出 DSH 后，执行下方命令覆盖安装，无需卸载。网页版请把 `desktop` 换成 `web`。重新打开探索后，确认版本号与下方安装命令一致。作品和自动更新偏好会保留。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.20 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 已安装 0.5.9 或 0.6.0 的用户，点 **DSH Explore** 旁的箭头，开启 **自动更新** 并点 **检查更新**。按提示重启 DSH，回到同一菜单点一次 **确认切换到正式包**。DSH 会换用 `@beacon-ai-labs/dsh-explore` 并保留你的作品，无需手动卸载。
 </details>
 
-[下载 v0.6.19](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.19)
+[下载 v0.6.20](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.20)
 
 <details>
 <summary>命令行安装与本地安装</summary>
@@ -207,19 +207,19 @@ dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-ex
 使用 **DSH 桌面版**时，先打开一次客户端以初始化配置，再完全退出。运行以下命令后重新打开客户端。
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.20 --save-exact
 ```
 
 使用 **DSH 网页版**时，运行以下命令，然后重启 Web 服务。
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.19 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.20 --save-exact
 ```
 
 如需本地安装，从[版本发布页](https://github.com/beacon-ai-labs/dsh-explore/releases)下载 `.tgz` 安装包和 `.sha256` 校验文件，放在同一目录。在该目录中运行以下命令，校验通过后会自动安装。
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.19.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.19.tgz
+shasum -a 256 -c dsh-apps-0.6.20.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.20.tgz
 ```
 
 运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2`。如需卸载，完全退出客户端，使用安装时的配置执行 `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore`。如果已安装的包名显示为 `dsh-apps`，请在卸载命令中使用这个名称。

@@ -18,6 +18,12 @@
 
 如果 DSH Explore 帮你找到灵感，欢迎 Star 仓库关注更新。
 
+## 动手试试销售看板
+
+三家咖啡店合计少卖了 2 万元，为什么光 A 店就少了 3 万元？[打开交互看板](https://dshapp.ai/examples/cafe-sales?lang=zh)，展开 A 店，找找哪种商品的销售额还在增长。再看看哪家店补上了这 1 万元的差额。
+
+想自己做一版？把 [72 条模拟销售记录](https://dshapp.ai/cafe-sales.csv) 附到 DeepSeek Harness 对话里，试试[看板提示词](https://dshapp.ai/templates?lang=zh#dashboard)。加上切换周次的功能，检查三家店的变化加起来是否等于总变化。
+
 ## 3D 精选
 
 沿着旋臂飞向星系中心，在墨西哥城的图书馆里仰望悬空的书架，或转动一堆碎片，让墙上的影子拼成一只燕子。

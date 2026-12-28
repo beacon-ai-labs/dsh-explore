@@ -18,6 +18,12 @@ Open a result to preview it. Choose Remix to prepare a new session inspired by t
 
 If DSH Explore helps you find ideas, star this repository to follow updates.
 
+## Try a sales dashboard
+
+How can one café be down ¥30,000 when the three cafés together are down only ¥20,000? [Open the interactive dashboard](https://dshapp.ai/examples/cafe-sales) and expand Store A to find the product whose sales grew. Then check which store made up the difference.
+
+To build your own version, attach the [72 rows of simulated sales data](https://dshapp.ai/cafe-sales.csv) in DeepSeek Harness and try the [dashboard prompt](https://dshapp.ai/templates#dashboard). Ask for a week selector and check that the changes for all three stores add up to the total.
+
 ## Explore in 3D
 
 Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Mexico City or turn scattered fragments until their shadows form a swallow.

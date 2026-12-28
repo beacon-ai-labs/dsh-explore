@@ -1,11 +1,11 @@
 {
   "name": "@beacon-ai-labs/dsh-explore",
-  "version": "0.6.20",
+  "version": "0.6.21",
   "exploreUpdate": {
     "minSupportedVersion": "0.6.12",
     "releaseNotes": {
-      "zh": "改进跨月、季度和年度的访客去重。继续使用每次浏览独立的回执，保留原有关闭选项。",
-      "en": "Improves repeat-visit counting across months, quarters and years. Each view still has its own receipt. Existing privacy choices stay in effect."
+      "zh": "支持在 DeepSeek Harness 0.4.0-rc.1 桌面端和 Web 端安装，保留对原有版本的兼容。",
+      "en": "Install DSH Explore on DeepSeek Harness 0.4.0-rc.1 for desktop and web. Previously supported versions remain compatible."
     }
   },
   "description": "DSH Explore is an AI project gallery for DeepSeek Harness. Find inspiration in chat, try interactive projects and remix them into your own creations.",
@@ -36,7 +36,7 @@
   "main": "./dist/index.js",
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2"
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

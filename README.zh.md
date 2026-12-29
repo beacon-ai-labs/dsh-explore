@@ -4,6 +4,28 @@
 
 **DSH Explore 是 Beacon AI Labs 推出的交互式 AI 作品库。** 在[官网 dshapp.ai](https://dshapp.ai/?lang=zh) 就能试玩 AI 游戏、体验交互应用，或从[创作模板](https://dshapp.ai/templates?lang=zh)开始改编作品。
 
+**选一张图，直接在浏览器里试玩，无需安装插件。**
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="试玩跳水俱乐部" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh">跳水俱乐部</a></strong> · BubuAi<br>
+跳两次，第二次提前松手。哪次入水更直？
+</td>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="试玩软体力学" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh">软体力学</a></strong> · Adam Van Nostrand<br>
+选 Soft Bunny Drop，调低刚度再点 reset。落地时，兔耳朵怎么变了？
+</td>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="试玩口袋声音实验室" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh">口袋声音实验室</a></strong> · Sulat<br>
+循环听第 8 秒的鸟鸣。换成压缩音频后，还能从雨声里听到它吗？
+</td>
+</tr>
+</table>
+
 想在 DeepSeek Harness（DSH）里边聊边找作品？按[插件安装指南](https://dshapp.ai/plugin?lang=zh)安装 [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，就能在对话里预览和改编喜欢的作品。
 
 [![DSH Explore 官网首页，轮播区展示《海鸥飞越伊斯坦布尔》，下方是编辑精选](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg?v=3)](https://dshapp.ai/?lang=zh)

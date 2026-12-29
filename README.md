@@ -4,6 +4,28 @@
 
 **DSH Explore is an interactive AI project gallery by Beacon AI Labs.** Play AI games, try apps on [dshapp.ai](https://dshapp.ai/), or start a remix with a [project template](https://dshapp.ai/templates).
 
+**Pick a cover to play in your browser. No plugin required.**
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_en"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="Play Dive Club" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_en">Dive Club</a></strong> · BubuAi<br>
+Try two flips. Release earlier on the second dive. Which entry is straighter?
+</td>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_en"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="Play Soft Body Playground" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_en">Soft Body Playground</a></strong> · Adam Van Nostrand<br>
+Choose Soft Bunny Drop. Lower stiffness and reset. Watch the ears on landing.
+</td>
+<td width="33%" valign="top">
+<a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_en"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="Play Pocket Sound Lab" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_en">Pocket Sound Lab</a></strong> · Sulat<br>
+Loop the birdsong at 0:08. Switch to compressed audio. Can you still hear it in the rain?
+</td>
+</tr>
+</table>
+
 To find, preview, and remix projects in a DeepSeek Harness (DSH) chat, follow the [plugin installation guide](https://dshapp.ai/plugin) for [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore).
 
 [![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/)

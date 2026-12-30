@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [Explore in 3D](#explore-in-3d) · [Screenshots](#inside-deepseek-harness) · [Install](#install) · [Core Team](#core-team) · [Website](https://dshapp.ai/)
 
-**DSH Explore is an interactive AI project gallery by Beacon AI Labs.** Play AI games, try apps on [dshapp.ai](https://dshapp.ai/), or start a remix with a [project template](https://dshapp.ai/templates).
+**DSH Explore is an interactive AI project gallery by Beacon AI Labs.** Play games, try apps on [dshapp.ai](https://dshapp.ai/), or remix a [project template](https://dshapp.ai/templates). To use this gallery in DeepSeek Harness, install [`@beacon-ai-labs/dsh-explore`](https://dshapp.ai/plugin).
 
 **Pick a cover to play in your browser. No plugin required.**
 
@@ -26,13 +26,11 @@ Loop the birdsong at 0:08. Switch to compressed audio. Can you still hear it in 
 </tr>
 </table>
 
-To find, preview, and remix projects in a DeepSeek Harness (DSH) chat, follow the [plugin installation guide](https://dshapp.ai/plugin) for [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore).
-
 [![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/)
 
 ## Quick start
 
-[Install DSH Explore](#install) in DeepSeek Harness: open Plugins, choose Add plugin, install the package, and enable it.
+In DeepSeek Harness, open **Plugins → Add plugin**. Paste the [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.21` into **Package name or address**. Select **Install**, then enable **DSH Explore** by **Beacon AI Labs** in the plugin list. [See the illustrated steps](#install)
 
 In chat, ask: "I want to build a library full of stars. Show me a few 3D projects for inspiration."
 

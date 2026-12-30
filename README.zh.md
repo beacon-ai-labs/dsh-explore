@@ -2,7 +2,7 @@
 
 [English](https://github.com/beacon-ai-labs/dsh-explore#readme) · [3D 精选](#3d-精选) · [插件实拍](#插件实拍) · [安装图解](#安装) · [核心团队](#核心团队) · [官网](https://dshapp.ai/?lang=zh)
 
-**DSH Explore 是 Beacon AI Labs 推出的交互式 AI 作品库。** 在[官网 dshapp.ai](https://dshapp.ai/?lang=zh) 就能试玩 AI 游戏、体验交互应用，或从[创作模板](https://dshapp.ai/templates?lang=zh)开始改编作品。
+**DSH Explore 是 Beacon AI Labs 推出的交互式 AI 作品库。** 在[官网 dshapp.ai](https://dshapp.ai/?lang=zh) 试玩游戏、体验应用，或用[创作模板](https://dshapp.ai/templates?lang=zh)改编作品。在 DeepSeek Harness 里查找和改编这些作品，可以安装[插件 `@beacon-ai-labs/dsh-explore`](https://dshapp.ai/plugin?lang=zh)。
 
 **选一张图，直接在浏览器里试玩，无需安装插件。**
 
@@ -26,13 +26,11 @@
 </tr>
 </table>
 
-想在 DeepSeek Harness（DSH）里边聊边找作品？按[插件安装指南](https://dshapp.ai/plugin?lang=zh)安装 [`@beacon-ai-labs/dsh-explore`](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore)，就能在对话里预览和改编喜欢的作品。
-
 [![DSH Explore 官网首页，轮播区展示《海鸥飞越伊斯坦布尔》，下方是编辑精选](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg?v=3)](https://dshapp.ai/?lang=zh)
 
 ## 快速开始
 
-[安装 DSH Explore](#安装)：在 DeepSeek Harness 中打开「插件」，选择「添加插件」，输入完整包名并安装、启用。
+在 DeepSeek Harness 中打开 **插件 → 添加插件**，将 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.21` 粘贴到 **包名或地址**。点 **安装**，在插件列表中找到 **Beacon AI Labs** 发布的 **DSH Explore** 并启用。[查看安装图解](#安装)
 
 在对话里试试：「我想做一座星空图书馆，能帮我找几个 3D 作品参考吗？」
 

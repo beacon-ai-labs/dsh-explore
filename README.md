@@ -26,6 +26,8 @@ Loop the birdsong at 0:08. Switch to compressed audio. Can you still hear it in 
 </tr>
 </table>
 
+Explore more · [AI games](https://dshapp.ai/gallery?channel=games&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=games_en) · [3D worlds](https://dshapp.ai/gallery?channel=worlds&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=worlds_en) · [Art and web design](https://dshapp.ai/gallery?channel=design&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=design_en) · [Data dashboards](https://dshapp.ai/gallery?channel=dashboard&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=dashboard_en)
+
 [![DSH Explore homepage featuring A Seagull over Istanbul and four editor’s picks](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg?v=3)](https://dshapp.ai/)
 
 ## Quick start

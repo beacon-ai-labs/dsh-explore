@@ -30,7 +30,7 @@ Loop the birdsong at 0:08. Switch to compressed audio. Can you still hear it in 
 
 ## Quick start
 
-In DeepSeek Harness, open **Plugins → Add plugin**. Paste the [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.21` into **Package name or address**. Select **Install**, then enable **DSH Explore** by **Beacon AI Labs** in the plugin list. [See the illustrated steps](#install)
+In DeepSeek Harness, open **Plugins → Add plugin**. Paste the [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.22` into **Package name or address**. Select **Install**, then enable **DSH Explore** by **Beacon AI Labs** in the plugin list. [See the illustrated steps](#install)
 
 In chat, ask: "I want to build a library full of stars. Show me a few 3D projects for inspiration."
 
@@ -140,7 +140,7 @@ Open **DeepSeek Harness** ([get the desktop app](https://www.deepseek.com/harnes
 Copy the full [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore), including the organization prefix and version below. Specifying the version avoids an older build on hosts that delay new releases. In the plugin list, look for **DSH Explore** by Beacon AI Labs.
 
 ```text
-@beacon-ai-labs/dsh-explore@0.6.21
+@beacon-ai-labs/dsh-explore@0.6.22
 ```
 
 The unscoped package `dsh-explore` is an unrelated plugin.
@@ -150,13 +150,13 @@ The unscoped package `dsh-explore` is an unrelated plugin.
 
 ![The Plugins button in the left sidebar and Add plugin in the upper right, marked 1 and 2](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/plugins-guide-en.png?v=3)
 
-3. Enter `@beacon-ai-labs/dsh-explore@0.6.21` in **Package name or address** and click **Install**.
+3. Enter `@beacon-ai-labs/dsh-explore@0.6.22` in **Package name or address** and click **Install**.
 4. When you see **Installed**, click **Enable now** at the bottom of the window.
 
 If npm is unavailable, use the GitHub address below in the same field.
 
 ```text
-git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.21
+git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.22
 ```
 
 <p align="center">
@@ -177,7 +177,8 @@ If your DSH marketplace has a search box, search for the package name and check 
 
 - **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
 - **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **Explore** again.
-- **Install failed?** Check the spelling of `@beacon-ai-labs/dsh-explore` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-explore/issues). Remove personal details and credentials before posting.
+- **Seeing `incompatible with dsh`?** Check your DSH version. On DSH 0.4.0-rc.2, use the full package name and version shown above. If your host is still unsupported, [wind ctcrst’s 3D watch in the browser](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_en) without installing the plugin. Select **上弦一圈** for one turn. [Source and MIT license](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
+- **Other installation errors?** Check the spelling of `@beacon-ai-labs/dsh-explore` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-explore/issues). Remove personal details and credentials before posting.
 
 </details>
 
@@ -219,13 +220,13 @@ Auto-update is on by default for new installations. Open the arrow or update lab
 **If an older GitHub or marketplace installation reports “Update failed”**, check that the installed package is `@beacon-ai-labs/dsh-explore`. Fully quit DSH, then run the command below to install the exact release over the existing copy. For DSH Web, replace `desktop` with `web`. Reopen Explore and check that the installed version matches the command below. Your projects and update preference stay in place.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.21 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact --registry=https://registry.npmjs.org/ --ignore-scripts
 ```
 
 If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on **Auto-update** and select **Check for updates**. Restart DeepSeek Harness when prompted. Open the same menu and choose **Confirm switch to npm** once. DSH will switch to `@beacon-ai-labs/dsh-explore` and keep your projects. You do not need to uninstall the old plugin.
 </details>
 
-[Download v0.6.21](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.21)
+[Download v0.6.22](https://github.com/beacon-ai-labs/dsh-explore/releases/tag/v0.6.22)
 
 <details>
 <summary>Command line and local installation</summary>
@@ -233,22 +234,22 @@ If you installed 0.5.9 or 0.6.0, open the arrow beside **DSH Explore**, turn on 
 For **DSH Desktop**, open the app once to initialize its profile, quit it completely, then run this command and reopen the app.
 
 ```sh
-dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.21 --save-exact
+dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact
 ```
 
 For **DSH Web**, run this command and restart the Web profile.
 
 ```sh
-dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.21 --save-exact
+dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact
 ```
 
 For a local install, save the `.tgz` and `.sha256` files from [Releases](https://github.com/beacon-ai-labs/dsh-explore/releases) in the same folder. In that folder, verify the checksum before installing.
 
 ```sh
-shasum -a 256 -c dsh-apps-0.6.21.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.21.tgz
+shasum -a 256 -c dsh-apps-0.6.22.tgz.sha256 && dsh plugin --profile desktop add -w ./dsh-apps-0.6.22.tgz
 ```
 
-Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
+Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2`. To uninstall, quit Harness and run `dsh plugin --profile desktop remove -w @beacon-ai-labs/dsh-explore` with the profile you used for installation. If your installation is listed as `dsh-apps`, use that name in the removal command.
 
 </details>
 

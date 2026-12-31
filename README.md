@@ -59,6 +59,11 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
   <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7" title="Toyland · Use a jetpack to collect 24 stars on a toy island · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="Toyland · Use a jetpack to collect 24 stars on a toy island"></a>
 </p>
 
+**Two games to try with a keyboard**
+
+- In [Martı](https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a?play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=marti_en) by Ozgun Genc, steer with the arrow keys and hold Space to chase a bread ring thrown from a ferry.
+- In [Bellweather](https://dshapp.ai/w/5eed1215-7d66-5ed3-a14d-5af00fe17186?play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=bellweather_en) by Ryan Bowen, help Bramble catch six skyfish to unlock a double jump. Press M to check the harbour map.
+
 <details>
 <summary>Explore 6 more 3D projects, from a lunar robot to a flight through the treetops</summary>
 
@@ -85,6 +90,12 @@ Fly to the heart of a spiral galaxy, walk beneath the floating bookshelves of Me
   <a href="https://dshapp.ai/w/5eed1215-451b-5aae-a365-4116537b6512" title="Moonlit Garden · Explore a moonlit garden in Suzhou · dlidex"><img src="https://covers.dshapp.ai/covers/5eed1215-af4f-5415-a499-55d803921c48.webp" width="31.9%" alt="Moonlit Garden · Explore a moonlit garden in Suzhou"></a>
   <a href="https://dshapp.ai/w/5eed1215-6061-5a98-aaf2-20d33aaee4a1" title="Aurelia · Draw a path for a luminous jellyfish · He"><img src="https://covers.dshapp.ai/covers/5eed1215-de49-5f84-a707-b9d1d12e3d36.webp" width="31.9%" alt="Aurelia · Draw a path for a luminous jellyfish"></a>
 </p>
+
+**Explore light, motion and sound**
+
+- In [Dragon of the Azure Sea](https://dshapp.ai/w/5eed1215-3d37-5ea1-aabb-830b15c012aa?play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=dragon_en) by gee666, press D for a close-up, then B to make the dragon breathe fire.
+- In [Youyuan](https://dshapp.ai/w/5eed1215-ef0e-5935-a29a-b9c0446978ea?play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=youyuan_en) by Yihan Zhu, select 入园 to enter the garden. Hold Tab to pick a landmark on the map, then press E to follow the fireflies.
+- In [Neon Rift](https://dshapp.ai/w/5eed1215-cf7a-5993-a847-a2e49b968346?play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=neon_rift_en) by Robin Willig, select DEMO STARTEN. Press M to mute the music. Can you still follow the beat from the tunnel lights?
 
 <details>
 <summary>Explore 12 more projects, from a rainy bookshop to a clockwork observatory</summary>

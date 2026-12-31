@@ -59,6 +59,11 @@
   <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7?lang=zh" title="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星 · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星"></a>
 </p>
 
+**用键盘试试这两款游戏**
+
+- [海鸥飞越伊斯坦布尔 · Martı](https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a?lang=zh&play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=marti_zh)（Ozgun Genc）。用方向键控制海鸥，按住空格加速，接住渡轮乘客抛出的面包圈。
+- [风铃港的猫 · Bellweather](https://dshapp.ai/w/5eed1215-7d66-5ed3-a14d-5af00fe17186?lang=zh&play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=bellweather_zh)（Ryan Bowen）。帮小猫 Bramble 捉到六条飞鱼，解锁二段跳。按 M 可以看港口地图。
+
 <details>
 <summary>展开另外 6 件 3D 作品，试试月球上的六足机器人、树冠飞行和火星越野</summary>
 
@@ -85,6 +90,12 @@
   <a href="https://dshapp.ai/w/5eed1215-451b-5aae-a365-4116537b6512?lang=zh" title="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影 · 冻梨dlidex"><img src="https://covers.dshapp.ai/covers/5eed1215-af4f-5415-a499-55d803921c48.webp" width="31.9%" alt="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影"></a>
   <a href="https://dshapp.ai/w/5eed1215-6061-5a98-aaf2-20d33aaee4a1?lang=zh" title="光之海 · 用指尖为发光的水母画一条游动路线 · 何"><img src="https://covers.dshapp.ai/covers/5eed1215-de49-5f84-a707-b9d1d12e3d36.webp" width="31.9%" alt="光之海 · 用指尖为发光的水母画一条游动路线"></a>
 </p>
+
+**试试光影、动作和声音的配合**
+
+- [碧海之龙](https://dshapp.ai/w/5eed1215-3d37-5ea1-aabb-830b15c012aa?lang=zh&play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=dragon_zh)（gee666）。按 D 拉近镜头，再按 B 让飞龙喷火。
+- [游园 · 姑苏夜游](https://dshapp.ai/w/5eed1215-ef0e-5935-a29a-b9c0446978ea?lang=zh&play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=youyuan_zh)（Yihan Zhu）。点「入园」，按住 Tab 看园图，选一处想去的景点，再按 E 跟着流萤走。
+- [Neon Rift](https://dshapp.ai/w/5eed1215-cf7a-5993-a847-a2e49b968346?lang=zh&play=1&utm_source=github&utm_medium=referral&utm_campaign=readme_play&utm_content=neon_rift_zh)（Robin Willig）。点 DEMO STARTEN，按 M 关掉音乐。只看隧道里的灯光，你还能跟上节拍吗？
 
 <details>
 <summary>再看 12 件作品，逛雨夜书店、探机械天文台、飞进云层</summary>

@@ -9,18 +9,18 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="试玩跳水俱乐部" width="100%"></a><br>
-<strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh">跳水俱乐部</a></strong> · BubuAi<br>
-跳两次，第二次提前松手。哪次入水更直？
+<a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="试玩跳水俱乐部 Flop Club" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh">跳水俱乐部 · Flop Club</a></strong> · BubuAi<br>
+起跳后按住空格键翻滚。第二跳早一点松手，哪次入水更直？
 </td>
 <td width="33%" valign="top">
-<a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="试玩软体力学" width="100%"></a><br>
-<strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh">软体力学</a></strong> · Adam Van Nostrand<br>
+<a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="试玩软体力学 Polytope Lab" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh">软体力学 · Polytope Lab</a></strong> · Adam Van Nostrand<br>
 选 Soft Bunny Drop，调低刚度再点 reset。落地时，兔耳朵怎么变了？
 </td>
 <td width="33%" valign="top">
-<a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="试玩口袋声音实验室" width="100%"></a><br>
-<strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh">口袋声音实验室</a></strong> · Sulat<br>
+<a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="试玩口袋声音实验室 Pocket Sound" width="100%"></a><br>
+<strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh">口袋声音实验室 · Pocket Sound</a></strong> · Sulat<br>
 循环听第 8 秒的鸟鸣。换成压缩音频后，还能从雨声里听到它吗？
 </td>
 </tr>
@@ -53,7 +53,7 @@
 <p align="center">
   <a href="https://dshapp.ai/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f?lang=zh" title="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心 · Marko Vineli"><img src="https://covers.dshapp.ai/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心"></a>
   <a href="https://dshapp.ai/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584?lang=zh" title="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨 · Cristian Correa"><img src="https://covers.dshapp.ai/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a?lang=zh" title="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔 · Ozgun Genc"><img src="https://covers.dshapp.ai/covers/5eed1215-e45b-5fa0-adc3-e0648c1f6f09.webp" width="48.2%" alt="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔"></a>
+  <a href="https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a?lang=zh" title="Martı · 操控海鸥，在伊斯坦布尔的渡轮边接面包圈 · Ozgun Genc"><img src="https://covers.dshapp.ai/covers/5eed1215-e45b-5fa0-adc3-e0648c1f6f09.webp" width="48.2%" alt="Martı · 操控海鸥，在伊斯坦布尔的渡轮边接面包圈"></a>
   <a href="https://dshapp.ai/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22?lang=zh" title="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子"></a><br>
   <a href="https://dshapp.ai/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85?lang=zh" title="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构 · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构"></a>
   <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7?lang=zh" title="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星 · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星"></a>

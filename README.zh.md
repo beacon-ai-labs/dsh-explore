@@ -26,6 +26,8 @@
 </tr>
 </table>
 
+按兴趣探索 · [AI 游戏](https://dshapp.ai/gallery?channel=games&lang=zh&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=games_zh) · [3D 世界](https://dshapp.ai/gallery?channel=worlds&lang=zh&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=worlds_zh) · [艺术与网页设计](https://dshapp.ai/gallery?channel=design&lang=zh&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=design_zh) · [数据看板](https://dshapp.ai/gallery?channel=dashboard&lang=zh&utm_source=github&utm_medium=referral&utm_campaign=readme_collections&utm_content=dashboard_zh)
+
 [![DSH Explore 官网首页，轮播区展示《海鸥飞越伊斯坦布尔》，下方是编辑精选](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg?v=3)](https://dshapp.ai/?lang=zh)
 
 ## 快速开始
@@ -49,24 +51,24 @@
 沿着旋臂飞向星系中心，在墨西哥城的图书馆里仰望悬空的书架，或转动一堆碎片，让墙上的影子拼成一只燕子。
 
 <p align="center">
-  <a href="https://dshapp.ai/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f" title="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心 · Marko Vineli"><img src="https://covers.dshapp.ai/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心"></a>
-  <a href="https://dshapp.ai/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584" title="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨 · Cristian Correa"><img src="https://covers.dshapp.ai/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a" title="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔 · Ozgun Genc"><img src="https://covers.dshapp.ai/covers/5eed1215-e45b-5fa0-adc3-e0648c1f6f09.webp" width="48.2%" alt="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔"></a>
-  <a href="https://dshapp.ai/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22" title="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85" title="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构 · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构"></a>
-  <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7" title="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星 · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星"></a>
+  <a href="https://dshapp.ai/w/5eed1215-3deb-5200-abf9-8b7c1d5eda3f?lang=zh" title="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心 · Marko Vineli"><img src="https://covers.dshapp.ai/covers/5eed1215-e079-5a42-a7af-713c1ce13d74.webp" width="48.2%" alt="穿越螺旋星系 · 穿过星系旋臂，一路飞向中心"></a>
+  <a href="https://dshapp.ai/w/5eed1215-ffdc-593a-ab0c-e4fe59eaf584?lang=zh" title="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨 · Cristian Correa"><img src="https://covers.dshapp.ai/covers/5eed1215-4c6f-5f8d-a240-0cb88a7cf74f.webp" width="48.2%" alt="悬浮书架之间 · 走进墨西哥城的图书馆，抬头看悬在书架间的鲸骨"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-a507-55e1-a5f2-06319286ca4a?lang=zh" title="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔 · Ozgun Genc"><img src="https://covers.dshapp.ai/covers/5eed1215-e45b-5fa0-adc3-e0648c1f6f09.webp" width="48.2%" alt="海鸥飞越伊斯坦布尔 · 跟着海鸥飞过落日下的伊斯坦布尔"></a>
+  <a href="https://dshapp.ai/w/5eed1215-fd8d-5346-a8da-8ef6d35fab22?lang=zh" title="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6935-5beb-a45f-8fc912f696b4.webp" width="48.2%" alt="光影雕塑馆 · 转动散落的碎片，让墙上的影子拼成一只燕子"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-17aa-5e7c-af31-fee8fad5dc85?lang=zh" title="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构 · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-1131-5a8a-a421-74ebe722e065.webp" width="48.2%" alt="细胞剖面剧场 · 从细胞膜向内看，探索八种细胞结构"></a>
+  <a href="https://dshapp.ai/w/5eed1215-2b28-5665-aabb-a8590811d8b7?lang=zh" title="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星 · MM"><img src="https://covers.dshapp.ai/covers/5eed1215-da56-569e-a0da-3692715258d3.webp" width="48.2%" alt="玩具岛寻星 · 背上喷气背包，在玩具岛找齐二十四颗星星"></a>
 </p>
 
 <details>
 <summary>展开另外 6 件 3D 作品，试试月球上的六足机器人、树冠飞行和火星越野</summary>
 
 <p align="center">
-  <a href="https://dshapp.ai/w/5eed1215-495e-56f5-a6e0-b304c6e1789c" title="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态 · Acorama"><img src="https://covers.dshapp.ai/covers/5eed1215-160d-593d-acff-97b71d8fa749.webp" width="31.9%" alt="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态"></a>
-  <a href="https://dshapp.ai/w/5eed1215-7d66-5ed3-a14d-5af00fe17186" title="风铃港的猫 · 跟着一只猫穿过挂满灯笼的港口小巷 · Ryan Bowen"><img src="https://covers.dshapp.ai/covers/5eed1215-d635-5256-ac2f-f32909ce549a.webp" width="31.9%" alt="风铃港的猫 · 跟着一只猫穿过挂满灯笼的港口小巷"></a>
-  <a href="https://dshapp.ai/w/5eed1215-e452-588c-a3d3-db0eb311e617" title="火箭竞速 · 驾驶赛车冲过海湾大桥 · Aksh"><img src="https://covers.dshapp.ai/covers/5eed1215-9163-5ea3-afea-4eb77d316836.webp" width="31.9%" alt="火箭竞速 · 驾驶赛车冲过海湾大桥"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-cd38-5ec4-a429-18f89012347b" title="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥 · gokaygokay"><img src="https://covers.dshapp.ai/covers/5eed1215-f74d-52c0-aab1-14f16443f321.webp" width="31.9%" alt="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥"></a>
-  <a href="https://dshapp.ai/w/5eed1215-8dfe-59cc-a2b0-4a442738999a" title="树木生成工坊 · 调整枝干的生长方式，生成一棵树 · SamG"><img src="https://covers.dshapp.ai/covers/5eed1215-828c-5665-a4e4-65bf3666d3e0.webp" width="31.9%" alt="树木生成工坊 · 调整枝干的生长方式，生成一棵树"></a>
-  <a href="https://dshapp.ai/w/5eed1215-b010-5797-a658-f5d14a8d9f70" title="火星骑行 · 骑上越野摩托，穿越火星赛道 · @DeaglePc"><img src="https://covers.dshapp.ai/covers/5eed1215-74a9-5052-a333-bc0e7ef07706.webp" width="31.9%" alt="火星骑行 · 骑上越野摩托，穿越火星赛道"></a>
+  <a href="https://dshapp.ai/w/5eed1215-495e-56f5-a6e0-b304c6e1789c?lang=zh" title="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态 · Acorama"><img src="https://covers.dshapp.ai/covers/5eed1215-160d-593d-acff-97b71d8fa749.webp" width="31.9%" alt="六足机器人与三颗星球 · 切换火星和月球，观察六足机器人的步态"></a>
+  <a href="https://dshapp.ai/w/5eed1215-7d66-5ed3-a14d-5af00fe17186?lang=zh" title="风铃港的猫 · 跟着一只猫穿过挂满灯笼的港口小巷 · Ryan Bowen"><img src="https://covers.dshapp.ai/covers/5eed1215-d635-5256-ac2f-f32909ce549a.webp" width="31.9%" alt="风铃港的猫 · 跟着一只猫穿过挂满灯笼的港口小巷"></a>
+  <a href="https://dshapp.ai/w/5eed1215-e452-588c-a3d3-db0eb311e617?lang=zh" title="火箭竞速 · 驾驶赛车冲过海湾大桥 · Aksh"><img src="https://covers.dshapp.ai/covers/5eed1215-9163-5ea3-afea-4eb77d316836.webp" width="31.9%" alt="火箭竞速 · 驾驶赛车冲过海湾大桥"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-cd38-5ec4-a429-18f89012347b?lang=zh" title="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥 · gokaygokay"><img src="https://covers.dshapp.ai/covers/5eed1215-f74d-52c0-aab1-14f16443f321.webp" width="31.9%" alt="树冠飞行 · 从树冠间俯冲，飞过林中的吊桥"></a>
+  <a href="https://dshapp.ai/w/5eed1215-8dfe-59cc-a2b0-4a442738999a?lang=zh" title="树木生成工坊 · 调整枝干的生长方式，生成一棵树 · SamG"><img src="https://covers.dshapp.ai/covers/5eed1215-828c-5665-a4e4-65bf3666d3e0.webp" width="31.9%" alt="树木生成工坊 · 调整枝干的生长方式，生成一棵树"></a>
+  <a href="https://dshapp.ai/w/5eed1215-b010-5797-a658-f5d14a8d9f70?lang=zh" title="火星骑行 · 骑上越野摩托，穿越火星赛道 · @DeaglePc"><img src="https://covers.dshapp.ai/covers/5eed1215-74a9-5052-a333-bc0e7ef07706.webp" width="31.9%" alt="火星骑行 · 骑上越野摩托，穿越火星赛道"></a>
 </p>
 
 </details>
@@ -74,32 +76,32 @@
 ## 更多创作灵感
 
 <p align="center">
-  <a href="https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf" title="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3290-5493-ae30-b47de2e5d046.webp" width="48.2%" alt="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海"></a>
-  <a href="https://dshapp.ai/w/5eed1215-3d37-5ea1-aabb-830b15c012aa" title="碧海之龙 · 看巨龙掠过海浪，向海面喷出火焰 · gee666"><img src="https://covers.dshapp.ai/covers/5eed1215-a3b9-5f53-ac42-3e82f6d9d0ce.webp" width="48.2%" alt="碧海之龙 · 看巨龙掠过海浪，向海面喷出火焰"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-d9b2-556f-ac01-9be8dc353453" title="水到梯田 · 跟着一股山泉，看看它怎样灌溉整片梯田 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3809-54c7-aee7-b860bff04358.webp" width="31.9%" alt="水到梯田 · 跟着一股山泉，看看它怎样灌溉整片梯田"></a>
-  <a href="https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735" title="毛绒合唱团 · 让五只毛绒木偶唱出你写的句子 · Matias Castello, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-b355-5fde-adca-ac1505ff842b.webp" width="31.9%" alt="毛绒合唱团 · 让五只毛绒木偶唱出你写的句子"></a>
-  <a href="https://dshapp.ai/w/5eed1215-6a39-56ff-abfe-fd0cf5d18466" title="微缩轨道城 · 铺一条铁路，连起岛上的九座车站 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-f812-5daf-a86c-b889c95da40b.webp" width="31.9%" alt="微缩轨道城 · 铺一条铁路，连起岛上的九座车站"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-1d88-513d-a4e2-1063d556da30" title="木星云海探险 · 驾驶探测器，潜入木星云海 · ⭕ AI &amp; Design (Marco)"><img src="https://covers.dshapp.ai/covers/5eed1215-a577-5445-a252-14bb27f85091.webp" width="31.9%" alt="木星云海探险 · 驾驶探测器，潜入木星云海"></a>
-  <a href="https://dshapp.ai/w/5eed1215-451b-5aae-a365-4116537b6512" title="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影 · 冻梨dlidex"><img src="https://covers.dshapp.ai/covers/5eed1215-af4f-5415-a499-55d803921c48.webp" width="31.9%" alt="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影"></a>
-  <a href="https://dshapp.ai/w/5eed1215-6061-5a98-aaf2-20d33aaee4a1" title="光之海 · 用指尖为发光的水母画一条游动路线 · 何"><img src="https://covers.dshapp.ai/covers/5eed1215-de49-5f84-a707-b9d1d12e3d36.webp" width="31.9%" alt="光之海 · 用指尖为发光的水母画一条游动路线"></a>
+  <a href="https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf?lang=zh" title="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3290-5493-ae30-b47de2e5d046.webp" width="48.2%" alt="一滴雨穿过城市 · 跟着雨滴，从屋顶一路流向大海"></a>
+  <a href="https://dshapp.ai/w/5eed1215-3d37-5ea1-aabb-830b15c012aa?lang=zh" title="碧海之龙 · 看巨龙掠过海浪，向海面喷出火焰 · gee666"><img src="https://covers.dshapp.ai/covers/5eed1215-a3b9-5f53-ac42-3e82f6d9d0ce.webp" width="48.2%" alt="碧海之龙 · 看巨龙掠过海浪，向海面喷出火焰"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-d9b2-556f-ac01-9be8dc353453?lang=zh" title="水到梯田 · 跟着一股山泉，看看它怎样灌溉整片梯田 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3809-54c7-aee7-b860bff04358.webp" width="31.9%" alt="水到梯田 · 跟着一股山泉，看看它怎样灌溉整片梯田"></a>
+  <a href="https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735?lang=zh" title="毛绒合唱团 · 让五只毛绒木偶唱出你写的句子 · Matias Castello, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-b355-5fde-adca-ac1505ff842b.webp" width="31.9%" alt="毛绒合唱团 · 让五只毛绒木偶唱出你写的句子"></a>
+  <a href="https://dshapp.ai/w/5eed1215-6a39-56ff-abfe-fd0cf5d18466?lang=zh" title="微缩轨道城 · 铺一条铁路，连起岛上的九座车站 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-f812-5daf-a86c-b889c95da40b.webp" width="31.9%" alt="微缩轨道城 · 铺一条铁路，连起岛上的九座车站"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-1d88-513d-a4e2-1063d556da30?lang=zh" title="木星云海探险 · 驾驶探测器，潜入木星云海 · ⭕ AI &amp; Design (Marco)"><img src="https://covers.dshapp.ai/covers/5eed1215-a577-5445-a252-14bb27f85091.webp" width="31.9%" alt="木星云海探险 · 驾驶探测器，潜入木星云海"></a>
+  <a href="https://dshapp.ai/w/5eed1215-451b-5aae-a365-4116537b6512?lang=zh" title="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影 · 冻梨dlidex"><img src="https://covers.dshapp.ai/covers/5eed1215-af4f-5415-a499-55d803921c48.webp" width="31.9%" alt="水月间 · 姑苏园林 · 在月光下的苏州园林里寻找倒影"></a>
+  <a href="https://dshapp.ai/w/5eed1215-6061-5a98-aaf2-20d33aaee4a1?lang=zh" title="光之海 · 用指尖为发光的水母画一条游动路线 · 何"><img src="https://covers.dshapp.ai/covers/5eed1215-de49-5f84-a707-b9d1d12e3d36.webp" width="31.9%" alt="光之海 · 用指尖为发光的水母画一条游动路线"></a>
 </p>
 
 <details>
 <summary>再看 12 件作品，逛雨夜书店、探机械天文台、飞进云层</summary>
 
 <p align="center">
-  <a href="https://dshapp.ai/w/5eed1215-720c-5ce5-a006-03896f2f8a3d" title="富士山下的镜头 · 在樱花盛开的河口湖畔为富士山取景 · Raihan Khan"><img src="https://covers.dshapp.ai/covers/5eed1215-9532-5a6c-adfe-ff038e8c174b.webp" width="23.7%" alt="富士山下的镜头 · 在樱花盛开的河口湖畔为富士山取景"></a>
-  <a href="https://dshapp.ai/w/5eed1215-bb38-5df6-ae75-d130956930b3" title="一辆自行车的骨架 · 亲手装一辆自行车，看看齿轮如何传动 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-ebe9-55ec-a1c0-5702e8d748a5.webp" width="23.7%" alt="一辆自行车的骨架 · 亲手装一辆自行车，看看齿轮如何传动"></a>
-  <a href="https://dshapp.ai/w/5eed1215-0c35-5b01-a176-f30e08feec9d" title="借景 · 把花窗外的春雨换成冬雪 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6e0d-5ea9-a2f1-3849dc910ada.webp" width="23.7%" alt="借景 · 把花窗外的春雨换成冬雪"></a>
-  <a href="https://dshapp.ai/w/5eed1215-2550-5502-a6e4-1b8e9e0d82d6" title="洞穴合唱团 · 指挥一群住在洞穴里的小歌手 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-7726-5b2b-a579-8006e9823676.webp" width="23.7%" alt="洞穴合唱团 · 指挥一群住在洞穴里的小歌手"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-d082-51e3-a0c0-834632116dec" title="街角独立书店 · 在雨夜走进一家独立书店 · Katia Gil Guzman, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-ba7f-54a2-a01f-03309238c478.webp" width="23.7%" alt="街角独立书店 · 在雨夜走进一家独立书店"></a>
-  <a href="https://dshapp.ai/w/5eed1215-cf7a-5993-a847-a2e49b968346" title="Neon Rift · 跟着合成器的节拍穿过霓虹隧道 · Robin Willig"><img src="https://covers.dshapp.ai/covers/5eed1215-ce8e-586d-a87b-dbb088302fa0.webp" width="23.7%" alt="Neon Rift · 跟着合成器的节拍穿过霓虹隧道"></a>
-  <a href="https://dshapp.ai/w/5eed1215-69c8-540a-a2af-eea005d46a4f" title="第九子午线 · 转动齿轮，让机械天文台变形 · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-7ea8-5d59-a3ba-428b371b33e9.webp" width="23.7%" alt="第九子午线 · 转动齿轮，让机械天文台变形"></a>
-  <a href="https://dshapp.ai/w/5eed1215-ef0e-5935-a29a-b9c0446978ea" title="游园 · 姑苏夜游 · 穿过月洞门，在夜色里漫游苏州园林 · Yihan Zhu"><img src="https://covers.dshapp.ai/covers/5eed1215-5b2d-5322-a541-838894d9f2a0.webp" width="23.7%" alt="游园 · 姑苏夜游 · 穿过月洞门，在夜色里漫游苏州园林"></a><br>
-  <a href="https://dshapp.ai/w/5eed1215-a823-5273-adad-cecae3a3c9a2" title="云层实验室 · 飞进云层，追踪光线的变化 · Lovis Odin"><img src="https://covers.dshapp.ai/covers/5eed1215-25f2-5f64-a40a-17a8ede9030b.webp" width="23.7%" alt="云层实验室 · 飞进云层，追踪光线的变化"></a>
-  <a href="https://dshapp.ai/w/5eed1215-d134-5439-a65d-6963c04030fd" title="海峡合龙 · 从海峡两岸同时架起桥面 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-0030-560f-a528-431b18e10440.webp" width="23.7%" alt="海峡合龙 · 从海峡两岸同时架起桥面"></a>
-  <a href="https://dshapp.ai/w/5eed1215-9547-5c37-a7e5-ba9a336af171" title="纸蜂的一天 · 看看纸蜂如何把旧木头变成新家 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3b0a-5009-a013-56f39f91705d.webp" width="23.7%" alt="纸蜂的一天 · 看看纸蜂如何把旧木头变成新家"></a>
-  <a href="https://dshapp.ai/w/5eed1215-3d56-5190-abe5-3a83e4d4d5da" title="轨道唱机 · 在旋转的唱片上点出一段鼓点 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-be82-551c-a09d-865e4df83116.webp" width="23.7%" alt="轨道唱机 · 在旋转的唱片上点出一段鼓点"></a>
+  <a href="https://dshapp.ai/w/5eed1215-720c-5ce5-a006-03896f2f8a3d?lang=zh" title="富士山下的镜头 · 在樱花盛开的河口湖畔为富士山取景 · Raihan Khan"><img src="https://covers.dshapp.ai/covers/5eed1215-9532-5a6c-adfe-ff038e8c174b.webp" width="23.7%" alt="富士山下的镜头 · 在樱花盛开的河口湖畔为富士山取景"></a>
+  <a href="https://dshapp.ai/w/5eed1215-bb38-5df6-ae75-d130956930b3?lang=zh" title="一辆自行车的骨架 · 亲手装一辆自行车，看看齿轮如何传动 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-ebe9-55ec-a1c0-5702e8d748a5.webp" width="23.7%" alt="一辆自行车的骨架 · 亲手装一辆自行车，看看齿轮如何传动"></a>
+  <a href="https://dshapp.ai/w/5eed1215-0c35-5b01-a176-f30e08feec9d?lang=zh" title="借景 · 把花窗外的春雨换成冬雪 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-6e0d-5ea9-a2f1-3849dc910ada.webp" width="23.7%" alt="借景 · 把花窗外的春雨换成冬雪"></a>
+  <a href="https://dshapp.ai/w/5eed1215-2550-5502-a6e4-1b8e9e0d82d6?lang=zh" title="洞穴合唱团 · 指挥一群住在洞穴里的小歌手 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-7726-5b2b-a579-8006e9823676.webp" width="23.7%" alt="洞穴合唱团 · 指挥一群住在洞穴里的小歌手"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-d082-51e3-a0c0-834632116dec?lang=zh" title="街角独立书店 · 在雨夜走进一家独立书店 · Katia Gil Guzman, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-ba7f-54a2-a01f-03309238c478.webp" width="23.7%" alt="街角独立书店 · 在雨夜走进一家独立书店"></a>
+  <a href="https://dshapp.ai/w/5eed1215-cf7a-5993-a847-a2e49b968346?lang=zh" title="Neon Rift · 跟着合成器的节拍穿过霓虹隧道 · Robin Willig"><img src="https://covers.dshapp.ai/covers/5eed1215-ce8e-586d-a87b-dbb088302fa0.webp" width="23.7%" alt="Neon Rift · 跟着合成器的节拍穿过霓虹隧道"></a>
+  <a href="https://dshapp.ai/w/5eed1215-69c8-540a-a2af-eea005d46a4f?lang=zh" title="第九子午线 · 转动齿轮，让机械天文台变形 · VB Srivastav, OpenAI"><img src="https://covers.dshapp.ai/covers/5eed1215-7ea8-5d59-a3ba-428b371b33e9.webp" width="23.7%" alt="第九子午线 · 转动齿轮，让机械天文台变形"></a>
+  <a href="https://dshapp.ai/w/5eed1215-ef0e-5935-a29a-b9c0446978ea?lang=zh" title="游园 · 姑苏夜游 · 穿过月洞门，在夜色里漫游苏州园林 · Yihan Zhu"><img src="https://covers.dshapp.ai/covers/5eed1215-5b2d-5322-a541-838894d9f2a0.webp" width="23.7%" alt="游园 · 姑苏夜游 · 穿过月洞门，在夜色里漫游苏州园林"></a><br>
+  <a href="https://dshapp.ai/w/5eed1215-a823-5273-adad-cecae3a3c9a2?lang=zh" title="云层实验室 · 飞进云层，追踪光线的变化 · Lovis Odin"><img src="https://covers.dshapp.ai/covers/5eed1215-25f2-5f64-a40a-17a8ede9030b.webp" width="23.7%" alt="云层实验室 · 飞进云层，追踪光线的变化"></a>
+  <a href="https://dshapp.ai/w/5eed1215-d134-5439-a65d-6963c04030fd?lang=zh" title="海峡合龙 · 从海峡两岸同时架起桥面 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-0030-560f-a528-431b18e10440.webp" width="23.7%" alt="海峡合龙 · 从海峡两岸同时架起桥面"></a>
+  <a href="https://dshapp.ai/w/5eed1215-9547-5c37-a7e5-ba9a336af171?lang=zh" title="纸蜂的一天 · 看看纸蜂如何把旧木头变成新家 · Sulat"><img src="https://covers.dshapp.ai/covers/5eed1215-3b0a-5009-a013-56f39f91705d.webp" width="23.7%" alt="纸蜂的一天 · 看看纸蜂如何把旧木头变成新家"></a>
+  <a href="https://dshapp.ai/w/5eed1215-3d56-5190-abe5-3a83e4d4d5da?lang=zh" title="轨道唱机 · 在旋转的唱片上点出一段鼓点 · tingfeng347"><img src="https://covers.dshapp.ai/covers/5eed1215-be82-551c-a09d-865e4df83116.webp" width="23.7%" alt="轨道唱机 · 在旋转的唱片上点出一段鼓点"></a>
 </p>
 
 </details>
@@ -123,7 +125,7 @@
 
 > 帮我在 DSH Explore 里找找，有没有能用键盘演奏的作品？我想把下雨的声音做成一首歌。
 
-在[《一滴雨穿过城市》](https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf)里，跟着雨滴从屋顶滑向街道。再打开[《毛绒合唱团》](https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735)，按下 A、S、D、F、G，听五只木偶轮流唱出一个音节。
+在[《一滴雨穿过城市》](https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf?lang=zh)里，跟着雨滴从屋顶滑向街道。再打开[《毛绒合唱团》](https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735?lang=zh)，按下 A、S、D、F、G，听五只木偶轮流唱出一个音节。
 
 ![《毛绒合唱团》的五个琴键，作品下方可评论、收藏、分享或做个同款](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-zh.jpg?v=3)
 

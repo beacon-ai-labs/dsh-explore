@@ -34,9 +34,9 @@
 
 在 DeepSeek Harness 中打开 **插件 → 添加插件**，将 [npm 包名](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.22` 粘贴到 **包名或地址**。点 **安装**，在插件列表中找到 **Beacon AI Labs** 发布的 **DSH Explore** 并启用。[查看安装图解](#安装)
 
-在对话里试试：「我想做一座星空图书馆，能帮我找几个 3D 作品参考吗？」
+打开左侧栏的 **探索**，搜索 `3D`，点开一张封面试玩。
 
-打开结果预览；选择 Remix，可准备基于作品灵感的新会话。
+如果作品支持 **做个同款**，点击它就能在新对话里打开草稿。加上自己的想法，确认后再发送。
 
 如果 DSH Explore 帮你找到灵感，欢迎 Star 仓库关注更新。
 
@@ -134,7 +134,7 @@
 
 ## 如果窗上的雨滴会唱歌
 
-> 帮我在 DSH Explore 里找找，有没有能用键盘演奏的作品？我想把下雨的声音做成一首歌。
+先在浏览器里试试下面两个作品。如果每滴雨落下时都能让一只毛绒玩偶唱出一个音，会是什么效果？
 
 在[《一滴雨穿过城市》](https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf?lang=zh)里，跟着雨滴从屋顶滑向街道。再打开[《毛绒合唱团》](https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735?lang=zh)，按下 A、S、D、F、G，听五只木偶轮流唱出一个音节。
 
@@ -190,7 +190,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.22
 
 - **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
 - **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点「探索」重新打开。
-- **安装详情提示 `incompatible with dsh`？** 先核对 DSH 版本。使用 DSH 0.4.0-rc.2 时，请安装本页列出的完整包名和版本。若宿主版本尚不受支持，可在浏览器里[给 ctcrst 的 3D 机械表上弦](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?lang=zh&play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_zh)，无需安装插件。[源码与 MIT 许可](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
+- **安装详情提示 `incompatible with dsh`？** DSH Explore 0.6.22 支持 DSH `0.4.0-rc.2`。DSH `0.4.1-alpha.1` 不在该版插件声明的兼容范围内。若当前版本不受支持，可在浏览器里[给 ctcrst 的 3D 机械表上弦](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?lang=zh&play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_zh)，无需安装插件。[源码与 MIT 许可](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
 - **其他安装错误？** 检查包名是否为 `@beacon-ai-labs/dsh-explore`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-explore/issues)。
 
 </details>

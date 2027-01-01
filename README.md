@@ -34,9 +34,9 @@ Explore more · [AI games](https://dshapp.ai/gallery?channel=games&utm_source=gi
 
 In DeepSeek Harness, open **Plugins → Add plugin**. Paste the [npm package name](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) `@beacon-ai-labs/dsh-explore@0.6.22` into **Package name or address**. Select **Install**, then enable **DSH Explore** by **Beacon AI Labs** in the plugin list. [See the illustrated steps](#install)
 
-In chat, ask: "I want to build a library full of stars. Show me a few 3D projects for inspiration."
+Open **Explore** in the left sidebar. Search for `3D`, then select a cover to try a project.
 
-Open a result to preview it. Choose Remix to prepare a new session inspired by the project.
+If the project offers **Remix**, select it to open a draft in a new chat. Add your idea and review the draft before sending.
 
 If DSH Explore helps you find ideas, star this repository to follow updates.
 
@@ -134,7 +134,7 @@ What if the library held a galaxy on every shelf? Try bringing **Galaxy Dive** a
 
 ## What if raindrops could sing?
 
-> I want to turn a web page into a musical instrument. Search DSH Explore for unusual ways to make sound with a touch.
+Try these two projects in your browser. What would it sound like if each falling drop played one of the puppets’ notes?
 
 Follow a raindrop off a rooftop in [Under the City](https://dshapp.ai/w/5eed1215-f356-5397-a98d-958bb0db49cf) by Sulat. Then open [Mouthful](https://dshapp.ai/w/5eed1215-ac90-59c9-a643-aa8ef527f735) by Matias Castello of OpenAI. Press A, S, D, F and G to hear five puppets sing a syllable each.
 
@@ -190,7 +190,7 @@ If your DSH marketplace has a search box, search for the package name and check 
 
 - **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
 - **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **Explore** again.
-- **Seeing `incompatible with dsh`?** Check your DSH version. On DSH 0.4.0-rc.2, use the full package name and version shown above. If your host is still unsupported, [wind ctcrst’s 3D watch in the browser](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_en) without installing the plugin. Select **上弦一圈** for one turn. [Source and MIT license](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
+- **Seeing `incompatible with dsh`?** DSH Explore 0.6.22 supports DSH `0.4.0-rc.2`. DSH `0.4.1-alpha.1` falls outside this release’s declared version range. If your version is unsupported, [wind ctcrst’s 3D watch in the browser](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_en) without installing the plugin. Select **上弦一圈** for one turn. [Source and MIT license](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
 - **Other installation errors?** Check the spelling of `@beacon-ai-labs/dsh-explore` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-explore/issues). Remove personal details and credentials before posting.
 
 </details>

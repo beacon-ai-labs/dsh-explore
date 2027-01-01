@@ -11,17 +11,17 @@
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="试玩跳水俱乐部 Flop Club" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_zh">跳水俱乐部 · Flop Club</a></strong> · BubuAi<br>
-起跳后按住空格键翻滚。第二跳早一点松手，哪次入水更直？
+按住 JUMP / FLIP 或空格键翻滚，松开伸直入水。 <a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?lang=zh&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_dive_zh">跳水指南</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="试玩软体力学 Polytope Lab" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_zh">软体力学 · Polytope Lab</a></strong> · Adam Van Nostrand<br>
-选 Soft Bunny Drop，调低刚度再点 reset。落地时，兔耳朵怎么变了？
+选 Soft Bunny Drop，调低刚度再点 reset。 <a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?lang=zh&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_bunny_zh">实验指南</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="试玩口袋声音实验室 Pocket Sound" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_zh">口袋声音实验室 · Pocket Sound</a></strong> · Sulat<br>
-循环听第 8 秒的鸟鸣。换成压缩音频后，还能从雨声里听到它吗？
+循环听第 8 秒。压缩后还能听见鸟叫吗？ <a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?lang=zh&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_sound_zh">听音指南</a>
 </td>
 </tr>
 </table>

@@ -1,8 +1,8 @@
 # <img src="./icon.png" width="36" alt=""> DSH Explore
 
-**[DSH Explore](https://dshapp.ai/) is an interactive AI project gallery by Beacon AI Labs.** Play games and explore 3D models in your browser. The optional [DeepSeek Harness plugin](https://dshapp.ai/plugin) lets you find projects in chat and try them in the sidebar.
+**[DSH Explore](https://dshapp.ai/) is an interactive AI project gallery by Beacon AI Labs.** Play games and explore 3D models in your browser. The optional [DeepSeek Harness plugin](https://dshapp.ai/plugin) lets you search for projects and try them in the **Explore** sidebar.
 
-**[DSH Explore 官网](https://dshapp.ai/?lang=zh)** 是 Beacon AI Labs 的 AI 互动作品库。打开网页就能试玩。想在 DeepSeek Harness 对话里找作品、在侧栏体验，可以选装[同名插件](https://dshapp.ai/plugin?lang=zh)。
+**[DSH Explore 官网](https://dshapp.ai/?lang=zh)** 是 Beacon AI Labs 的 AI 互动作品库。打开网页就能试玩。在 DeepSeek Harness 中，安装[可选插件](https://dshapp.ai/plugin?lang=zh)后，就能在「探索」侧栏搜索和试玩作品。
 
 [Install](https://github.com/beacon-ai-labs/dsh-explore#install) · [中文使用指南](https://github.com/beacon-ai-labs/dsh-explore/blob/main/README.zh.md) · [npm](https://www.npmjs.com/package/@beacon-ai-labs/dsh-explore) · [Storefront icon](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/market-assets/icon.png) · [Screenshot manifest](https://github.com/beacon-ai-labs/dsh-explore/blob/main/screenshots.json)
 
@@ -30,9 +30,11 @@ For DeepSeek Harness Web 0.4.0-rc.2, quit Harness and use this tested version. A
 dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact
 ```
 
-1. Restart Harness and ask “Find a few games I can play in DSH Explore.”
-2. Open a result in the sidebar. Follow the link to the original to check the credit.
-3. If **Remix** is available, review the prompt, source link and creator credit before sending it.
+1. Restart Harness and open **Explore** in the left sidebar.
+2. Search for `3D` and select a cover to try a project.
+3. If **Remix** is available, select it to open a draft in a new chat. Check the creator credit and source link before sending.
+
+重启 Harness，在左侧栏打开「探索」。搜索 `3D`，点一张封面试玩。若作品提供「做个同款」，点击后会在新对话中打开草稿。发送前请核对作者和原作链接。
 
 To remove the plugin from the Web profile, quit Harness and run the following command.
 
@@ -40,7 +42,7 @@ To remove the plugin from the Web profile, quit Harness and run the following co
 dsh plugin --profile web remove -w @beacon-ai-labs/dsh-explore
 ```
 
-[Search in chat](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg) · [中文搜索示例](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg) · [中文试玩示例](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-zh.jpg)
+[Gallery homepage](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-en.jpg) · [中文官网首页](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/search-zh.jpg) · [中文试玩示例](https://raw.githubusercontent.com/beacon-ai-labs/dsh-explore/main/.github/screenshots/glass-zh.jpg)
 
 ## For reviewers
 

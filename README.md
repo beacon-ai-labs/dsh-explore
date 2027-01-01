@@ -11,17 +11,17 @@
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_en"><img src="https://covers.dshapp.ai/covers/5eed1215-8d3b-5ba8-ab43-6bd81d7893d6.webp" alt="Play Flop Club" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=dive_en">Flop Club</a></strong> · BubuAi<br>
-Hold Space to flip. Release a little earlier on your second dive. Which entry is straighter?
+Hold JUMP / FLIP or Space to flip. Let go to line up. <a href="https://dshapp.ai/w/5eed1215-3006-585a-ad05-ba206d0a6ccb?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_dive_en">Dive guide</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_en"><img src="https://covers.dshapp.ai/covers/5eed1215-0932-539d-a5f7-e10c2789225a.webp" alt="Try Soft Bunny Drop in Polytope Lab" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=bunny_en">Polytope Lab</a></strong> · Adam Van Nostrand<br>
-Choose Soft Bunny Drop. Lower stiffness and reset. Watch the ears on landing.
+Try Soft Bunny Drop. Lower stiffness and tap reset. <a href="https://dshapp.ai/w/5eed1215-9670-5530-a7fb-e7ad2c243357?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_bunny_en">Lab guide</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_en"><img src="https://covers.dshapp.ai/covers/5eed1215-4a2e-5eda-a2e1-c2c2807f7811.webp" alt="Compare MP3 audio in Pocket Sound" width="100%"></a><br>
 <strong><a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?play=1&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=sound_en">Pocket Sound</a></strong> · Sulat<br>
-Loop the birdsong at 0:08. Switch to compressed audio. Can you still hear it in the rain?
+Loop 0:08. Can you hear the bird in the MP3? <a href="https://dshapp.ai/w/5eed1215-76b4-5922-abbd-72cfbb63a469?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme_play&amp;utm_content=guide_sound_en">Audio guide</a>
 </td>
 </tr>
 </table>

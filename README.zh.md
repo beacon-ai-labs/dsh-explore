@@ -190,7 +190,7 @@ git+https://github.com/beacon-ai-labs/dsh-explore.git#v0.6.22
 
 - **还没启用就关掉了窗口？** 打开「插件」，往下找到「已安装插件」，打开 DSH Explore 右侧的开关。
 - **刚启用就提示配置无效？** 等几秒，先点左侧栏的「插件」，再点「探索」重新打开。
-- **安装详情提示 `incompatible with dsh`？** DSH Explore 0.6.22 支持 DSH `0.4.0-rc.2`。DSH `0.4.1-alpha.1` 不在该版插件声明的兼容范围内。若当前版本不受支持，可在浏览器里[给 ctcrst 的 3D 机械表上弦](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?lang=zh&play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_zh)，无需安装插件。[源码与 MIT 许可](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
+- **安装详情提示 `incompatible with dsh`？** DSH Explore 0.6.22 支持 DSH `0.4.0-rc.2`。DSH Web `0.4.1-alpha.2` 会拒绝安装这版插件。`0.4.1-alpha.1` 和 `0.4.1-alpha.2` 都不在兼容范围内。可运行 `dsh --version` 核对主机版本。若当前版本不受支持，可在浏览器里[给 ctcrst 的 3D 机械表上弦](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?lang=zh&play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_zh)，无需安装插件。[源码与 MIT 许可](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
 - **其他安装错误？** 检查包名是否为 `@beacon-ai-labs/dsh-explore`，也可以尝试上面的完整 GitHub 地址。如果仍然失败，点「查看安装详情」，隐去个人信息和凭据后[反馈错误](https://github.com/beacon-ai-labs/dsh-explore/issues)。
 
 </details>
@@ -258,7 +258,9 @@ dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact
 shasum -a 256 -c dsh-apps-0.6.22.tgz.sha256 && dsh plugin --profile web add -w ./dsh-apps-0.6.22.tgz
 ```
 
-运行环境为 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2`。桌面版请在「插件」中卸载。网页版请在运行服务的机器上执行 `dsh plugin --profile web remove -w @beacon-ai-labs/dsh-explore`。如果旧版安装记录中的包名是 `dsh-apps`，请使用该名称。
+使用 DSH Web 0.4.0-rc.2 命令行时，请在主机运行 `node --version`。命令行要求使用 24.22.3 起的 Node.js 24.x，或 26.13.1 及以上版本。
+
+插件要求 Node.js 22 及以上版本和 DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2`。桌面版请在「插件」中卸载。网页版请在运行服务的机器上执行 `dsh plugin --profile web remove -w @beacon-ai-labs/dsh-explore`。如果旧版安装记录中的包名是 `dsh-apps`，请使用该名称。
 
 </details>
 

@@ -190,7 +190,7 @@ If your DSH marketplace has a search box, search for the package name and check 
 
 - **Closed the window before enabling?** Open **Plugins**, scroll down to **Installed plugins** and turn on the switch next to **DSH Explore**.
 - **Saw a configuration error just after enabling?** Wait a few seconds, click **Plugins**, then open **Explore** again.
-- **Seeing `incompatible with dsh`?** DSH Explore 0.6.22 supports DSH `0.4.0-rc.2`. DSH `0.4.1-alpha.1` falls outside this release’s declared version range. If your version is unsupported, [wind ctcrst’s 3D watch in the browser](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_en) without installing the plugin. Select **上弦一圈** for one turn. [Source and MIT license](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
+- **Seeing `incompatible with dsh`?** DSH Explore 0.6.22 supports DSH `0.4.0-rc.2`. DSH Web `0.4.1-alpha.2` rejects this plugin version. Both `0.4.1-alpha.1` and `0.4.1-alpha.2` fall outside its supported range. Run `dsh --version` to check your host. If your version is unsupported, [wind ctcrst’s 3D watch in the browser](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1&utm_source=install_guide&utm_medium=referral&utm_campaign=install_preview&utm_content=watch_en) without installing the plugin. Select **上弦一圈** for one turn. [Source and MIT license](https://github.com/ctcrst/GPT_Watch/blob/a0ef7e3926c15704860158db106a3b71f3c64372/LICENSE)
 - **Other installation errors?** Check the spelling of `@beacon-ai-labs/dsh-explore` or try the full GitHub address above. If it still fails, click **Show install details** and [report the error](https://github.com/beacon-ai-labs/dsh-explore/issues). Remove personal details and credentials before posting.
 
 </details>
@@ -258,7 +258,9 @@ For a **local Web install**, save the archive and its checksum from [Releases](h
 shasum -a 256 -c dsh-apps-0.6.22.tgz.sha256 && dsh plugin --profile web add -w ./dsh-apps-0.6.22.tgz
 ```
 
-Requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2`. Remove the plugin in Desktop under **Plugins**. For Web, run `dsh plugin --profile web remove -w @beacon-ai-labs/dsh-explore` on the host. If an older installation lists `dsh-apps` as the package name, use that name instead.
+For the DSH Web 0.4.0-rc.2 CLI, run `node --version` on the host. Use Node.js 24.x starting at 24.22.3, or 26.13.1 or later.
+
+The plugin requires Node.js 22+ and DSH `>=0.2.2-rc.5 <0.3.0 || 0.3.0-rc.1 || 0.3.0-rc.2 || 0.4.0-rc.1 || 0.4.0-rc.2`. Remove the plugin in Desktop under **Plugins**. For Web, run `dsh plugin --profile web remove -w @beacon-ai-labs/dsh-explore` on the host. If an older installation lists `dsh-apps` as the package name, use that name instead.
 
 </details>
 
